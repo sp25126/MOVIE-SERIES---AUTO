@@ -251,9 +251,10 @@ def _analyze_with_qwen2_vl(
     ts_list = ", ".join([f"Frame {i+1}={sec:.1f}s (motion={motion_scores[i]}/10)" for i, (sec, _, _) in enumerate(sample_frames)])
 
     prompt_text = (
-        f"You are an elite Hollywood short-form video editor.\n{skill_block}\n\n"
+        f"You are an elite YouTube Shorts editor for @OtakuSnapster analyzing a candidate clip at 1 fps.\n{skill_block}\n\n"
         f"Candidate clip: '{clip_title}' | Topic: '{topic}' | Total Duration: {duration:.1f}s.\n"
-        f"The {len(sample_frames)} sequential images above are at timestamps: {ts_list}.\n"
+        f"We are making a @OtakuSnapster ranking Short matching the active specification above (high-impact fan edit / iconic scene with clean framing, no static slideshows, no 2D cartoon memes, no concert vlogs, no unrelated explainers).\n"
+        f"The {len(sample_frames)} sequential 1-fps images above are at timestamps: {ts_list}.\n"
         f"Tasks:\n"
         f"1. Reject (approved=false) if the footage is NOT genuinely about '{topic}' (e.g. reject 2D cartoon memes, concert vlogs, 3D medical explainers, gaming, sideways video, static slideshows, or heavy watermark spam).\n"
         f"2. Choose optimal_cut.start_sec (skip black fade-in or static intro card) and optimal_cut.end_sec (cut before creator outro/subscribe card).\n"

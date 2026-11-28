@@ -15,7 +15,7 @@ SHORTS_SAFE_ZONES = (
 
 CATEGORY_SKILLS: Dict[str, Dict[str, Any]] = {
     "the_mentalist": {
-        "skill_name": "The Mentalist / Patrick Jane Flagship Spec (LOCKED)",
+        "skill_name": "The Mentalist / Patrick Jane Flagship Spec (Ref: I3DCVEZCCX4)",
         "pillar_day": 3,
         "full_uncut": True,
         "allow_trim": False,
@@ -42,7 +42,7 @@ CATEGORY_SKILLS: Dict[str, Dict[str, Any]] = {
         "hud_label_examples": ["Jane Mind Trap", "Cho Deadpan", "Red John Reveal", "Jane Cold Smile"],
     },
     "cinema": {
-        "skill_name": "Cinema & Blockbuster Edits Spec (12 Genres)",
+        "skill_name": "Cinema & Blockbuster Edits Spec (Ref: Eik2zseyr3I)",
         "pillar_day": 1,
         "full_uncut": False,
         "allow_trim": True,
@@ -66,7 +66,7 @@ CATEGORY_SKILLS: Dict[str, Dict[str, Any]] = {
         "hud_label_examples": ["Atomic Breath", "Final Stand", "Hero Entry", "Multiverse Clash"],
     },
     "tv_series": {
-        "skill_name": "TV & Web Series Edits Spec",
+        "skill_name": "TV & Web Series Edits Spec (Ref: kaw_boVITyw)",
         "pillar_day": 2,
         "full_uncut": False,
         "allow_trim": True,
@@ -90,7 +90,7 @@ CATEGORY_SKILLS: Dict[str, Dict[str, Any]] = {
         "hud_label_examples": ["Final Twist", "Cold Betrayal", "Rooftop Save", "Game Over"],
     },
     "song_trends": {
-        "skill_name": "Song Trend Edits Spec (Zero Voiceover, 3 Subcategories)",
+        "skill_name": "Song Trend Edits Spec (Ref: 4sg3SQoGXjg — Zero Voiceover)",
         "pillar_day": 4,
         "full_uncut": False,
         "allow_trim": True,
