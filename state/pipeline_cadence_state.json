@@ -1,8 +1,8 @@
 {
-  "current_day_index": 3,
+  "current_day_index": 2,
   "song_subcat_index": 1,
   "cycle_count": 6,
-  "last_run_utc": "2026-11-28T13:17:17Z",
+  "last_run_utc": "2026-11-28T14:59:05Z",
   "history": [
     {
       "timestamp_utc": "2026-11-19T10:46:07Z",
@@ -170,11 +170,13 @@
       "error": "Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', 'run_pipeline.py', '--series-file', 'patrick_jane_series.json', '--upload']' returned non-zero exit status 1."
     },
     {
-      "timestamp_utc": "2026-11-28T13:17:17Z",
-      "day": 3,
-      "name": "The Mentalist Series (Locked Pillar)",
-      "result": "failed",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', 'run_pipeline.py', '--series-file', 'patrick_jane_series.json', '--upload']' returned non-zero exit status 1."
+      "timestamp_utc": "2026-11-28T14:59:05Z",
+      "day": 1,
+      "category": "Cinema Group",
+      "topic": "Avengers: Doomsday",
+      "format": "release_hype",
+      "video_id": null,
+      "result": "success"
     }
   ]
 }

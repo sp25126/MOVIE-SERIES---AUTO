@@ -149,6 +149,42 @@ def derive_winning_format_weights(handle: str = DEFAULT_HANDLE) -> Dict[str, flo
     weights = {"edit_ranking": 1.0, "scene_commentary": 1.0, "release_hype": 1.0, "song_ranking": 1.0}
     if not videos:
         return weights
+
+
+def sync_channel_used_clips_cache(handle: str = DEFAULT_HANDLE) -> int:
+    """Scans all past uploads on @OtakuSnapster, extracts any credited clip IDs/URLs,
+    and caches them into state/used_history.json so previously used clips are never repeated."""
+    videos = audit_channel_recent_uploads(handle=handle, max_videos=50)
+    history_path = ROOT / "state" / "used_history.json"
+    history_path.parent.mkdir(parents=True, exist_ok=True)
+    used_ids: set[str] = set()
+    if history_path.exists():
+        try:
+            data = json.loads(history_path.read_text(encoding="utf-8"))
+            used_ids = set(data.get("used_clip_ids", data) if isinstance(data, dict) else data)
+        except Exception:
+            pass
+
+    before_count = len(used_ids)
+    for v in videos:
+        vid_id = str(v.get("id") or "").strip()
+        if vid_id:
+            used_ids.add(f"yt_{vid_id}")
+        desc = str(v.get("description") or "")
+        for m in re.findall(r"(?:youtube\.com/watch\?v=|youtu\.be/|youtube\.com/shorts/)([A-Za-z0-9_-]{11})", desc):
+            used_ids.add(f"yt_{m}")
+        for m in re.findall(r"tiktok\.com/@[^/\s]+/video/(\d{15,22})", desc):
+            used_ids.add(f"tt_{m}")
+        for m in re.findall(r"instagram\.com/(?:[A-Za-z0-9_.]+/)?reel/([A-Za-z0-9_-]+)", desc):
+            used_ids.add(f"ig_{m}")
+
+    added = len(used_ids) - before_count
+    if added > 0 or not history_path.exists():
+        history_path.write_text(
+            json.dumps({"used_clip_ids": sorted(used_ids)}, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+    return added
     avg_views = sum(v.get("views", 0) for v in videos) / max(1, len(videos))
     for v in videos:
         tl = (v.get("title") or "").lower()
@@ -160,3 +196,39 @@ def derive_winning_format_weights(handle: str = DEFAULT_HANDLE) -> Dict[str, flo
         elif "song" in tl or "audio" in tl:
             weights["song_ranking"] = round(max(0.5, weights["song_ranking"] + boost), 2)
     return weights
+
+
+def sync_channel_used_clips_cache(handle: str = DEFAULT_HANDLE) -> int:
+    """Scans all past uploads on @OtakuSnapster, extracts any credited clip IDs/URLs,
+    and caches them into state/used_history.json so previously used clips are never repeated."""
+    videos = audit_channel_recent_uploads(handle=handle, max_videos=50)
+    history_path = ROOT / "state" / "used_history.json"
+    history_path.parent.mkdir(parents=True, exist_ok=True)
+    used_ids: set[str] = set()
+    if history_path.exists():
+        try:
+            data = json.loads(history_path.read_text(encoding="utf-8"))
+            used_ids = set(data.get("used_clip_ids", data) if isinstance(data, dict) else data)
+        except Exception:
+            pass
+
+    before_count = len(used_ids)
+    for v in videos:
+        vid_id = str(v.get("id") or "").strip()
+        if vid_id:
+            used_ids.add(f"yt_{vid_id}")
+        desc = str(v.get("description") or "")
+        for m in re.findall(r"(?:youtube\.com/watch\?v=|youtu\.be/|youtube\.com/shorts/)([A-Za-z0-9_-]{11})", desc):
+            used_ids.add(f"yt_{m}")
+        for m in re.findall(r"tiktok\.com/@[^/\s]+/video/(\d{15,22})", desc):
+            used_ids.add(f"tt_{m}")
+        for m in re.findall(r"instagram\.com/(?:[A-Za-z0-9_.]+/)?reel/([A-Za-z0-9_-]+)", desc):
+            used_ids.add(f"ig_{m}")
+
+    added = len(used_ids) - before_count
+    if added > 0 or not history_path.exists():
+        history_path.write_text(
+            json.dumps({"used_clip_ids": sorted(used_ids)}, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+    return added

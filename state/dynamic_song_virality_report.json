@@ -1,248 +1,221 @@
 {
-  "scan_time_utc": "2026-11-26T12:57:35Z",
+  "scan_time_utc": "2026-11-28T14:49:32Z",
   "winner": {
-    "song_name": "Gimme More",
-    "banner_title": "RANKING THE BEST GIMME MORE TREND EDITS",
-    "total_views": 2506888,
-    "virality_score": 101.98,
+    "song_name": "Breathe",
+    "banner_title": "RANKING THE BEST BREATHE TREND EDITS",
+    "total_views": 507948,
+    "virality_score": 104.26,
     "edits": [
       {
-        "id": "ig_DCR2x7BtwKp",
+        "id": "ig_CMpUbBspmfY",
         "platform": "instagram",
-        "title": "Video by raidessq",
-        "creator": "@seungmin<3 (Insta)",
-        "views": 1984928,
-        "duration": 15.0,
-        "url": "https://www.instagram.com/reel/DCR2x7BtwKp/"
+        "title": "Breathe trend edit shorts edit Instagram Edit",
+        "creator": "Instagram Creator",
+        "views": 20000,
+        "duration": 18.0,
+        "url": "https://www.instagram.com/reel/CMpUbBspmfY/"
       },
       {
-        "id": "tt_6819185759522688261",
+        "id": "tt_7461938023077317921",
         "platform": "tiktok",
-        "title": "#greenscreenvideo i made a remix to britney spears gimmie more... it k... | gimme more rem",
-        "creator": "@tiktok_creator (TikTok)",
+        "title": "When I Breathe You Breathe Dance Trend Explained | TikTok",
+        "creator": "@rosie_rgm (TikTok)",
         "views": 25000,
         "duration": 20.0,
-        "url": "https://www.tiktok.com/video/6819185759522688261"
+        "url": "https://www.tiktok.com/@rosie_rgm/video/7461938023077317921"
       },
       {
-        "id": "yt_w1GVnWZMpNs",
+        "id": "yt_hv-UKNkrdww",
         "platform": "youtube",
-        "title": "Gimme More - Britney Spears [Edit Audio]「Instrumental」",
-        "creator": "@HanEditx",
-        "views": 496960,
-        "duration": 36.0,
-        "url": "https://www.youtube.com/watch?v=w1GVnWZMpNs"
+        "title": "BREATHE | GL2 | Animation",
+        "creator": "@YUNO",
+        "views": 462948,
+        "duration": 46.0,
+        "url": "https://www.youtube.com/watch?v=hv-UKNkrdww"
       }
     ]
   },
   "trending_songs": [
     {
-      "song_name": "Gimme More",
-      "banner_title": "RANKING THE BEST GIMME MORE TREND EDITS",
-      "total_views": 2506888,
-      "virality_score": 101.98,
+      "song_name": "Breathe",
+      "banner_title": "RANKING THE BEST BREATHE TREND EDITS",
+      "total_views": 507948,
+      "virality_score": 104.26,
       "edits": [
         {
-          "id": "ig_DCR2x7BtwKp",
+          "id": "ig_CMpUbBspmfY",
           "platform": "instagram",
-          "title": "Video by raidessq",
-          "creator": "@seungmin<3 (Insta)",
-          "views": 1984928,
-          "duration": 15.0,
-          "url": "https://www.instagram.com/reel/DCR2x7BtwKp/"
+          "title": "Breathe trend edit shorts edit Instagram Edit",
+          "creator": "Instagram Creator",
+          "views": 20000,
+          "duration": 18.0,
+          "url": "https://www.instagram.com/reel/CMpUbBspmfY/"
         },
+        {
+          "id": "tt_7461938023077317921",
+          "platform": "tiktok",
+          "title": "When I Breathe You Breathe Dance Trend Explained | TikTok",
+          "creator": "@rosie_rgm (TikTok)",
+          "views": 25000,
+          "duration": 20.0,
+          "url": "https://www.tiktok.com/@rosie_rgm/video/7461938023077317921"
+        },
+        {
+          "id": "yt_hv-UKNkrdww",
+          "platform": "youtube",
+          "title": "BREATHE | GL2 | Animation",
+          "creator": "@YUNO",
+          "views": 462948,
+          "duration": 46.0,
+          "url": "https://www.youtube.com/watch?v=hv-UKNkrdww"
+        }
+      ]
+    },
+    {
+      "song_name": "goosebumps",
+      "banner_title": "RANKING THE BEST GOOSEBUMPS TREND EDITS",
+      "total_views": 215359,
+      "virality_score": 82.57,
+      "edits": [
+        {
+          "id": "yt_LRTKpEEM-7s",
+          "platform": "youtube",
+          "title": "G O O S E B U M P S 🙌 - Trend By Tr Raja❣️",
+          "creator": "@TECHNICALRAJA",
+          "views": 205028,
+          "duration": 13.0,
+          "url": "https://www.youtube.com/watch?v=LRTKpEEM-7s"
+        },
+        {
+          "id": "yt_RM0oUMyzSH8",
+          "platform": "youtube",
+          "title": "Dexter Morgan | Goosebumps | EDIT | Dexter Morgan Is Alive | Literally Me | HD60FPS",
+          "creator": "@Mygoat",
+          "views": 10331,
+          "duration": 55.0,
+          "url": "https://www.youtube.com/watch?v=RM0oUMyzSH8"
+        }
+      ]
+    },
+    {
+      "song_name": "get naked",
+      "banner_title": "RANKING THE BEST GET NAKED TREND EDITS",
+      "total_views": 70000,
+      "virality_score": 81.09,
+      "edits": [
+        {
+          "id": "ig_C3oCSW2vzaB",
+          "platform": "instagram",
+          "title": "get naked trend edit shorts edit Instagram Edit",
+          "creator": "Instagram Creator",
+          "views": 20000,
+          "duration": 18.0,
+          "url": "https://www.instagram.com/reel/C3oCSW2vzaB/"
+        },
+        {
+          "id": "tt_7131298856586775810",
+          "platform": "tiktok",
+          "title": "Get naked😁 | TikTok",
+          "creator": "@evamillersha (TikTok)",
+          "views": 25000,
+          "duration": 20.0,
+          "url": "https://www.tiktok.com/@evamillersha/video/7131298856586775810"
+        },
+        {
+          "id": "tt_7394870999767928096",
+          "platform": "tiktok",
+          "title": "Devon Lee Naked Cobra Kai - Season 6 Edit | TikTok",
+          "creator": "@lockinfilms (TikTok)",
+          "views": 25000,
+          "duration": 20.0,
+          "url": "https://www.tiktok.com/@lockinfilms/video/7394870999767928096"
+        }
+      ]
+    },
+    {
+      "song_name": "XTC",
+      "banner_title": "RANKING THE BEST XTC TREND EDITS",
+      "total_views": 46683,
+      "virality_score": 78.72,
+      "edits": [
+        {
+          "id": "ig_DCEmV05virG",
+          "platform": "instagram",
+          "title": "XTC trend edit shorts edit Instagram Edit",
+          "creator": "Instagram Creator",
+          "views": 20000,
+          "duration": 18.0,
+          "url": "https://www.instagram.com/reel/DCEmV05virG/"
+        },
+        {
+          "id": "yt_yyObAcJE02A",
+          "platform": "youtube",
+          "title": "my little fantasy (feels like XTC)",
+          "creator": "@windowsMLG",
+          "views": 6683,
+          "duration": 47.0,
+          "url": "https://www.youtube.com/watch?v=yyObAcJE02A"
+        },
+        {
+          "id": "ig_Db4JiLip3XI",
+          "platform": "instagram",
+          "title": "XTC trend edit shorts edit Instagram Edit",
+          "creator": "Instagram Creator",
+          "views": 20000,
+          "duration": 18.0,
+          "url": "https://www.instagram.com/reel/Db4JiLip3XI/"
+        }
+      ]
+    },
+    {
+      "song_name": "wine pon you",
+      "banner_title": "RANKING THE BEST WINE PON YOU TREND EDITS",
+      "total_views": 122378,
+      "virality_score": 78.13,
+      "edits": [
+        {
+          "id": "yt_SkO0bDLUA-4",
+          "platform": "youtube",
+          "title": "Neymar jr X Wine Pon You .............(MUST WATCH)",
+          "creator": "@rayancapcut",
+          "views": 84457,
+          "duration": 17.0,
+          "url": "https://www.youtube.com/watch?v=SkO0bDLUA-4"
+        },
+        {
+          "id": "yt_25mXF7l4ctY",
+          "platform": "youtube",
+          "title": "Wine Pon You - Audio Edit",
+          "creator": "@swqsuga",
+          "views": 25390,
+          "duration": 19.0,
+          "url": "https://www.youtube.com/watch?v=25mXF7l4ctY"
+        },
+        {
+          "id": "yt_ahPA1Z6gGxo",
+          "platform": "youtube",
+          "title": "neymar - doja cat wine pon you edit - sanyprod",
+          "creator": "@versatil",
+          "views": 12531,
+          "duration": 18.0,
+          "url": "https://www.youtube.com/watch?v=ahPA1Z6gGxo"
+        }
+      ]
+    },
+    {
+      "song_name": "gimmie more",
+      "banner_title": "RANKING THE BEST GIMMIE MORE TREND EDITS",
+      "total_views": 25000,
+      "virality_score": 68.17,
+      "edits": [
         {
           "id": "tt_6819185759522688261",
           "platform": "tiktok",
           "title": "#greenscreenvideo i made a remix to britney spears gimmie more... it k... | gimme more rem",
-          "creator": "@tiktok_creator (TikTok)",
+          "creator": "@slayyyter (TikTok)",
           "views": 25000,
           "duration": 20.0,
-          "url": "https://www.tiktok.com/video/6819185759522688261"
-        },
-        {
-          "id": "yt_w1GVnWZMpNs",
-          "platform": "youtube",
-          "title": "Gimme More - Britney Spears [Edit Audio]「Instrumental」",
-          "creator": "@HanEditx",
-          "views": 496960,
-          "duration": 36.0,
-          "url": "https://www.youtube.com/watch?v=w1GVnWZMpNs"
-        }
-      ]
-    },
-    {
-      "song_name": "Stateside",
-      "banner_title": "RANKING THE BEST STATESIDE TREND EDITS",
-      "total_views": 1788848,
-      "virality_score": 99.74,
-      "edits": [
-        {
-          "id": "yt_z1aVQJJhCK8",
-          "platform": "youtube",
-          "title": "STATESIDE ANIMATION MEME",
-          "creator": "@Emmaartly",
-          "views": 1506968,
-          "duration": 46.0,
-          "url": "https://www.youtube.com/watch?v=z1aVQJJhCK8"
-        },
-        {
-          "id": "yt_fMmGKJUeR3Q",
-          "platform": "youtube",
-          "title": "STATESIDE ෆ",
-          "creator": "@chewy໒꒱",
-          "views": 276261,
-          "duration": 45.0,
-          "url": "https://www.youtube.com/watch?v=fMmGKJUeR3Q"
-        },
-        {
-          "id": "yt_qpJxOjFkeh4",
-          "platform": "youtube",
-          "title": "STATESIDE VIRAL EDIT TREND/ Tiktok Velocity Edit (alight motion)",
-          "creator": "@saranie",
-          "views": 5619,
-          "duration": 35.0,
-          "url": "https://www.youtube.com/watch?v=qpJxOjFkeh4"
-        }
-      ]
-    },
-    {
-      "song_name": "Pop dat thang",
-      "banner_title": "RANKING THE BEST POP DAT THANG TREND EDITS",
-      "total_views": 1405188,
-      "virality_score": 98.26,
-      "edits": [
-        {
-          "id": "ig_DXxb7FIpC-R",
-          "platform": "instagram",
-          "title": "Video by dababy",
-          "creator": "@KIRK (Insta)",
-          "views": 1319968,
-          "duration": 15.0,
-          "url": "https://www.instagram.com/reel/DXxb7FIpC-R/"
-        },
-        {
-          "id": "yt_3JQ7tWtDYw4",
-          "platform": "youtube",
-          "title": "Dancing- pop that thang caked up",
-          "creator": "@HarleyMariee",
-          "views": 84924,
-          "duration": 28.0,
-          "url": "https://www.youtube.com/watch?v=3JQ7tWtDYw4"
-        },
-        {
-          "id": "ig_DYAQMxNu8fx",
-          "platform": "instagram",
-          "title": "Video by des_serross_4",
-          "creator": "@DesireeSerros|TexasRealtor🏘️ (Insta)",
-          "views": 296,
-          "duration": 15.0,
-          "url": "https://www.instagram.com/reel/DYAQMxNu8fx/"
-        }
-      ]
-    },
-    {
-      "song_name": "Let me love you",
-      "banner_title": "RANKING THE BEST LET ME LOVE YOU TREND EDITS",
-      "total_views": 405736,
-      "virality_score": 89.71,
-      "edits": [
-        {
-          "id": "ig_DRaJbXXD9BU",
-          "platform": "instagram",
-          "title": "Video by alonsoruva",
-          "creator": "@AlonsoRuiz (Insta)",
-          "views": 399536,
-          "duration": 15.0,
-          "url": "https://www.instagram.com/reel/DRaJbXXD9BU/"
-        },
-        {
-          "id": "yt_Ot-pSBT99SU",
-          "platform": "youtube",
-          "title": "\"GTA 5 STYLE EDIT\" Tiktok Trend Edit Base | Alight Motion (preset + XML).",
-          "creator": "@Jannefs",
-          "views": 6112,
-          "duration": 33.0,
-          "url": "https://www.youtube.com/watch?v=Ot-pSBT99SU"
-        },
-        {
-          "id": "ig_Dfw2cPYKtVi",
-          "platform": "instagram",
-          "title": "Video by solaymane.aba",
-          "creator": "@solaymane|سليمان (Insta)",
-          "views": 88,
-          "duration": 15.0,
-          "url": "https://www.instagram.com/reel/Dfw2cPYKtVi/"
-        }
-      ]
-    },
-    {
-      "song_name": "Ponyboy",
-      "banner_title": "RANKING THE BEST PONYBOY TREND EDITS",
-      "total_views": 899581,
-      "virality_score": 86.52,
-      "edits": [
-        {
-          "id": "ig_DByZ8opy1w3",
-          "platform": "instagram",
-          "title": "Video by nightedits._9",
-          "creator": "@𝐍𝐈𝐆𝐇𝐓 (Insta)",
-          "views": 5856,
-          "duration": 15.0,
-          "url": "https://www.instagram.com/reel/DByZ8opy1w3/"
-        },
-        {
-          "id": "tt_7234619208158416155",
-          "platform": "tiktok",
-          "title": "#PONY + #JOHNNY ; lalala okokok — i’m so early to this trend 🥱🥱 || #... | ponyboy x johnny",
-          "creator": "@tiktok_creator (TikTok)",
-          "views": 25000,
-          "duration": 20.0,
-          "url": "https://www.tiktok.com/video/7234619208158416155"
-        },
-        {
-          "id": "yt_8qm6Pn9kYas",
-          "platform": "youtube",
-          "title": "Ponyboy | Sophie | Choreography by Isaiah Southall",
-          "creator": "@IsaiahSouthall",
-          "views": 868725,
-          "duration": 24.0,
-          "url": "https://www.youtube.com/watch?v=8qm6Pn9kYas"
-        }
-      ]
-    },
-    {
-      "song_name": "Here",
-      "banner_title": "RANKING THE BEST HERE TREND EDITS",
-      "total_views": 50131,
-      "virality_score": 73.99,
-      "edits": [
-        {
-          "id": "tt_7554861380839525663",
-          "platform": "tiktok",
-          "title": "“Wait I need a minute…”",
-          "creator": "@Guillaume (TikTok)",
-          "views": 25000,
-          "duration": 20.0,
-          "url": "https://www.tiktok.com/video/7554861380839525663"
-        },
-        {
-          "id": "yt_NXKiai4LxC0",
-          "platform": "youtube",
-          "title": "Here I am (TikTok Trend) – Scaramouche edit",
-          "creator": "@Eveᰔ.ᐟ",
-          "views": 131,
-          "duration": 17.0,
-          "url": "https://www.youtube.com/watch?v=NXKiai4LxC0"
-        },
-        {
-          "id": "tt_7546819393850805535",
-          "platform": "tiktok",
-          "title": "“Wait I need a minute…”",
-          "creator": "@Guillaume (TikTok)",
-          "views": 25000,
-          "duration": 20.0,
-          "url": "https://www.tiktok.com/video/7546819393850805535"
+          "url": "https://www.tiktok.com/@slayyyter/video/6819185759522688261"
         }
       ]
     }

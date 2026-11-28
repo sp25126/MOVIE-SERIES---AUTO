@@ -475,85 +475,22 @@ def analyze_clip_frames(
 
     dur = frames_data[-1][0] / 0.95 if frames_data else 20.0
 
-    if use_local_model:
-        # 1. Try Ollama first (qwen2.5vl:7b / qwen2.5vl:3b) if running
-        try:
-            urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=2)
-            return _analyze_with_ollama(frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block)
-        except Exception:
-            pass
-        # 2. Fallback to in-process HuggingFace VLM (Qwen2.5-VL-3B / Qwen2-VL-2B)
-        model, processor = load_in_process_vlm()
-        if model is not None and processor is not None:
-            try:
-                return _analyze_with_qwen2_vl(model, processor, frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block)
-            except Exception as e:
-                logger.warning(f"[LLM Director] In-process VLM inference failed: {e}; falling back to Gemini API.")
-
-    key = get_gemini_api_key(api_key)
-    if not key:
-        return _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill)
-
-    frame_list_text = "\n".join([f"- Frame {i+1}: at {sec:.1f}s" for i, (sec, _, _) in enumerate(frames_data)])
-    prompt = f"""You are an elite Hollywood & viral short-form video editor for YouTube Shorts and TikTok.
-{channel_lessons}{skill_block}
-
-Analyze these {len(frames_data)} sequential frames sampled across a {dur:.1f}-second candidate video for topic '{topic}' (Title: '{clip_title}'):
-{frame_list_text}
-
-Perform forensic editorial analysis and respond with ONLY a single JSON object with these exact keys:
-{{
-  "approved": bool,
-  "quality_score": float,
-  "has_watermark_spam": bool,
-  "scene_label": string,
-  "optimal_cut": {{
-    "start_sec": float,
-    "end_sec": float,
-    "reason": string
-  }},
-  "hook_description": string,
-  "climax_description": string,
-  "vibe_sentiment": string
-}}
-
-Respond ONLY with valid JSON. No markdown code blocks, no other text."""
-
-    parts: List[Dict[str, Any]] = [{"text": prompt}]
-    for sec, b64, _ in frames_data:
-        parts.append({
-            "inline_data": {
-                "mime_type": "image/jpeg",
-                "data": b64
-            }
-        })
-
+    # 2-LLM Direct Architecture (No Gemini API):
+    # Model 1 (Vision LLM): Ollama (qwen2.5vl:7b / qwen2.5vl:3b) -> In-process HF VLM (Qwen2.5-VL-3B / Qwen2-VL-2B)
     try:
-        url = f"{GEMINI_API_URL}?key={key}"
-        req_body = json.dumps({"contents": [{"parts": parts}]}).encode("utf-8")
-        req = urllib.request.Request(url, data=req_body, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-            raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-            raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
-            raw_text = re.sub(r"\s*```$", "", raw_text).strip()
-            res = json.loads(raw_text)
+        urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=2)
+        return _analyze_with_ollama(frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block)
+    except Exception:
+        pass
 
-            opt = res.get("optimal_cut", {})
-            if not skill.get("allow_trim", True):
-                start, end = 0.0, dur
-            else:
-                start = max(0.0, float(opt.get("start_sec", 0.0)))
-                end = min(dur, float(opt.get("end_sec", dur)))
-                if end <= start + 3.0:
-                    end = dur
-            res["optimal_cut"]["start_sec"] = round(start, 2)
-            res["optimal_cut"]["end_sec"] = round(end, 2)
-            res["optimal_cut"]["duration"] = round(end - start, 2)
-            return res
-    except Exception as e:
-        logger.warning(f"[LLM Director] Gemini analysis failed for {video_path.name}: {e}")
-        return _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill)
+    model, processor = load_in_process_vlm()
+    if model is not None and processor is not None:
+        try:
+            return _analyze_with_qwen2_vl(model, processor, frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block)
+        except Exception as e:
+            logger.warning(f"[LLM Director] In-process VLM inference failed: {e}; using heuristic fallback.")
+
+    return _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill)
 
 
 def _analyze_with_ollama(
@@ -574,19 +511,22 @@ def _analyze_with_ollama(
     prompt = f"""You are an elite Hollywood & viral short-form video editor.
 {skill_block}
 
-Analyze these {len(sample_frames)} sequential frames from a {duration:.1f}s clip for '{topic}' (Title: '{clip_title}'):
-{frame_list_text}
+Analyze these {len(sample_frames)} frames sampled at 1 FPS from a {duration:.1f}s clip for topic '{topic}' (Title: '{clip_title}').
 
-Respond ONLY with valid JSON with these exact keys:
+REJECT (approved=false) if: talking-head/interview footage, gameplay/anime/cartoon, slideshow/text-only frames, or clip has nothing to do with '{topic}'.
+APPROVE (approved=true) if: live-action cinematic footage, fan-edit/scene-pack, good motion + drama.
+
+Look at the attached frame images and respond ONLY with valid JSON:
 {{
-  "approved": true,
-  "quality_score": 8.5,
-  "has_watermark_spam": false,
-  "scene_label": "2-3 word action/character label",
+  "approved": <true/false based on visual content>,
+  "quality_score": <float 1.0-10.0>,
+  "has_watermark_spam": <true/false>,
+  "scene_label": <"2-4 word punchy HUD label">,
+  "reject_reason": <"" if approved, else short reason>,
   "optimal_cut": {{"start_sec": 0.0, "end_sec": {duration:.1f}, "reason": "string"}},
-  "hook_description": "string",
-  "climax_description": "string",
-  "vibe_sentiment": "hype_cool"
+  "hook_description": <"one sentence opening hook">,
+  "climax_description": <"one sentence peak moment">,
+  "vibe_sentiment": <"hype_cool" | "emotional_powerful" | "suspense_thriller" | "funny_twist" | "badass_sigma">
 }}"""
 
     # Send up to 3 representative frames (start, mid, end) via /api/chat for maximum Ollama compatibility
@@ -890,38 +830,6 @@ def inspect_rendered_proof_sheet(
             except Exception as e:
                 logger.warning(f"[LLM Overseer] Proof-sheet SLM-1 audit skipped ({e})")
 
-    # Model 3 (Gemini 2.5 Flash Critic) second-opinion visual audit on rendered proof sheet
-    key = get_gemini_api_key(api_key)
-    if key:
-        try:
-            with open(p, "rb") as f:
-                b64_sheet = base64.b64encode(f.read()).decode("utf-8")
-            payload = {
-                "contents": [{"parts": [
-                    {"text": prompt},
-                    {"inline_data": {"mime_type": "image/jpeg", "data": b64_sheet}},
-                ]}]
-            }
-            req = urllib.request.Request(
-                f"{GEMINI_API_URL}?key={key}",
-                data=json.dumps(payload).encode("utf-8"),
-                headers={"Content-Type": "application/json"},
-            )
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                raw_g = json.loads(resp.read().decode("utf-8"))["candidates"][0]["content"]["parts"][0]["text"]
-            parsed_g = _repair_and_parse_vlm_json(raw_g, duration=30.0, topic=topic)
-            g_issues = [
-                str(x.get("description") or x.get("issue") or x) if isinstance(x, dict) else str(x)
-                for x in (parsed_g.get("issues") or [])
-            ]
-            return {
-                "passed": bool(parsed_g.get("approved", True)) and not g_issues,
-                "issues": g_issues,
-                "summary": parsed_g.get("summary") or "Model 3 (Gemini) proof-sheet audit complete",
-            }
-        except Exception as ge:
-            logger.warning(f"[Model 3 Critic] Gemini proof-sheet audit skipped ({ge})")
-
     return {"passed": True, "issues": [], "summary": "Technical QA passed"}
 
 
@@ -985,7 +893,6 @@ def generate_ai_metadata(
     - Full Fair Use Section 107 legal credits and disclaimer
     - Unrelated live viral trending tags cloud
     """
-    key = get_gemini_api_key(api_key)
     slug = "".join(ch for ch in topic.lower() if ch.isalnum())
     slug_tag = f"#{slug}"
 
@@ -997,50 +904,20 @@ def generate_ai_metadata(
     clips_text = "\n".join(clips_summary)
 
     ai_data = None
-    if key:
-        prompt = f"""You are an elite YouTube Shorts SEO growth strategist and viral copywriter.
-Author metadata for a YouTube Shorts ranking video about: "{topic}" (Genre: {genre}).
-Featured moments in video:
-{clips_text}
-
-Respond with ONLY valid JSON with these exact keys:
-{{
-  "title": "string (viral, high-CTR, strictly under 65 chars, including 1-2 dynamic emotion/topic-matched emojis and #shorts {slug_tag})",
-  "pinned_comment": "string (spicy debate question asking viewers if #1 deserved it or who was robbed)",
-  "topic_seo_tags": ["list", "of", "10", "specific", "entity", "and", "character", "tags"],
-  "viral_trending_tags": ["#shorts", "#viral", "#trending", "#reels", "#explore", "#fyp", "#foryou", "#cinematic", "#edits"]
-}}
-
-No markdown codeblocks, only valid JSON."""
-
+    # SLM #2 (Qwen2.5-1.5B-Instruct) direct metadata generation (No Gemini API)
+    slm_raw = run_text_slm(
+        f"Write JSON YouTube Shorts metadata for topic '{topic}' (genre: {genre}). "
+        f'Keys: "title" (<65 chars with #shorts {slug_tag}), "pinned_comment" (debate question), '
+        f'"topic_seo_tags" (list of 8 tags), "viral_trending_tags" (list of 8 hashtags). JSON only.',
+        max_new_tokens=200,
+    )
+    if slm_raw:
         try:
-            url = f"{GEMINI_API_URL}?key={key}"
-            req_body = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode("utf-8")
-            req = urllib.request.Request(url, data=req_body, headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-                raw = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-                raw = re.sub(r"^```(?:json)?\s*", "", raw)
-                raw = re.sub(r"\s*```$", "", raw).strip()
-                ai_data = json.loads(raw)
-        except Exception as e:
-            logger.warning(f"[LLM Director] AI metadata generation failed: {e}")
-
-    # SLM #2 (Qwen2.5-1.5B-Instruct) fallback before deterministic template
-    if not ai_data:
-        slm_raw = run_text_slm(
-            f"Write JSON YouTube Shorts metadata for topic '{topic}' (genre: {genre}). "
-            f'Keys: "title" (<65 chars with #shorts {slug_tag}), "pinned_comment" (debate question), '
-            f'"topic_seo_tags" (list of 8 tags), "viral_trending_tags" (list of 8 hashtags). JSON only.',
-            max_new_tokens=200,
-        )
-        if slm_raw:
-            try:
-                m = re.search(r"\{.*\}", slm_raw, re.DOTALL)
-                if m:
-                    ai_data = json.loads(m.group(0))
-            except Exception:
-                pass
+            m = re.search(r"\{.*\}", slm_raw, re.DOTALL)
+            if m:
+                ai_data = json.loads(m.group(0))
+        except Exception:
+            pass
 
     # Dynamic fallback if API & SLM #2 fail
     if not ai_data:

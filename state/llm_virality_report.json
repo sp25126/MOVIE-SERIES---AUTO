@@ -1,49 +1,37 @@
 {
   "breaking_event_detected": true,
   "breaking_winner": {
-    "topic": "Avengers Doomsday",
+    "topic": "Avengers: Doomsday",
     "genre": "superhero_scifi",
-    "hype_score": 92.0,
+    "hype_score": 100,
     "urgency_level": "BREAKING_IMMEDIATE",
-    "proof_rationale": "High velocity trailer queries and Marvel fandom anticipation across Reddit and YouTube.",
-    "recommended_format": "edit_ranking",
+    "proof_rationale": "The official 'Avengers: Doomsday | Final Trailer' released by Marvel Entertainment has amassed an astounding 69,781,233 views, with a mirror by Rotten Tomatoes Trailers adding another 1.5M+ views, unequivocally demonstrating extreme global hype and immediate virality.",
+    "recommended_format": "release_hype",
     "harvest_queries": [
-      "Avengers Doomsday edit #shorts",
-      "Doctor Doom edit #shorts",
-      "Avengers Doomsday trailer edit"
+      "Avengers Doomsday trailer reaction #shorts",
+      "Avengers Doomsday best moments #shorts",
+      "Avengers Doomsday theories #shorts",
+      "Marvel Cinematic Universe edits #shorts",
+      "Avengers Doomsday character edits #shorts"
     ],
-    "high_ctr_title": "Ranking Best Avengers Doomsday Edits! 🔥💀 #shorts #naofloppa #shortsfeed",
-    "pinned_debate_comment": "👇 Did #1 deserve the top spot, or is Doctor Doom taking over? Drop your thoughts!"
+    "high_ctr_title": "Avengers: Doomsday Final Trailer Breakdown! 🔥🤯 #shorts #marvel #avengers",
+    "pinned_debate_comment": "Who do you think will make the ultimate sacrifice in Avengers: Doomsday? 👇 #Marvel #Avengers"
   },
   "top_ranked_contenders": [
     {
-      "topic": "Avengers Doomsday",
-      "genre": "superhero_scifi",
-      "hype_score": 92.0,
-      "urgency_level": "BREAKING_IMMEDIATE",
-      "proof_rationale": "High velocity trailer queries and Marvel fandom anticipation across Reddit and YouTube.",
-      "recommended_format": "edit_ranking",
-      "harvest_queries": [
-        "Avengers Doomsday edit #shorts",
-        "Doctor Doom edit #shorts",
-        "Avengers Doomsday trailer edit"
-      ],
-      "high_ctr_title": "Ranking Best Avengers Doomsday Edits! 🔥💀 #shorts #naofloppa #shortsfeed",
-      "pinned_debate_comment": "👇 Did #1 deserve the top spot, or is Doctor Doom taking over? Drop your thoughts!"
-    },
-    {
-      "topic": "Godzilla",
-      "genre": "action_thriller",
-      "hype_score": 88.0,
+      "topic": "Panchayat Season 5",
+      "genre": "drama_comedy",
+      "hype_score": 85,
       "urgency_level": "TRENDING_HIGH",
-      "proof_rationale": "Consistent multi-hundred-thousand view fan edit spikes across YouTube Shorts.",
-      "recommended_format": "edit_ranking",
+      "proof_rationale": "The official trailer for 'Panchayat Season 5' by Prime Video India has garnered 38,490,172 views, indicating significant regional interest and strong trending potential.",
+      "recommended_format": "release_hype",
       "harvest_queries": [
-        "Godzilla edit #shorts",
-        "Godzilla badass edit #shorts"
+        "Panchayat Season 5 trailer #shorts",
+        "Panchayat best moments #shorts",
+        "Panchayat funny scenes #shorts"
       ]
     }
   ],
-  "reasoning_summary": "Heuristic fallback prioritizing global franchise blockbuster momentum.",
-  "timestamp_utc": "2026-11-26T08:50:34Z"
+  "reasoning_summary": "The cultural pulse is overwhelmingly dominated by the 'Avengers: Doomsday' final trailer, which has achieved nearly 70 million views, signaling a massive, immediate global event. While 'Panchayat Season 5' shows strong regional virality with over 38 million views, it does not match the global cinematic impact of a new Avengers trailer. No other signals from trade news or Reddit indicate a comparable breaking event.",
+  "timestamp_utc": "2026-11-28T14:49:50Z"
 }

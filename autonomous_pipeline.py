@@ -310,6 +310,12 @@ def _harvest_for_topic(
 
     for q in queries[:2]:
         _extend_unique(scout_youtube(q, count=4, ignore_history=False, strict_edit_filter=not is_mentalist))
+        if len(raw_candidates) < 4:
+            try:
+                from clip_harvester import scout_youtube_innertube
+                _extend_unique(scout_youtube_innertube(q, count=4))
+            except Exception:
+                pass
         if len(raw_candidates) >= 6:
             break
 
@@ -339,6 +345,12 @@ def _harvest_for_topic(
         if rd_cands:
             logging.info(f"  👽 Reddit video scouted: {len(rd_cands)}")
             _extend_unique(rd_cands)
+    except Exception:
+        pass
+
+    try:
+        from clip_harvester import _deduplicate_by_title
+        raw_candidates = _deduplicate_by_title(raw_candidates, threshold=0.80)
     except Exception:
         pass
 
@@ -411,6 +423,13 @@ def run_autonomous_workflow(
     digest: dict | None = None,
 ) -> dict:
     state = load_cadence_state()
+    try:
+        from channel_intelligence import sync_channel_used_clips_cache
+        added_cache = sync_channel_used_clips_cache()
+        if added_cache:
+            logging.info(f"🧠 [Channel Cache] Synced {added_cache} previously used clip IDs from @OtakuSnapster into used_history.json")
+    except Exception as ce:
+        logging.debug(f"Channel cache sync skipped: {ce}")
 
     # =========================================================================
     # STEP 1: CATEGORY CHOOSING (Enforcing the 4-Day Rotating Wheel)

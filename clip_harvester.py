@@ -258,7 +258,145 @@ def scout_youtube(query: str, count: int = 5, max_duration: int = 65, min_durati
     return candidates[:count]
 
 
-def scout_reddit_memes_and_clips(topic: str = "", count: int = 5, video_only: bool = False) -> list[dict]:
+def _title_similarity(a: str, b: str) -> float:
+    """Simple token-overlap similarity between two titles (0.0-1.0)."""
+    ta = set(re.findall(r"[a-z0-9]+", a.lower())) - {"the", "a", "an", "edit", "shorts", "4k", "hd", "and", "of", "in"}
+    tb = set(re.findall(r"[a-z0-9]+", b.lower())) - {"the", "a", "an", "edit", "shorts", "4k", "hd", "and", "of", "in"}
+    if not ta or not tb:
+        return 0.0
+    return len(ta & tb) / max(len(ta), len(tb))
+
+
+def _deduplicate_by_title(candidates: list[dict], threshold: float = 0.80) -> list[dict]:
+    """Removes near-duplicate candidates with >threshold title similarity (keeps highest view count)."""
+    deduped = []
+    for cand in candidates:
+        is_dup = False
+        for kept in deduped:
+            if _title_similarity(cand.get("title", ""), kept.get("title", "")) >= threshold:
+                # Keep the one with more views
+                if cand.get("views", 0) > kept.get("views", 0):
+                    deduped.remove(kept)
+                    deduped.append(cand)
+                is_dup = True
+                break
+        if not is_dup:
+            deduped.append(cand)
+    return deduped
+
+
+def scout_youtube_innertube(query: str, count: int = 5, max_duration: int = 65, min_duration: int = 5) -> list[dict]:
+    """Scouts YouTube via direct InnerTube API (no yt_dlp, no bot-check) — faster and cloud-IP friendly."""
+    candidates = []
+    seen: set[str] = set()
+    try:
+        payload = json.dumps({
+            "context": {
+                "client": {
+                    "clientName": "WEB",
+                    "clientVersion": "2.20231121.08.00",
+                    "hl": "en",
+                    "gl": "US",
+                }
+            },
+            "query": query,
+            "params": "EgIQAQ==",  # Type=VIDEO filter
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            "https://www.youtube.com/youtubei/v1/search?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8",
+            data=payload,
+            headers={
+                "Content-Type": "application/json",
+                "User-Agent": UA,
+                "X-YouTube-Client-Name": "1",
+                "X-YouTube-Client-Version": "2.20231121.08.00",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="replace"))
+
+        # Navigate InnerTube response tree
+        sections = (
+            data.get("contents", {})
+            .get("twoColumnSearchResultsRenderer", {})
+            .get("primaryContents", {})
+            .get("sectionListRenderer", {})
+            .get("contents", [])
+        )
+        for section in sections:
+            items = section.get("itemSectionRenderer", {}).get("contents", [])
+            for item in items:
+                vr = item.get("videoRenderer")
+                if not vr:
+                    continue
+                vid = vr.get("videoId", "")
+                if not vid or vid in seen:
+                    continue
+                seen.add(vid)
+                title = "".join(
+                    r.get("text", "") for r in
+                    (vr.get("title", {}).get("runs") or [])
+                )
+                if not title:
+                    continue
+                # Duration text e.g. "1:23"
+                dur_text = (
+                    vr.get("lengthText", {}).get("simpleText")
+                    or vr.get("lengthText", {}).get("accessibility", {}).get("accessibilityData", {}).get("label", "")
+                    or ""
+                )
+                dur = 0.0
+                m_dur = re.match(r"(\d+):(\d{2})(?::(\d{2}))?", dur_text.strip())
+                if m_dur:
+                    parts_d = [int(x) for x in m_dur.groups() if x is not None]
+                    if len(parts_d) == 2:
+                        dur = parts_d[0] * 60 + parts_d[1]
+                    elif len(parts_d) == 3:
+                        dur = parts_d[0] * 3600 + parts_d[1] * 60 + parts_d[2]
+                if dur > 0 and (dur > max_duration or dur < min_duration):
+                    continue
+                view_text = (
+                    vr.get("viewCountText", {}).get("simpleText", "")
+                    or vr.get("viewCountText", {}).get("runs", [{}])[0].get("text", "0")
+                )
+                views = 0
+                m_v = re.search(r"([\d,]+)", view_text.replace(",", ""))
+                if m_v:
+                    try:
+                        views = int(m_v.group(1))
+                    except Exception:
+                        pass
+                channel = (
+                    (vr.get("ownerText", {}).get("runs") or [{}])[0].get("text", "")
+                    or (vr.get("longBylineText", {}).get("runs") or [{}])[0].get("text", "")
+                )
+                meta = {"id": f"yt_{vid}", "title": title, "channel": channel, "view_count": views, "duration": dur}
+                ok, _ = passes_copyright_prefilter(meta, min_duration=min_duration, check_html=False)
+                if not ok:
+                    continue
+                is_edit, _ = is_genuine_fan_edit(meta, strict=True)
+                if not is_edit:
+                    continue
+                candidates.append({
+                    "id": f"yt_{vid}",
+                    "platform": "youtube",
+                    "title": title,
+                    "creator": channel or "YouTube Creator",
+                    "views": views,
+                    "duration": dur or 20.0,
+                    "url": f"https://www.youtube.com/watch?v={vid}",
+                })
+                if len(candidates) >= count:
+                    break
+            if len(candidates) >= count:
+                break
+    except Exception as e:
+        print(f"[Harvester] InnerTube scout skipped ({query[:30]}): {e}", file=sys.stderr)
+    candidates.sort(key=lambda x: x["views"], reverse=True)
+    return candidates[:count]
+
+
+
     """Scouts Reddit movie/series memes & clips from last 7d via ArcticShift public API (no 403/429)."""
     used = _load_history()
     results = []

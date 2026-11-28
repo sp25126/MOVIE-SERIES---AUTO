@@ -1,26 +1,72 @@
 {
-  "scan_time_utc": "2026-11-28T13:15:40Z",
+  "scan_time_utc": "2026-11-28T14:43:18Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Lines",
-      "lead_genre": "drama_prestige",
-      "lead_score": 80.87,
+      "lead_winner": "Taarak Mehta Ka Ooltah",
+      "lead_genre": "comedy_sitcom",
+      "lead_score": 79.09,
       "top_candidates": [
         {
-          "topic": "Lines",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
+          "topic": "Taarak Mehta Ka Ooltah",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 80.87,
+          "query_suffix": "funny moments edit shorts",
+          "score": 79.09,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 54.4,
+            "30d": 45.5,
             "1y": 0.0
           },
-          "yt_views": 1256700,
+          "yt_views": 2598656,
+          "yt_hits": 5,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Chashmah",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "funny moments edit shorts",
+          "score": 79.09,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 45.5,
+            "1y": 0.0
+          },
+          "yt_views": 2598656,
+          "yt_hits": 5,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "jethalalcomedy",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "funny moments edit shorts",
+          "score": 77.87,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 95.9,
+            "30d": 45.5,
+            "1y": 0.0
+          },
+          "yt_views": 150906,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -31,19 +77,19 @@
           "headlines": []
         },
         {
-          "topic": "Deadliest",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
+          "topic": "Jethalal",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 80.87,
+          "query_suffix": "funny moments edit shorts",
+          "score": 77.87,
           "horizons": {
             "3d": 100.0,
-            "7d": 100.0,
-            "30d": 54.4,
+            "7d": 95.9,
+            "30d": 45.5,
             "1y": 0.0
           },
-          "yt_views": 1256700,
+          "yt_views": 150906,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -54,57 +100,11 @@
           "headlines": []
         },
         {
-          "topic": "Comebacks",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
+          "topic": "Cinematic",
+          "genre": "fantasy_mythology",
+          "subcategory": "mythology_epic_edits",
           "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 80.87,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 54.4,
-            "1y": 0.0
-          },
-          "yt_views": 1256700,
-          "yt_hits": 3,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Justified",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 80.87,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 54.4,
-            "1y": 0.0
-          },
-          "yt_views": 1256700,
-          "yt_hits": 3,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Extraction",
-          "genre": "action_thriller",
-          "subcategory": "action_fight_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "fight scene edit shorts",
+          "query_suffix": "epic edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -112,7 +112,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 6415013,
+          "yt_views": 1756508,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -122,11 +122,11 @@
           "headlines": []
         },
         {
-          "topic": "Guard",
-          "genre": "action_thriller",
-          "subcategory": "action_fight_ranking",
+          "topic": "Jethalal Funniest Dance Steps",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "fight scene edit shorts",
+          "query_suffix": "funny moments edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -134,7 +134,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 6415013,
+          "yt_views": 2447750,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -144,11 +144,11 @@
           "headlines": []
         },
         {
-          "topic": "Gina",
-          "genre": "action_thriller",
-          "subcategory": "action_fight_ranking",
+          "topic": "Aaryan Kelvin",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "fight scene edit shorts",
+          "query_suffix": "funny moments edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -156,7 +156,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 6415013,
+          "yt_views": 854622,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -166,11 +166,11 @@
           "headlines": []
         },
         {
-          "topic": "Carano",
-          "genre": "action_thriller",
-          "subcategory": "action_fight_ranking",
+          "topic": "Like",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "fight scene edit shorts",
+          "query_suffix": "funny moments edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -178,7 +178,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 6415013,
+          "yt_views": 854622,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -188,11 +188,11 @@
           "headlines": []
         },
         {
-          "topic": "Shagird",
-          "genre": "action_thriller",
-          "subcategory": "action_fight_ranking",
+          "topic": "Editing",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "fight scene edit shorts",
+          "query_suffix": "funny moments edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -200,7 +200,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 5350341,
+          "yt_views": 854622,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -210,11 +210,11 @@
           "headlines": []
         },
         {
-          "topic": "Patekar",
-          "genre": "action_thriller",
-          "subcategory": "action_fight_ranking",
+          "topic": "Course",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "fight scene edit shorts",
+          "query_suffix": "funny moments edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -222,7 +222,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 5350341,
+          "yt_views": 854622,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -244,96 +244,96 @@
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
         },
         {
+          "id": "bmlvF4uAiiU",
+          "window": "today",
+          "genre_hint": "fantasy_mythology",
+          "title": "Varaha avatar movie trailer | Epic AI-Generated Teaser Trailer | ghantee media",
+          "channel": "Ghantee Media",
+          "views": 3846476,
+          "duration": 93.0,
+          "url": "https://www.youtube.com/watch?v=bmlvF4uAiiU"
+        },
+        {
           "id": "L7wCy1IOwOw",
           "window": "today",
           "genre_hint": "comedy_sitcom",
           "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 3391774,
+          "views": 3391913,
           "duration": 588.0,
           "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
         },
         {
-          "id": "Gm7fYVXxu5o",
+          "id": "sY5dFGjGkSk",
           "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
-          "channel": "Rotten Tomatoes Coming Soon",
-          "views": 3207503,
-          "duration": 38.0,
-          "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
+          "genre_hint": "fantasy_mythology",
+          "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
+          "channel": "Tales Reforged",
+          "views": 1733625,
+          "duration": 192.0,
+          "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
         },
         {
-          "id": "czG9Xh5tGa0",
+          "id": "FpD9YReYJZQ",
           "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
-          "channel": "Bollywood Climax",
-          "views": 2675348,
-          "duration": 1036.0,
-          "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
-        },
-        {
-          "id": "e6t7MlE7hj0",
-          "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "Rally | An Unreal Engine Action Thriller Short Film",
-          "channel": "Santiago Menghini",
-          "views": 2388666,
-          "duration": 597.0,
-          "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
+          "genre_hint": "drama_prestige",
+          "title": "The Coldest Advice ever given to MAN 👨 ",
+          "channel": "King Ben",
+          "views": 1516316,
+          "duration": 75.0,
+          "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         }
       ],
       "top_yt_week": [
-        {
-          "id": "nCqDdsZY7RA",
-          "window": "week",
-          "genre_hint": "action_thriller",
-          "title": "Battleship | The Final Battle in 4K HDR",
-          "channel": "Universal Pictures",
-          "views": 111250690,
-          "duration": 620.0,
-          "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
-        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28624127,
+          "views": 28624372,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
         {
-          "id": "HK6_l3xjPBg",
+          "id": "_YYmfM2TfUA",
           "window": "week",
-          "genre_hint": "action_thriller",
-          "title": "SONIC Vs ROBOTNIK Best Action Scenes 4K ᴴᴰ",
-          "channel": " Boxoffice ANIMATION ☆ Movie Scenes ",
-          "views": 24059090,
-          "duration": 605.0,
-          "url": "https://www.youtube.com/watch?v=HK6_l3xjPBg"
+          "genre_hint": "sports_underdog",
+          "title": "Rocky (8/10) Movie CLIP - Training Montage (1976) HD",
+          "channel": "Movieclips",
+          "views": 8459496,
+          "duration": 194.0,
+          "url": "https://www.youtube.com/watch?v=_YYmfM2TfUA"
         },
         {
-          "id": "_HZbkdEggHI",
+          "id": "3jqt7MxifiU",
           "window": "week",
-          "genre_hint": "crime_mafia",
-          "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
-          "channel": "Insider",
-          "views": 16257186,
-          "duration": 503.0,
-          "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
+          "genre_hint": "animated_cinema",
+          "title": "[4K] Breaking Bad「Edit」- (Money Trees)",
+          "channel": "Jemartob",
+          "views": 6152164,
+          "duration": 35.0,
+          "url": "https://www.youtube.com/watch?v=3jqt7MxifiU"
         },
         {
-          "id": "nuWDXoSe9Vo",
+          "id": "7Kf2ozcdk3o",
           "window": "week",
-          "genre_hint": "crime_mafia",
-          "title": "Ex-Mob Boss Reviews Mafia Movie Scenes",
-          "channel": "BuzzFeedVideo",
-          "views": 9474270,
-          "duration": 542.0,
-          "url": "https://www.youtube.com/watch?v=nuWDXoSe9Vo"
+          "genre_hint": "sports_underdog",
+          "title": "RED",
+          "channel": "Ritzy Animation",
+          "views": 6020754,
+          "duration": 170.0,
+          "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
+        },
+        {
+          "id": "hIbcd_Fncvw",
+          "window": "week",
+          "genre_hint": "comedy_sitcom",
+          "title": "the office try not to laugh challenge | Comedy Bites",
+          "channel": "Comedy Bites",
+          "views": 5691090,
+          "duration": 501.0,
+          "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
         }
       ],
       "top_yt_month": [
@@ -343,7 +343,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
           "channel": "PAW YTP",
-          "views": 6322585,
+          "views": 6331365,
           "duration": 848.0,
           "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
         },
@@ -353,7 +353,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1516101,
+          "views": 1516317,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -363,7 +363,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "Pakistani Drama Funny Scenes 😂 | Pakistani Drama Comedy 🤣 | Most Funny Moments #funnyvideo",
           "channel": "Mazak Writes",
-          "views": 822777,
+          "views": 825314,
           "duration": 517.0,
           "url": "https://www.youtube.com/watch?v=K_HHTppZzrc"
         },
@@ -373,91 +373,91 @@
           "genre_hint": "comedy_sitcom",
           "title": "Bloopers & Outtakes | Minimum Wage",
           "channel": "American High",
-          "views": 671000,
+          "views": 671259,
           "duration": 521.0,
           "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
         },
         {
-          "id": "_O0FmrKHXWg",
+          "id": "i7GOzuZD9Tc",
           "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
-          "channel": "FX Networks",
-          "views": 418900,
-          "duration": 239.0,
-          "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
+          "genre_hint": "comedy_sitcom",
+          "title": "Aidan Offers to Be Julia’s First Kiss | Minimum Wage | Netflix Philippines",
+          "channel": "Netflix Philippines",
+          "views": 519221,
+          "duration": 110.0,
+          "url": "https://www.youtube.com/watch?v=i7GOzuZD9Tc"
         }
       ],
       "genre_leaderboard": [
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1850.0,
-          "top_topic": "Extraction",
-          "count": 73
-        },
-        {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 716.4,
-          "top_topic": "Back",
-          "count": 37
+          "total_score": 2076.5,
+          "top_topic": "Change",
+          "count": 113
         },
         {
           "genre": "comedy_sitcom",
           "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 582.6,
-          "top_topic": "Arrested Development",
-          "count": 25
+          "total_score": 1108.6,
+          "top_topic": "Taarak Mehta Ka Ooltah",
+          "count": 31
         },
         {
-          "genre": "drama_prestige",
-          "label": "Prestige Drama & Biopics",
-          "total_score": 469.0,
-          "top_topic": "Lines",
-          "count": 13
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 660.0,
+          "top_topic": "Back",
+          "count": 33
         },
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 435.7,
-          "top_topic": "YEON SI EUN",
-          "count": 31
+          "total_score": 560.6,
+          "top_topic": "Teach You a Lesson",
+          "count": 32
         },
         {
           "genre": "animated_cinema",
           "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 433.0,
-          "top_topic": "Kung Fu Panda",
-          "count": 15
+          "total_score": 532.7,
+          "top_topic": "Breaking Bad",
+          "count": 18
         },
         {
           "genre": "crime_mafia",
           "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 419.6,
-          "top_topic": "Ex-Mob",
-          "count": 10
+          "total_score": 529.2,
+          "top_topic": "Mumbai Mafia",
+          "count": 14
         },
         {
           "genre": "fantasy_mythology",
           "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 333.4,
+          "total_score": 416.7,
           "top_topic": "Cinematic",
-          "count": 12
+          "count": 18
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 321.7,
-          "top_topic": "Anger",
-          "count": 10
+          "total_score": 409.9,
+          "top_topic": "Weight",
+          "count": 12
         },
         {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 139.1,
-          "top_topic": "Hostel",
-          "count": 10
+          "total_score": 101.3,
+          "top_topic": "Crystal Lake and Welcome to Derry",
+          "count": 6
+        },
+        {
+          "genre": "drama_prestige",
+          "label": "Prestige Drama & Biopics",
+          "total_score": 75.0,
+          "top_topic": "Filmmakers Behind Lebanon",
+          "count": 5
         },
         {
           "genre": "romance_teen_drama",
@@ -476,75 +476,8 @@
       ]
     },
     "tv_series": {
-      "status": "success",
-      "lead_winner": "My Demon Ep 6",
-      "lead_views": 12492561,
-      "top_candidates": [
-        {
-          "series_name": "My Demon Ep 6",
-          "total_views": 12492561,
-          "clip_count": 1,
-          "top_clip_title": "A demon catches her right when she's about to fall off a building | My Demon Ep 6 | Netflix [ENG]",
-          "top_clip_url": "https://www.youtube.com/watch?v=b9sxqeGXDHA",
-          "max_views": 12492561
-        },
-        {
-          "series_name": "Suits",
-          "total_views": 7943683,
-          "clip_count": 2,
-          "top_clip_title": "Mike Ross' Badass Moments | Suits",
-          "top_clip_url": "https://www.youtube.com/watch?v=ayF0xMAdkOw",
-          "max_views": 4227434
-        },
-        {
-          "series_name": "Breaking BadEdit- (Money Trees",
-          "total_views": 6148979,
-          "clip_count": 1,
-          "top_clip_title": "[4K] Breaking Bad「Edit」- (Money Trees)",
-          "top_clip_url": "https://www.youtube.com/watch?v=3jqt7MxifiU",
-          "max_views": 6148979
-        },
-        {
-          "series_name": "niccolò (baby",
-          "total_views": 6115770,
-          "clip_count": 1,
-          "top_clip_title": "niccolò (baby) | swim",
-          "top_clip_url": "https://www.youtube.com/watch?v=s72LV_J_OiE",
-          "max_views": 6115770
-        },
-        {
-          "series_name": "swim",
-          "total_views": 6115770,
-          "clip_count": 1,
-          "top_clip_title": "niccolò (baby) | swim",
-          "top_clip_url": "https://www.youtube.com/watch?v=s72LV_J_OiE",
-          "max_views": 6115770
-        },
-        {
-          "series_name": "Timeless",
-          "total_views": 1905244,
-          "clip_count": 1,
-          "top_clip_title": "Timeless | Squid Game Season 2 [Edit] 4K",
-          "top_clip_url": "https://www.youtube.com/watch?v=2rsf0_hmfGU",
-          "max_views": 1905244
-        },
-        {
-          "series_name": "Squid Game",
-          "total_views": 1905244,
-          "clip_count": 1,
-          "top_clip_title": "Timeless | Squid Game Season 2 [Edit] 4K",
-          "top_clip_url": "https://www.youtube.com/watch?v=2rsf0_hmfGU",
-          "max_views": 1905244
-        },
-        {
-          "series_name": "Cornered",
-          "total_views": 1837560,
-          "clip_count": 1,
-          "top_clip_title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-          "top_clip_url": "https://www.youtube.com/watch?v=zAjJYkUnTEs",
-          "max_views": 1837560
-        }
-      ]
+      "status": "error",
+      "error": "name 'urllib' is not defined"
     },
     "mentalist_pillar": {
       "status": "success",
@@ -555,216 +488,189 @@
     },
     "song_trends": {
       "status": "success",
-      "lead_winner": "Gimme More",
-      "lead_views": 2506888,
+      "lead_winner": "Breathe",
+      "lead_views": 507948,
       "top_candidates": [
         {
-          "song_name": "Gimme More",
-          "banner_title": "RANKING THE BEST GIMME MORE TREND EDITS",
-          "total_views": 2506888,
-          "virality_score": 101.98,
+          "song_name": "Breathe",
+          "banner_title": "RANKING THE BEST BREATHE TREND EDITS",
+          "total_views": 507948,
+          "virality_score": 104.26,
           "edits": [
             {
-              "id": "ig_DCR2x7BtwKp",
+              "id": "ig_CMpUbBspmfY",
               "platform": "instagram",
-              "title": "Video by raidessq",
-              "creator": "@seungmin<3 (Insta)",
-              "views": 1984928,
-              "duration": 15.0,
-              "url": "https://www.instagram.com/reel/DCR2x7BtwKp/"
+              "title": "Breathe trend edit shorts edit Instagram Edit",
+              "creator": "Instagram Creator",
+              "views": 20000,
+              "duration": 18.0,
+              "url": "https://www.instagram.com/reel/CMpUbBspmfY/"
             },
+            {
+              "id": "tt_7461938023077317921",
+              "platform": "tiktok",
+              "title": "When I Breathe You Breathe Dance Trend Explained | TikTok",
+              "creator": "@rosie_rgm (TikTok)",
+              "views": 25000,
+              "duration": 20.0,
+              "url": "https://www.tiktok.com/@rosie_rgm/video/7461938023077317921"
+            },
+            {
+              "id": "yt_hv-UKNkrdww",
+              "platform": "youtube",
+              "title": "BREATHE | GL2 | Animation",
+              "creator": "@YUNO",
+              "views": 462948,
+              "duration": 46.0,
+              "url": "https://www.youtube.com/watch?v=hv-UKNkrdww"
+            }
+          ]
+        },
+        {
+          "song_name": "goosebumps",
+          "banner_title": "RANKING THE BEST GOOSEBUMPS TREND EDITS",
+          "total_views": 215359,
+          "virality_score": 82.57,
+          "edits": [
+            {
+              "id": "yt_LRTKpEEM-7s",
+              "platform": "youtube",
+              "title": "G O O S E B U M P S 🙌 - Trend By Tr Raja❣️",
+              "creator": "@TECHNICALRAJA",
+              "views": 205028,
+              "duration": 13.0,
+              "url": "https://www.youtube.com/watch?v=LRTKpEEM-7s"
+            },
+            {
+              "id": "yt_RM0oUMyzSH8",
+              "platform": "youtube",
+              "title": "Dexter Morgan | Goosebumps | EDIT | Dexter Morgan Is Alive | Literally Me | HD60FPS",
+              "creator": "@Mygoat",
+              "views": 10331,
+              "duration": 55.0,
+              "url": "https://www.youtube.com/watch?v=RM0oUMyzSH8"
+            }
+          ]
+        },
+        {
+          "song_name": "get naked",
+          "banner_title": "RANKING THE BEST GET NAKED TREND EDITS",
+          "total_views": 70000,
+          "virality_score": 81.09,
+          "edits": [
+            {
+              "id": "ig_C3oCSW2vzaB",
+              "platform": "instagram",
+              "title": "get naked trend edit shorts edit Instagram Edit",
+              "creator": "Instagram Creator",
+              "views": 20000,
+              "duration": 18.0,
+              "url": "https://www.instagram.com/reel/C3oCSW2vzaB/"
+            },
+            {
+              "id": "tt_7131298856586775810",
+              "platform": "tiktok",
+              "title": "Get naked😁 | TikTok",
+              "creator": "@evamillersha (TikTok)",
+              "views": 25000,
+              "duration": 20.0,
+              "url": "https://www.tiktok.com/@evamillersha/video/7131298856586775810"
+            },
+            {
+              "id": "tt_7394870999767928096",
+              "platform": "tiktok",
+              "title": "Devon Lee Naked Cobra Kai - Season 6 Edit | TikTok",
+              "creator": "@lockinfilms (TikTok)",
+              "views": 25000,
+              "duration": 20.0,
+              "url": "https://www.tiktok.com/@lockinfilms/video/7394870999767928096"
+            }
+          ]
+        },
+        {
+          "song_name": "XTC",
+          "banner_title": "RANKING THE BEST XTC TREND EDITS",
+          "total_views": 46683,
+          "virality_score": 78.72,
+          "edits": [
+            {
+              "id": "ig_DCEmV05virG",
+              "platform": "instagram",
+              "title": "XTC trend edit shorts edit Instagram Edit",
+              "creator": "Instagram Creator",
+              "views": 20000,
+              "duration": 18.0,
+              "url": "https://www.instagram.com/reel/DCEmV05virG/"
+            },
+            {
+              "id": "yt_yyObAcJE02A",
+              "platform": "youtube",
+              "title": "my little fantasy (feels like XTC)",
+              "creator": "@windowsMLG",
+              "views": 6683,
+              "duration": 47.0,
+              "url": "https://www.youtube.com/watch?v=yyObAcJE02A"
+            },
+            {
+              "id": "ig_Db4JiLip3XI",
+              "platform": "instagram",
+              "title": "XTC trend edit shorts edit Instagram Edit",
+              "creator": "Instagram Creator",
+              "views": 20000,
+              "duration": 18.0,
+              "url": "https://www.instagram.com/reel/Db4JiLip3XI/"
+            }
+          ]
+        },
+        {
+          "song_name": "wine pon you",
+          "banner_title": "RANKING THE BEST WINE PON YOU TREND EDITS",
+          "total_views": 122378,
+          "virality_score": 78.13,
+          "edits": [
+            {
+              "id": "yt_SkO0bDLUA-4",
+              "platform": "youtube",
+              "title": "Neymar jr X Wine Pon You .............(MUST WATCH)",
+              "creator": "@rayancapcut",
+              "views": 84457,
+              "duration": 17.0,
+              "url": "https://www.youtube.com/watch?v=SkO0bDLUA-4"
+            },
+            {
+              "id": "yt_25mXF7l4ctY",
+              "platform": "youtube",
+              "title": "Wine Pon You - Audio Edit",
+              "creator": "@swqsuga",
+              "views": 25390,
+              "duration": 19.0,
+              "url": "https://www.youtube.com/watch?v=25mXF7l4ctY"
+            },
+            {
+              "id": "yt_ahPA1Z6gGxo",
+              "platform": "youtube",
+              "title": "neymar - doja cat wine pon you edit - sanyprod",
+              "creator": "@versatil",
+              "views": 12531,
+              "duration": 18.0,
+              "url": "https://www.youtube.com/watch?v=ahPA1Z6gGxo"
+            }
+          ]
+        },
+        {
+          "song_name": "gimmie more",
+          "banner_title": "RANKING THE BEST GIMMIE MORE TREND EDITS",
+          "total_views": 25000,
+          "virality_score": 68.17,
+          "edits": [
             {
               "id": "tt_6819185759522688261",
               "platform": "tiktok",
               "title": "#greenscreenvideo i made a remix to britney spears gimmie more... it k... | gimme more rem",
-              "creator": "@tiktok_creator (TikTok)",
+              "creator": "@slayyyter (TikTok)",
               "views": 25000,
               "duration": 20.0,
-              "url": "https://www.tiktok.com/video/6819185759522688261"
-            },
-            {
-              "id": "yt_w1GVnWZMpNs",
-              "platform": "youtube",
-              "title": "Gimme More - Britney Spears [Edit Audio]「Instrumental」",
-              "creator": "@HanEditx",
-              "views": 496960,
-              "duration": 36.0,
-              "url": "https://www.youtube.com/watch?v=w1GVnWZMpNs"
-            }
-          ]
-        },
-        {
-          "song_name": "Stateside",
-          "banner_title": "RANKING THE BEST STATESIDE TREND EDITS",
-          "total_views": 1788848,
-          "virality_score": 99.74,
-          "edits": [
-            {
-              "id": "yt_z1aVQJJhCK8",
-              "platform": "youtube",
-              "title": "STATESIDE ANIMATION MEME",
-              "creator": "@Emmaartly",
-              "views": 1506968,
-              "duration": 46.0,
-              "url": "https://www.youtube.com/watch?v=z1aVQJJhCK8"
-            },
-            {
-              "id": "yt_fMmGKJUeR3Q",
-              "platform": "youtube",
-              "title": "STATESIDE ෆ",
-              "creator": "@chewy໒꒱",
-              "views": 276261,
-              "duration": 45.0,
-              "url": "https://www.youtube.com/watch?v=fMmGKJUeR3Q"
-            },
-            {
-              "id": "yt_qpJxOjFkeh4",
-              "platform": "youtube",
-              "title": "STATESIDE VIRAL EDIT TREND/ Tiktok Velocity Edit (alight motion)",
-              "creator": "@saranie",
-              "views": 5619,
-              "duration": 35.0,
-              "url": "https://www.youtube.com/watch?v=qpJxOjFkeh4"
-            }
-          ]
-        },
-        {
-          "song_name": "Pop dat thang",
-          "banner_title": "RANKING THE BEST POP DAT THANG TREND EDITS",
-          "total_views": 1405188,
-          "virality_score": 98.26,
-          "edits": [
-            {
-              "id": "ig_DXxb7FIpC-R",
-              "platform": "instagram",
-              "title": "Video by dababy",
-              "creator": "@KIRK (Insta)",
-              "views": 1319968,
-              "duration": 15.0,
-              "url": "https://www.instagram.com/reel/DXxb7FIpC-R/"
-            },
-            {
-              "id": "yt_3JQ7tWtDYw4",
-              "platform": "youtube",
-              "title": "Dancing- pop that thang caked up",
-              "creator": "@HarleyMariee",
-              "views": 84924,
-              "duration": 28.0,
-              "url": "https://www.youtube.com/watch?v=3JQ7tWtDYw4"
-            },
-            {
-              "id": "ig_DYAQMxNu8fx",
-              "platform": "instagram",
-              "title": "Video by des_serross_4",
-              "creator": "@DesireeSerros|TexasRealtor🏘️ (Insta)",
-              "views": 296,
-              "duration": 15.0,
-              "url": "https://www.instagram.com/reel/DYAQMxNu8fx/"
-            }
-          ]
-        },
-        {
-          "song_name": "Let me love you",
-          "banner_title": "RANKING THE BEST LET ME LOVE YOU TREND EDITS",
-          "total_views": 405736,
-          "virality_score": 89.71,
-          "edits": [
-            {
-              "id": "ig_DRaJbXXD9BU",
-              "platform": "instagram",
-              "title": "Video by alonsoruva",
-              "creator": "@AlonsoRuiz (Insta)",
-              "views": 399536,
-              "duration": 15.0,
-              "url": "https://www.instagram.com/reel/DRaJbXXD9BU/"
-            },
-            {
-              "id": "yt_Ot-pSBT99SU",
-              "platform": "youtube",
-              "title": "\"GTA 5 STYLE EDIT\" Tiktok Trend Edit Base | Alight Motion (preset + XML).",
-              "creator": "@Jannefs",
-              "views": 6112,
-              "duration": 33.0,
-              "url": "https://www.youtube.com/watch?v=Ot-pSBT99SU"
-            },
-            {
-              "id": "ig_Dfw2cPYKtVi",
-              "platform": "instagram",
-              "title": "Video by solaymane.aba",
-              "creator": "@solaymane|سليمان (Insta)",
-              "views": 88,
-              "duration": 15.0,
-              "url": "https://www.instagram.com/reel/Dfw2cPYKtVi/"
-            }
-          ]
-        },
-        {
-          "song_name": "Ponyboy",
-          "banner_title": "RANKING THE BEST PONYBOY TREND EDITS",
-          "total_views": 899581,
-          "virality_score": 86.52,
-          "edits": [
-            {
-              "id": "ig_DByZ8opy1w3",
-              "platform": "instagram",
-              "title": "Video by nightedits._9",
-              "creator": "@𝐍𝐈𝐆𝐇𝐓 (Insta)",
-              "views": 5856,
-              "duration": 15.0,
-              "url": "https://www.instagram.com/reel/DByZ8opy1w3/"
-            },
-            {
-              "id": "tt_7234619208158416155",
-              "platform": "tiktok",
-              "title": "#PONY + #JOHNNY ; lalala okokok — i’m so early to this trend 🥱🥱 || #... | ponyboy x johnny",
-              "creator": "@tiktok_creator (TikTok)",
-              "views": 25000,
-              "duration": 20.0,
-              "url": "https://www.tiktok.com/video/7234619208158416155"
-            },
-            {
-              "id": "yt_8qm6Pn9kYas",
-              "platform": "youtube",
-              "title": "Ponyboy | Sophie | Choreography by Isaiah Southall",
-              "creator": "@IsaiahSouthall",
-              "views": 868725,
-              "duration": 24.0,
-              "url": "https://www.youtube.com/watch?v=8qm6Pn9kYas"
-            }
-          ]
-        },
-        {
-          "song_name": "Here",
-          "banner_title": "RANKING THE BEST HERE TREND EDITS",
-          "total_views": 50131,
-          "virality_score": 73.99,
-          "edits": [
-            {
-              "id": "tt_7554861380839525663",
-              "platform": "tiktok",
-              "title": "“Wait I need a minute…”",
-              "creator": "@Guillaume (TikTok)",
-              "views": 25000,
-              "duration": 20.0,
-              "url": "https://www.tiktok.com/video/7554861380839525663"
-            },
-            {
-              "id": "yt_NXKiai4LxC0",
-              "platform": "youtube",
-              "title": "Here I am (TikTok Trend) – Scaramouche edit",
-              "creator": "@Eveᰔ.ᐟ",
-              "views": 131,
-              "duration": 17.0,
-              "url": "https://www.youtube.com/watch?v=NXKiai4LxC0"
-            },
-            {
-              "id": "tt_7546819393850805535",
-              "platform": "tiktok",
-              "title": "“Wait I need a minute…”",
-              "creator": "@Guillaume (TikTok)",
-              "views": 25000,
-              "duration": 20.0,
-              "url": "https://www.tiktok.com/video/7546819393850805535"
+              "url": "https://www.tiktok.com/@slayyyter/video/6819185759522688261"
             }
           ]
         }
@@ -772,58 +678,46 @@
     }
   },
   "summary": {
-    "cinema_leader": "Lines",
-    "tv_series_leader": "My Demon Ep 6",
+    "cinema_leader": "Taarak Mehta Ka Ooltah",
+    "tv_series_leader": "N/A",
     "mentalist_episode": 8,
-    "song_trend_leader": "Gimme More"
+    "song_trend_leader": "Breathe"
   },
   "llm_brain": {
     "breaking_event_detected": true,
     "breaking_winner": {
-      "topic": "Avengers Doomsday",
+      "topic": "Avengers: Doomsday",
       "genre": "superhero_scifi",
-      "hype_score": 92.0,
+      "hype_score": 100,
       "urgency_level": "BREAKING_IMMEDIATE",
-      "proof_rationale": "High velocity trailer queries and Marvel fandom anticipation across Reddit and YouTube.",
-      "recommended_format": "edit_ranking",
+      "proof_rationale": "The official 'Avengers: Doomsday | Final Trailer' released by Marvel Entertainment has amassed an astounding 69,781,233 views, with a mirror by Rotten Tomatoes Trailers adding another 1.5M+ views, unequivocally demonstrating extreme global hype and immediate virality.",
+      "recommended_format": "release_hype",
       "harvest_queries": [
-        "Avengers Doomsday edit #shorts",
-        "Doctor Doom edit #shorts",
-        "Avengers Doomsday trailer edit"
+        "Avengers Doomsday trailer reaction #shorts",
+        "Avengers Doomsday best moments #shorts",
+        "Avengers Doomsday theories #shorts",
+        "Marvel Cinematic Universe edits #shorts",
+        "Avengers Doomsday character edits #shorts"
       ],
-      "high_ctr_title": "Ranking Best Avengers Doomsday Edits! 🔥💀 #shorts #naofloppa #shortsfeed",
-      "pinned_debate_comment": "👇 Did #1 deserve the top spot, or is Doctor Doom taking over? Drop your thoughts!"
+      "high_ctr_title": "Avengers: Doomsday Final Trailer Breakdown! 🔥🤯 #shorts #marvel #avengers",
+      "pinned_debate_comment": "Who do you think will make the ultimate sacrifice in Avengers: Doomsday? 👇 #Marvel #Avengers"
     },
     "top_ranked_contenders": [
       {
-        "topic": "Avengers Doomsday",
-        "genre": "superhero_scifi",
-        "hype_score": 92.0,
-        "urgency_level": "BREAKING_IMMEDIATE",
-        "proof_rationale": "High velocity trailer queries and Marvel fandom anticipation across Reddit and YouTube.",
-        "recommended_format": "edit_ranking",
-        "harvest_queries": [
-          "Avengers Doomsday edit #shorts",
-          "Doctor Doom edit #shorts",
-          "Avengers Doomsday trailer edit"
-        ],
-        "high_ctr_title": "Ranking Best Avengers Doomsday Edits! 🔥💀 #shorts #naofloppa #shortsfeed",
-        "pinned_debate_comment": "👇 Did #1 deserve the top spot, or is Doctor Doom taking over? Drop your thoughts!"
-      },
-      {
-        "topic": "Godzilla",
-        "genre": "action_thriller",
-        "hype_score": 88.0,
+        "topic": "Panchayat Season 5",
+        "genre": "drama_comedy",
+        "hype_score": 85,
         "urgency_level": "TRENDING_HIGH",
-        "proof_rationale": "Consistent multi-hundred-thousand view fan edit spikes across YouTube Shorts.",
-        "recommended_format": "edit_ranking",
+        "proof_rationale": "The official trailer for 'Panchayat Season 5' by Prime Video India has garnered 38,490,172 views, indicating significant regional interest and strong trending potential.",
+        "recommended_format": "release_hype",
         "harvest_queries": [
-          "Godzilla edit #shorts",
-          "Godzilla badass edit #shorts"
+          "Panchayat Season 5 trailer #shorts",
+          "Panchayat best moments #shorts",
+          "Panchayat funny scenes #shorts"
         ]
       }
     ],
-    "reasoning_summary": "Heuristic fallback prioritizing global franchise blockbuster momentum.",
-    "timestamp_utc": "2026-11-26T08:50:34Z"
+    "reasoning_summary": "The cultural pulse is overwhelmingly dominated by the 'Avengers: Doomsday' final trailer, which has achieved nearly 70 million views, signaling a massive, immediate global event. While 'Panchayat Season 5' shows strong regional virality with over 38 million views, it does not match the global cinematic impact of a new Avengers trailer. No other signals from trade news or Reddit indicate a comparable breaking event.",
+    "timestamp_utc": "2026-11-28T14:49:50Z"
   }
 }
