@@ -328,6 +328,20 @@ def _harvest_for_topic(
     except Exception as e:
         logging.warning(f"  TikTok scout skipped: {e}")
 
+    # Additional Harvesters: Facebook Reels/Watch + Reddit Video Clips
+    try:
+        from clip_harvester import scout_fb_ig_fallback, scout_reddit_memes_and_clips
+        fb_cands = scout_fb_ig_fallback(ig_query, count=2)
+        if fb_cands:
+            logging.info(f"  📘 Facebook/IG fallback scouted: {len(fb_cands)}")
+            _extend_unique(fb_cands)
+        rd_cands = scout_reddit_memes_and_clips(topic=topic, count=2, video_only=True)
+        if rd_cands:
+            logging.info(f"  👽 Reddit video scouted: {len(rd_cands)}")
+            _extend_unique(rd_cands)
+    except Exception:
+        pass
+
     by_plat = {"youtube": [], "tiktok": [], "instagram": []}
     for c in raw_candidates:
         by_plat.setdefault(c.get("platform", "youtube"), []).append(c)
