@@ -1,5 +1,5 @@
 {
-  "scan_time_utc": "2026-11-28T11:33:55Z",
+  "scan_time_utc": "2026-11-28T13:15:40Z",
   "categories": {
     "cinema": {
       "status": "success",
@@ -20,7 +20,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1256643,
+          "yt_views": 1256700,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -43,7 +43,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1256643,
+          "yt_views": 1256700,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -66,7 +66,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1256643,
+          "yt_views": 1256700,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -89,7 +89,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1256643,
+          "yt_views": 1256700,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -100,7 +100,7 @@
           "headlines": []
         },
         {
-          "topic": "Wolf Pack Ambush",
+          "topic": "Extraction",
           "genre": "action_thriller",
           "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
@@ -112,7 +112,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3392204,
+          "yt_views": 6415013,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -122,7 +122,7 @@
           "headlines": []
         },
         {
-          "topic": "HEART OF THE BEAST",
+          "topic": "Guard",
           "genre": "action_thriller",
           "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
@@ -134,7 +134,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3392204,
+          "yt_views": 6415013,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -144,11 +144,11 @@
           "headlines": []
         },
         {
-          "topic": "Arrested Development",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "Gina",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
+          "query_suffix": "fight scene edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -156,7 +156,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 2215766,
+          "yt_views": 6415013,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -166,11 +166,11 @@
           "headlines": []
         },
         {
-          "topic": "Chosen",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "Carano",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
+          "query_suffix": "fight scene edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -178,7 +178,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 286108,
+          "yt_views": 6415013,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -188,44 +188,46 @@
           "headlines": []
         },
         {
-          "topic": "Ex-Mob",
-          "genre": "crime_mafia",
-          "subcategory": "crime_coldest_boss_ranking",
+          "topic": "Shagird",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 69.0,
+          "query_suffix": "fight scene edit shorts",
+          "score": 70.0,
           "horizons": {
-            "3d": 97.5,
+            "3d": 100.0,
             "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 25731394,
+          "yt_views": 5350341,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
+            "YT-Today",
             "YT-Week"
           ],
           "headlines": []
         },
         {
-          "topic": "Cinematic",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
+          "topic": "Patekar",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 67.95,
+          "query_suffix": "fight scene edit shorts",
+          "score": 70.0,
           "horizons": {
             "3d": 100.0,
-            "7d": 93.2,
+            "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 1755609,
+          "yt_views": 5350341,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
-            "YT-Today"
+            "YT-Today",
+            "YT-Week"
           ],
           "headlines": []
         }
@@ -237,7 +239,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5691077,
+          "views": 5691090,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
         },
@@ -247,7 +249,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 3391705,
+          "views": 3391774,
           "duration": 588.0,
           "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
         },
@@ -257,7 +259,7 @@
           "genre_hint": "action_thriller",
           "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
           "channel": "Rotten Tomatoes Coming Soon",
-          "views": 3207407,
+          "views": 3207503,
           "duration": 38.0,
           "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
         },
@@ -267,7 +269,7 @@
           "genre_hint": "action_thriller",
           "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
           "channel": "Bollywood Climax",
-          "views": 2675096,
+          "views": 2675348,
           "duration": 1036.0,
           "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
         },
@@ -277,7 +279,7 @@
           "genre_hint": "action_thriller",
           "title": "Rally | An Unreal Engine Action Thriller Short Film",
           "channel": "Santiago Menghini",
-          "views": 2388646,
+          "views": 2388666,
           "duration": 597.0,
           "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
         }
@@ -289,7 +291,7 @@
           "genre_hint": "action_thriller",
           "title": "Battleship | The Final Battle in 4K HDR",
           "channel": "Universal Pictures",
-          "views": 111248735,
+          "views": 111250690,
           "duration": 620.0,
           "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
         },
@@ -299,7 +301,7 @@
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28623922,
+          "views": 28624127,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
@@ -309,19 +311,9 @@
           "genre_hint": "action_thriller",
           "title": "SONIC Vs ROBOTNIK Best Action Scenes 4K ᴴᴰ",
           "channel": " Boxoffice ANIMATION ☆ Movie Scenes ",
-          "views": 24055830,
+          "views": 24059090,
           "duration": 605.0,
           "url": "https://www.youtube.com/watch?v=HK6_l3xjPBg"
-        },
-        {
-          "id": "ju0DMF4Vhfc",
-          "window": "week",
-          "genre_hint": "action_thriller",
-          "title": "All the Best Scenes from The Super Mario Bros. Movie 🌀 4K",
-          "channel": "Boxoffice Movie Scenes",
-          "views": 21335417,
-          "duration": 608.0,
-          "url": "https://www.youtube.com/watch?v=ju0DMF4Vhfc"
         },
         {
           "id": "_HZbkdEggHI",
@@ -329,9 +321,19 @@
           "genre_hint": "crime_mafia",
           "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
           "channel": "Insider",
-          "views": 16257134,
+          "views": 16257186,
           "duration": 503.0,
           "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
+        },
+        {
+          "id": "nuWDXoSe9Vo",
+          "window": "week",
+          "genre_hint": "crime_mafia",
+          "title": "Ex-Mob Boss Reviews Mafia Movie Scenes",
+          "channel": "BuzzFeedVideo",
+          "views": 9474270,
+          "duration": 542.0,
+          "url": "https://www.youtube.com/watch?v=nuWDXoSe9Vo"
         }
       ],
       "top_yt_month": [
@@ -341,7 +343,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
           "channel": "PAW YTP",
-          "views": 6316276,
+          "views": 6322585,
           "duration": 848.0,
           "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
         },
@@ -351,7 +353,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1515978,
+          "views": 1516101,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -361,7 +363,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "Pakistani Drama Funny Scenes 😂 | Pakistani Drama Comedy 🤣 | Most Funny Moments #funnyvideo",
           "channel": "Mazak Writes",
-          "views": 819474,
+          "views": 822777,
           "duration": 517.0,
           "url": "https://www.youtube.com/watch?v=K_HHTppZzrc"
         },
@@ -371,7 +373,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "Bloopers & Outtakes | Minimum Wage",
           "channel": "American High",
-          "views": 670816,
+          "views": 671000,
           "duration": 521.0,
           "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
         },
@@ -381,7 +383,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 418881,
+          "views": 418900,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         }
@@ -390,83 +392,83 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 2326.8,
-          "top_topic": "Wolf Pack Ambush",
-          "count": 115
-        },
-        {
-          "genre": "comedy_sitcom",
-          "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 727.2,
-          "top_topic": "Arrested Development",
-          "count": 33
+          "total_score": 1850.0,
+          "top_topic": "Extraction",
+          "count": 73
         },
         {
           "genre": "superhero_scifi",
           "label": "Superhero & Sci-Fi",
-          "total_score": 554.9,
+          "total_score": 716.4,
           "top_topic": "Back",
-          "count": 30
+          "count": 37
         },
         {
-          "genre": "world_indian_cinema",
-          "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 509.2,
-          "top_topic": "Mayya Mayya",
-          "count": 34
+          "genre": "comedy_sitcom",
+          "label": "Comedy, Sitcoms & Cast Memes",
+          "total_score": 582.6,
+          "top_topic": "Arrested Development",
+          "count": 25
         },
         {
           "genre": "drama_prestige",
           "label": "Prestige Drama & Biopics",
-          "total_score": 436.8,
+          "total_score": 469.0,
           "top_topic": "Lines",
-          "count": 11
+          "count": 13
         },
         {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 380.6,
-          "top_topic": "Ex-Mob",
-          "count": 9
+          "genre": "world_indian_cinema",
+          "label": "Indian Cinema, K-Drama & Global Hits",
+          "total_score": 435.7,
+          "top_topic": "YEON SI EUN",
+          "count": 31
         },
         {
           "genre": "animated_cinema",
           "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 380.1,
+          "total_score": 433.0,
           "top_topic": "Kung Fu Panda",
-          "count": 13
+          "count": 15
         },
         {
-          "genre": "sports_underdog",
-          "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 374.7,
-          "top_topic": "Weight",
-          "count": 11
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 419.6,
+          "top_topic": "Ex-Mob",
+          "count": 10
         },
         {
           "genre": "fantasy_mythology",
           "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 341.4,
+          "total_score": 333.4,
           "top_topic": "Cinematic",
-          "count": 20
+          "count": 12
+        },
+        {
+          "genre": "sports_underdog",
+          "label": "Sports Movies, Boxing, Racing & Comebacks",
+          "total_score": 321.7,
+          "top_topic": "Anger",
+          "count": 10
         },
         {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 166.8,
-          "top_topic": "JAFF Market",
-          "count": 11
-        },
-        {
-          "genre": "war_historical",
-          "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 35.5,
-          "top_topic": "Physique",
-          "count": 1
+          "total_score": 139.1,
+          "top_topic": "Hostel",
+          "count": 10
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
+          "total_score": 0.0,
+          "top_topic": "",
+          "count": 0
+        },
+        {
+          "genre": "war_historical",
+          "label": "War Epics, Battles & Historical Biopics",
           "total_score": 0.0,
           "top_topic": "",
           "count": 0
