@@ -106,6 +106,7 @@ CATEGORY_SKILLS: Dict[str, Dict[str, Any]] = {
         ),
         "audio_rules": "ZERO VOICEOVER. 100% preserve trending song/phonk audio with 48kHz +3% Anti-CID shield, smooth afade transitions, and -14.0 LUFS.",
         "rejection_criteria": "Reject Roblox/Free Fire/gaming edits, static lyric-only images, heavy TikTok watermark spam, or low-effort status clips.",
+        "reference_examples": "GOOD: 'Paparazzi Spider-Verse 4K Velocity Edit', 'Starboy Batman Beat-Drop Edit'. BAD: 'Concert vlog', '2D cartoon meme', 'Roblox status', '3D medical explainer'.",
         "text_spec": (
             "HEADER (y=110..168): Clean stroked uppercase Impact/Arial-Bold (NO boxy border), Line 1 White + Line 2 Gold (#FFD700), "
             "matching subcategory ('RANKING THE BEST <SONG> TREND EDITS' or '<FRANCHISE> <SONG> EDITS'). "
@@ -140,5 +141,6 @@ def format_skill_prompt_block(topic: str, pillar_day: int = 0) -> str:
         f"- AUDIO SPEC: {skill['audio_rules']}\n"
         f"- TEXT & TYPOGRAPHY SPEC: {skill['text_spec']}\n"
         f"- REJECTION CRITERIA: {skill['rejection_criteria']}\n"
+        f"- REFERENCE EXAMPLES (what to fetch vs reject): {skill.get('reference_examples', 'GOOD: High-contrast 4K fan edits/iconic scenes matching topic. BAD: 2D cartoon memes, concert vlogs, 3D medical explainers, gaming/Roblox, fake AI trailers.')}\n"
         f"- HUD LABEL STYLE (2-3 words, unique per clip): {', '.join(skill['hud_label_examples'])}"
     )

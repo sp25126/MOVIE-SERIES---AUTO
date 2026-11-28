@@ -295,9 +295,9 @@ def _harvest_for_topic(
         for offset in range(min(4, len(themes))):
             queries.append(themes[(done + offset) % len(themes)])
     elif curr_day == 4:
-        queries = [f"{topic} trend edit shorts", f"{topic} audio edit shorts"]
+        queries = [f"{topic} 4k velocity edit #shorts", f"{topic} audio edit #shorts"]
     else:
-        queries = [f"{topic} {q_suffix}", f"{topic} edit shorts", f"{topic} viral edit shorts"]
+        queries = [f"{topic} 4k edit #shorts", f"{topic} badass edit #shorts", f"{topic} {q_suffix}"]
 
     raw_candidates: list[dict] = []
     seen_ids: set[str] = set()

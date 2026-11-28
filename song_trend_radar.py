@@ -79,9 +79,13 @@ def extract_trending_song_names_from_social_buzz() -> List[str]:
 
 
 def scout_song_creator_edits(query: str, count: int = 5) -> List[dict]:
-    """Scouts multi-platform creator edits (Instagram Reels, TikTok, YouTube) matching a query."""
+    """Scouts multi-platform creator edits (Instagram Reels, TikTok, YouTube) matching a query, excluding used history."""
     edits = []
-    seen = set()
+    try:
+        from clip_harvester import _load_history
+        seen = set(_load_history())
+    except Exception:
+        seen = set()
 
     # 1. Instagram Reels scout
     try:
@@ -124,9 +128,10 @@ def scout_song_creator_edits(query: str, count: int = 5) -> List[dict]:
                     continue
 
                 vid = d.get("id")
-                if not vid or vid in seen:
+                if not vid or vid in seen or f"yt_{vid}" in seen:
                     continue
                 seen.add(vid)
+                seen.add(f"yt_{vid}")
 
                 title = d.get("title") or ""
                 low_t = title.lower()
