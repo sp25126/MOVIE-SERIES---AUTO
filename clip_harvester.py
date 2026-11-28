@@ -396,7 +396,8 @@ def download_clip(candidate: dict, out_dir: Path | None = None, browser_cookies:
 def _matches_topic(candidate: dict, required_topic: str, allowed_entities: list[str] | None = None) -> bool:
     if not required_topic and not allowed_entities:
         return True
-    hay = f"{candidate.get('title', '')} {candidate.get('creator', '')} {candidate.get('description', '')}".lower()
+    # Match against title + description (NOT creator handle alone, which causes @unreal.files false positives)
+    hay = f"{candidate.get('title', '')} {candidate.get('description', '')}".lower()
     if candidate.get("platform") in ("instagram", "tiktok") and any(t in hay for t in [ent.lower() for ent in (allowed_entities or [required_topic])]):
         return True
 

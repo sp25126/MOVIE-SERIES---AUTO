@@ -112,6 +112,8 @@ GENERIC_SINGLE_WORDS = {
     # Common edit/search query tags & buzzwords
     "multifandom", "badass", "mafia", "animation", "animated", "status", "attitude", "fight",
     "rally", "drift", "racing", "car", "cars", "bike", "bikes", "supra",
+    "unreal", "unbelievable", "shocking", "ultimate", "legendary", "iconic", "amazing",
+    "story", "stories", "fact", "facts", "performance", "concert", "vlog", "cartoon",
 }
 
 

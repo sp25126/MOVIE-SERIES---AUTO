@@ -255,7 +255,7 @@ def _analyze_with_qwen2_vl(
         f"Candidate clip: '{clip_title}' | Topic: '{topic}' | Total Duration: {duration:.1f}s.\n"
         f"The {len(sample_frames)} sequential images above are at timestamps: {ts_list}.\n"
         f"Tasks:\n"
-        f"1. Reject (approved=false) ONLY if static text-only slideshow, sideways/rotated video, heavy watermark spam, or completely off-topic.\n"
+        f"1. Reject (approved=false) if the footage is NOT genuinely about '{topic}' (e.g. reject 2D cartoon memes, concert vlogs, 3D medical explainers, gaming, sideways video, static slideshows, or heavy watermark spam).\n"
         f"2. Choose optimal_cut.start_sec (skip black fade-in or static intro card) and optimal_cut.end_sec (cut before creator outro/subscribe card).\n"
         f"3. Write a punchy 2-3 word scene_label (never 'Edit #1').\n"
         f"Output ONLY valid JSON: "
