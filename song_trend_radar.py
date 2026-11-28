@@ -72,9 +72,8 @@ def extract_trending_song_names_from_social_buzz() -> List[str]:
         except Exception as e:
             logger.debug(f"[Song Radar] Discovery error ({probe}): {e}")
 
-    fallback_pool = ["Starboy", "Paparazzi", "Memory Reboot", "Timeless", "Montagem", "Softcore", "Love Me", "Gata Only"]
-    for s in fallback_pool:
-        discovered_songs[s] = discovered_songs.get(s, 1)
+    if not discovered_songs:
+        raise RuntimeError("[Song Radar] Zero trending songs discovered from live social probes.")
 
     return sorted(discovered_songs.keys(), key=lambda x: discovered_songs[x], reverse=True)[:12]
 

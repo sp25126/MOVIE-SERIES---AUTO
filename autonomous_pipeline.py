@@ -52,34 +52,6 @@ SONG_SUBCATEGORIES = [
     "one_franchise_multi_song_edits",
 ]
 
-CINEMA_FALLBACK_POOL = [
-    {"topic": "Dune", "genre": "superhero_scifi", "recommended_format": "edit_ranking", "query_suffix": "edit shorts"},
-    {"topic": "Oppenheimer", "genre": "drama_prestige", "recommended_format": "scene_commentary", "query_suffix": "edit shorts"},
-    {"topic": "Interstellar", "genre": "superhero_scifi", "recommended_format": "edit_ranking", "query_suffix": "edit shorts"},
-    {"topic": "John Wick", "genre": "action_thriller", "recommended_format": "edit_ranking", "query_suffix": "fight scene edit shorts"},
-    {"topic": "Spider-Verse", "genre": "animated_cinema", "recommended_format": "edit_ranking", "query_suffix": "edit shorts"},
-]
-
-TV_FALLBACK_POOL = [
-    "Breaking Bad",
-    "Suits",
-    "Peaky Blinders",
-    "Stranger Things",
-    "Squid Game",
-    "Yellowstone",
-    "Dexter",
-]
-
-SONG_FALLBACK_POOL = [
-    "Starboy",
-    "Paparazzi",
-    "Memory Reboot",
-    "Timeless",
-    "Montagem",
-    "Softcore",
-    "Love Me",
-]
-
 
 def load_cadence_state() -> dict:
     if CADENCE_STATE_FILE.exists():
@@ -245,14 +217,7 @@ def _build_cinema_candidates(digest: dict, topic_override: str, used_set: set[st
     for c in fresh + stale:
         _push(c)
 
-    # 3. Curated fallback pool
-    for fb in CINEMA_FALLBACK_POOL:
-        if fb["topic"].lower() not in used_set:
-            _push(fb)
-    for fb in CINEMA_FALLBACK_POOL:
-        _push(fb)
-
-    return candidates[:6]
+    return candidates[:8]
 
 
 def _build_tv_candidates(digest: dict, topic_override: str, used_set: set[str]) -> list[dict]:
@@ -280,13 +245,7 @@ def _build_tv_candidates(digest: dict, topic_override: str, used_set: set[str]) 
         fmt = "edit_ranking" if idx % 3 != 2 else "scene_commentary"
         _push(s.get("series_name") or "", fmt=fmt)
 
-    for fb in TV_FALLBACK_POOL:
-        if fb.lower() not in used_set:
-            _push(fb)
-    for fb in TV_FALLBACK_POOL:
-        _push(fb)
-
-    return candidates[:6]
+    return candidates[:8]
 
 
 def _build_song_candidates(digest: dict, topic_override: str, used_set: set[str]) -> list[str]:
@@ -306,15 +265,10 @@ def _build_song_candidates(digest: dict, topic_override: str, used_set: set[str]
         sn = s.get("song_name") if isinstance(s, dict) else str(s)
         if sn and sn.lower() not in used_set:
             _push(sn)
-    for fb in SONG_FALLBACK_POOL:
-        if fb.lower() not in used_set:
-            _push(fb)
     for s in raw_songs:
         sn = s.get("song_name") if isinstance(s, dict) else str(s)
         _push(sn)
-    for fb in SONG_FALLBACK_POOL:
-        _push(fb)
-    return songs[:6]
+    return songs[:8]
 
 
 def _harvest_for_topic(

@@ -239,10 +239,6 @@ def run_day_2_tv_series(series_name: str | None = None, dry_run: bool = True) ->
         name = s.get("series_name")
         if name and name not in tv_cands:
             tv_cands.append(name)
-    fallback_pool = ["Breaking Bad", "Suits", "Yellowstone", "Squid Game", "Shameless", "Snowfall", "Stranger Things", "Peaky Blinders"]
-    for s in fallback_pool:
-        if s not in tv_cands:
-            tv_cands.append(s)
 
     last_err = None
     for raw_show in tv_cands[:4]:
@@ -299,12 +295,9 @@ def run_day_4_song_edits(subcat: str, top_song: str | None = None, dry_run: bool
     if winner_name and winner_name not in candidate_songs:
         candidate_songs.append(winner_name)
     for s in trending_list:
-        if s not in candidate_songs:
-            candidate_songs.append(s)
-    fallback_pool = ["Starboy", "Paparazzi", "Memory Reboot", "Timeless", "Montagem", "Softcore", "Love Me"]
-    for s in fallback_pool:
-        if s not in candidate_songs:
-            candidate_songs.append(s)
+        sn = s.get("song_name") if isinstance(s, dict) else s
+        if sn and sn not in candidate_songs:
+            candidate_songs.append(sn)
 
     chosen_song = None
     downloaded = []
