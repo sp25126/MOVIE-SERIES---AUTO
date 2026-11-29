@@ -475,22 +475,47 @@ def analyze_clip_frames(
 
     dur = frames_data[-1][0] / 0.95 if frames_data else 20.0
 
-    # 2-LLM Direct Architecture (No Gemini API):
-    # Model 1 (Vision LLM): Ollama (qwen2.5vl:7b / qwen2.5vl:3b) -> In-process HF VLM (Qwen2.5-VL-3B / Qwen2-VL-2B)
+    # Audio Earshot listening step: inspect BPM, beat grid, bass drop & phrase boundaries before cutting
+    earshot_info = {}
     try:
-        urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=2)
-        return _analyze_with_ollama(frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block)
+        from audio_earshot import analyze_song_audio, find_beat_synced_cut
+        earshot_info = analyze_song_audio(video_path)
+        if earshot_info.get("ok"):
+            e_ss, e_ee, e_why = find_beat_synced_cut(video_path, target_dur=10.5 if pillar_day != 4 else 8.5)
+            earshot_info["recommended_cut"] = (e_ss, e_ee, e_why)
     except Exception:
         pass
 
-    model, processor = load_in_process_vlm()
-    if model is not None and processor is not None:
-        try:
-            return _analyze_with_qwen2_vl(model, processor, frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block)
-        except Exception as e:
-            logger.warning(f"[LLM Director] In-process VLM inference failed: {e}; using heuristic fallback.")
+    # 2-LLM Direct Architecture (No Gemini API):
+    # Model 1 (Vision LLM): Ollama (qwen2.5vl:7b / qwen2.5vl:3b) -> In-process HF VLM (Qwen2.5-VL-3B / Qwen2-VL-2B)
+    res = None
+    try:
+        urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=2)
+        res = _analyze_with_ollama(frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block, earshot_info=earshot_info)
+    except Exception:
+        pass
 
-    return _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill)
+    if res is None:
+        model, processor = load_in_process_vlm()
+        if model is not None and processor is not None:
+            try:
+                res = _analyze_with_qwen2_vl(model, processor, frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block)
+            except Exception as e:
+                logger.warning(f"[LLM Director] In-process VLM inference failed: {e}; using Earshot/heuristic fallback.")
+
+    if res is None:
+        res = _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill)
+
+    # Apply Earshot beat-locked optimal cut when trimming is allowed (prevents mid-word / mid-beat cuts)
+    if skill.get("allow_trim", True) and earshot_info.get("recommended_cut"):
+        e_ss, e_ee, e_why = earshot_info["recommended_cut"]
+        if e_ee > e_ss + 4.0:
+            res.setdefault("optimal_cut", {})
+            res["optimal_cut"]["start_sec"] = round(e_ss, 2)
+            res["optimal_cut"]["end_sec"] = round(e_ee, 2)
+            res["optimal_cut"]["duration"] = round(e_ee - e_ss, 2)
+            res["optimal_cut"]["reason"] = e_why
+    return res
 
 
 def _analyze_with_ollama(
@@ -500,6 +525,7 @@ def _analyze_with_ollama(
     skill: dict | None = None,
     clip_title: str = "",
     skill_block: str = "",
+    earshot_info: dict | None = None,
 ) -> dict:
     """Runs multimodal frame analysis using local Ollama vision model (e.g. qwen2.5vl:3b)."""
     sample_frames = (
@@ -525,15 +551,23 @@ def _analyze_with_ollama(
     except Exception:
         pass
 
+    earshot_block = ""
+    if earshot_info and earshot_info.get("ok"):
+        earshot_block = (
+            f"AUDIO EARSHOT TELEMETRY: BPM={earshot_info.get('bpm')}, "
+            f"Bass Drop at {earshot_info.get('drop_sec')}s, Spectral Flatness={earshot_info.get('flatness')}.\n\n"
+        )
+
     prompt = f"""You are an elite Hollywood & viral short-form video editor.
-{channel_lessons}{skill_block}
-{dossier_text}
+{skill_block}
+{dossier_text}{earshot_block}
 Analyze these {len(sample_frames)} frames sampled at 1 FPS from a {duration:.1f}s clip for topic '{topic}' (Title: '{clip_title}').
 
 CRITICAL VISUAL VERIFICATION:
+- REJECT (approved=false) if: the video is ROTATED 90 DEGREES SIDEWAYS (sideways faces, sideways text, rotated frame).
 - REJECT (approved=false) if: the frames do NOT show the actual characters, actors, or scenes belonging to '{topic}'.
-- REJECT (approved=false) if: talking-head/interview footage, gaming/anime/cartoon on a live-action topic, static slideshow/text-only images, or podcast reactions.
-- APPROVE (approved=true) ONLY IF: live-action footage legitimately featuring the cinematic/TV world, characters, or aesthetics of '{topic}'.
+- REJECT (approved=false) if: talking-head/interview footage, car/ice-cream vlog, gaming/anime/Gacha on a live-action topic, or static slideshow.
+- APPROVE (approved=true) ONLY IF: upright live-action cinematic footage legitimately featuring '{topic}'.
 
 Look at the attached frame images and respond ONLY with valid JSON:
 {{

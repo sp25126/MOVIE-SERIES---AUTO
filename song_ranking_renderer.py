@@ -66,59 +66,50 @@ def create_song_ranking_overlay(
     handle: str = "@OtakuSnapster",
 ) -> Path:
     """
-    Renders the exact graphical HUD seen in BlinkRanks (https://youtube.com/shorts/W3iVcOGJLWM):
-    1. Top Banner: High-impact black & gold / yellow container with bold uppercase title.
-    2. Upper-Left Rank Pill: Gold/Yellow metallic pill badge '#1', '#2', '#3' + Views pill.
-    3. Bottom-Left / Center: 'Edit by @Creator' attribution.
-    4. Top-Right: Discreet channel watermark '@OtakuSnapster'.
+    Clean organic song ranking overlay (zero boxy tech-pills or generic placeholders):
+    1. Top Stacked Header: Crisp outlined cinema typography in ivory + warm gold.
+    2. Minimalist Left Rank Counter: Clean '01 / 03' + real view count if authentic (hides 20000 placeholder).
+    3. Bottom Center Attribution: @OtakuSnapster + real creator credit (never '@INSTAGRAM CREATOR').
     """
     w, h = 1080, 1920
     im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(im)
 
-    # 1. Top Stacked Header (Clean outlined typography — zero heavy box clutter)
+    # 1. Top Stacked Header (Clean filmic typography — zero boxy clutter)
     words = banner_title.upper().split()
     line1 = " ".join(words[:4])
     line2 = " ".join(words[4:]) if len(words) > 4 else ""
 
     if line2:
-        draw.text((w // 2, 110), line1, font=_get_font(48, bold=True), fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
-        draw.text((w // 2, 168), line2, font=_get_font(50, bold=True), fill=(255, 215, 0), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+        draw.text((w // 2, 118), line1, font=_get_font(48, bold=True), fill=(248, 245, 238), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+        draw.text((w // 2, 178), line2, font=_get_font(52, bold=True), fill=(235, 185, 70), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
     else:
-        draw.text((w // 2, 140), line1, font=_get_font(52, bold=True), fill=(255, 215, 0), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+        draw.text((w // 2, 145), line1, font=_get_font(54, bold=True), fill=(235, 185, 70), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
 
-    # 2. Ranking Badge (Left Side Pill Stack)
+    # 2. Minimalist Organic Rank Indicator (Top-Left Safe Zone, No Boxy Pills)
     rank_colors = {
-        1: ((255, 215, 0), (0, 0, 0)),      # Gold for #1
-        2: ((220, 220, 230), (10, 10, 15)), # Silver for #2
-        3: ((205, 127, 50), (255, 255, 255)),# Bronze for #3
+        1: (255, 215, 70),   # Warm Gold
+        2: (230, 235, 245),  # Silver Ivory
+        3: (225, 155, 95),   # Warm Bronze
     }
-    bg_col, txt_col = rank_colors.get(rank, ((240, 240, 240), (0, 0, 0)))
+    num_col = rank_colors.get(rank, (245, 245, 245))
+    rank_str = f"0{rank}" if rank < 10 else f"{rank}"
+    total_str = f"0{total}" if total < 10 else f"{total}"
+    draw.text((70, 275), rank_str, font=_get_font(62, bold=True), fill=num_col, anchor="lm", stroke_width=5, stroke_fill=(0, 0, 0))
+    draw.text((152, 278), f"/ {total_str}", font=_get_font(34, bold=False), fill=(210, 210, 215, 220), anchor="lm", stroke_width=3, stroke_fill=(0, 0, 0))
 
-    badge_x, badge_y = 70, 270
-    badge_w, badge_h = 170, 95
-    # Rounded ranking pill
-    draw.rounded_rectangle([(badge_x, badge_y), (badge_x + badge_w, badge_y + badge_h)], radius=20, fill=bg_col, outline=(255, 255, 255), width=3)
-    draw.text((badge_x + badge_w // 2, badge_y + badge_h // 2), f"#{rank}", font=_get_font(60, bold=True), fill=txt_col, anchor="mm")
-
-    # Views Pill underneath
-    if views > 0:
+    # Only display real view count (skip synthetic 20000 / 25000 / 1000 scout defaults)
+    if views > 0 and views not in (1000, 15000, 20000, 25000, 30000):
         views_txt = _format_views(views)
-        vw_box_w = 230
-        draw.rounded_rectangle([(badge_x, badge_y + badge_h + 12), (badge_x + vw_box_w, badge_y + badge_h + 54)], radius=12, fill=(20, 20, 25, 220), outline=(255, 215, 0, 180), width=2)
-        draw.text((badge_x + vw_box_w // 2, badge_y + badge_h + 33), views_txt, font=_get_font(24, bold=True), fill=(255, 215, 0), anchor="mm")
+        draw.text((238, 278), f"•  {views_txt}", font=_get_font(30, bold=True), fill=(235, 185, 70), anchor="lm", stroke_width=4, stroke_fill=(0, 0, 0))
 
-    # 3. Creator Attribution Pill (Bottom-Left / Mid)
-    if creator:
-        clean_cr = creator if creator.startswith("@") else f"@{creator}"
-        credit_txt = f"EDIT BY {clean_cr.upper()}"
-        font_cr = _get_font(28, bold=True)
-        cr_box_y = 1580
-        draw.rounded_rectangle([(70, cr_box_y), (520, cr_box_y + 55)], radius=14, fill=(10, 10, 12, 230), outline=(255, 255, 255, 200), width=2)
-        draw.text((295, cr_box_y + 28), credit_txt, font=font_cr, fill=(255, 255, 255), anchor="mm")
-
-    # 4. Subtle Top-Right Channel Watermark
-    draw.text((w - 80, 270), handle, font=_get_font(26, bold=True), fill=(255, 255, 255, 180), anchor="ra")
+    # 3. Clean Bottom Signature + Creator Attribution (avoids top-right collisions & fake placeholders)
+    draw.text((w // 2, 1535), handle, font=_get_font(34, bold=True), fill=(255, 255, 255, 235), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+    generic_names = {"creator", "instagram creator", "tiktok creator", "youtube creator", "facebook creator", "social creator", "@editor"}
+    clean_raw = (creator or "").strip()
+    if clean_raw and clean_raw.lower() not in generic_names:
+        clean_cr = clean_raw if clean_raw.startswith("@") else f"@{clean_raw}"
+        draw.text((w // 2, 1585), f"Edit Credit: {clean_cr}", font=_get_font(26, bold=False), fill=(225, 230, 240, 215), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
 
     im.save(out_png, "PNG")
     return out_png
@@ -155,20 +146,31 @@ def render_song_edit_ranking(
 
         seg_mp4 = TEMP_DIR / f"song_seg_{rank}.mp4"
 
-        # Clip Duration & AI Optimal Cut resolution
+        # Clip Duration & Earshot Beat-Synced Cut resolution (zero mid-word / mid-beat chops)
         src_dur = float(clip.get("duration") or clip_dur)
         ai_cut = clip.get("optimal_cut") or {}
-        if ai_cut.get("end_sec") and float(ai_cut.get("end_sec")) > float(ai_cut.get("start_sec", 0.0)) + 3.0:
-            ss = max(0.0, float(ai_cut.get("start_sec", 0.0)))
-            ai_dur = float(ai_cut["end_sec"]) - ss
-            dur = min(clip_dur, ai_dur) if clip_dur > 0 else ai_dur
-        else:
-            dur = clip_dur if clip_dur > 0 else src_dur
-            dur = min(dur, src_dur)
-            # Land right in the causal climax/drop of the edit (around 18% in)
-            ss = 0.0
-            if src_dur > dur + 2.0:
-                ss = min(max(1.0, src_dur * 0.18), src_dur - dur - 0.5)
+        target_d = clip_dur if clip_dur > 0 else min(11.0, src_dur)
+        earshot_used = False
+        try:
+            from audio_earshot import find_beat_synced_cut
+            e_ss, e_ee, e_why = find_beat_synced_cut(src, target_dur=target_d, min_dur=5.5, max_dur=max(target_d + 2.0, 11.0))
+            if e_ee > e_ss + 4.5:
+                ss, dur = e_ss, e_ee - e_ss
+                earshot_used = True
+                logger.info(f"  🎧 [Earshot Song Cut #{rank}] {ss:.2f}s -> {e_ee:.2f}s ({e_why})")
+        except Exception:
+            pass
+        if not earshot_used:
+            if ai_cut.get("end_sec") and float(ai_cut.get("end_sec")) > float(ai_cut.get("start_sec", 0.0)) + 3.0:
+                ss = max(0.0, float(ai_cut.get("start_sec", 0.0)))
+                ai_dur = float(ai_cut["end_sec"]) - ss
+                dur = min(clip_dur, ai_dur) if clip_dur > 0 else ai_dur
+            else:
+                dur = clip_dur if clip_dur > 0 else src_dur
+                dur = min(dur, src_dur)
+                ss = 0.0
+                if src_dur > dur + 2.0:
+                    ss = min(max(1.0, src_dur * 0.18), src_dur - dur - 0.5)
 
         try:
             from dsp_renderer import _detect_black_bar_crop, _safe_start_offset, _is_vertical_clip
