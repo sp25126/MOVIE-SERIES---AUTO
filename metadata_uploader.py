@@ -177,11 +177,11 @@ def build_metadata(
     }
 
 
-def next_primetime_slot_utc() -> str:
-    """Gets the next guaranteed unique 7:30 PM IST (14:00 UTC) prime-time Shorts slot (1 video per day)."""
+def next_primetime_slot_utc(persist: bool = False) -> str:
+    """Previews the next guaranteed unique 7:30 PM IST (14:00 UTC) prime-time Shorts slot (1 video per day)."""
     try:
         from queue_manager import get_next_available_slot_utc
-        slot_iso, _ = get_next_available_slot_utc(min_lead_time_minutes=45)
+        slot_iso, _ = get_next_available_slot_utc(min_lead_time_minutes=45, persist=persist)
         return slot_iso
     except Exception:
         now = datetime.datetime.now(datetime.timezone.utc)
@@ -254,6 +254,17 @@ def upload_private_canary_and_schedule(
     if rejected or licensed:
         print(f"[Uploader] HELD PRIVATE (canary flagged: rejected={rejected}, licensed={licensed})")
         return {"video_id": vid_id, "scheduled": False, "flagged": True}
+
+    # Always verify & lock a conflict-free 1-video-per-day slot right before scheduling on YouTube
+    try:
+        from queue_manager import get_next_available_slot_utc, sync_live_youtube_schedule
+        live_dates = {it["publish_at"][:10] for it in sync_live_youtube_schedule()}
+        req_slot = str(meta.get("recommended_slot_utc") or "")
+        if not req_slot or len(req_slot) < 10 or req_slot[:10] in live_dates:
+            locked_slot, _ = get_next_available_slot_utc(min_lead_time_minutes=45, persist=True, sync_youtube=False)
+            meta["recommended_slot_utc"] = locked_slot
+    except Exception:
+        pass
 
     youtube.videos().update(
         part="status",
