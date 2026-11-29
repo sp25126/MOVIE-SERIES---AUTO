@@ -204,6 +204,8 @@ def _repair_and_parse_vlm_json(raw_text: str, duration: float, clip_title: str =
     app_m = re.search(r'"approved"\s*:\s*(true|false)', candidate, re.IGNORECASE)
     if app_m:
         res["approved"] = app_m.group(1).lower() == "true"
+    elif any(w in candidate.lower() for w in ("mismatch", "unrelated", "not from", "talking head", "rejected", "geisha")):
+        res["approved"] = False
 
     score_m = re.search(r'"quality_score"\s*:\s*([0-9.]+)', candidate)
     if score_m:
@@ -472,6 +474,23 @@ def analyze_clip_frames(
     frames_data = extract_sample_frames(video_path, target_fps=1.0, max_frames=8, max_dimension=384)
     if not frames_data:
         return _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill)
+
+    # Reject white-border meme screenshot reposts (solid bright top/bottom bar colliding with header)
+    try:
+        import numpy as np
+        mid_img = np.array(frames_data[len(frames_data) // 2][2])
+        h_f = mid_img.shape[0]
+        top_strip = mid_img[:max(1, int(h_f * 0.14)), :, :]
+        bot_strip = mid_img[int(h_f * 0.86):, :, :]
+        if (float(np.mean(top_strip)) > 215 and float(np.std(top_strip)) < 45) or (float(np.mean(bot_strip)) > 225 and float(np.std(bot_strip)) < 38):
+            logger.info(f"[LLM Director] Pre-rejected '{clip_title[:40]}': White meme text bar detected")
+            return {
+                "approved": False, "quality_score": 2.0, "has_watermark_spam": True,
+                "scene_label": "Meme Border", "reject_reason": "White meme caption bar detected",
+                "optimal_cut": {"start_sec": 0.0, "end_sec": 10.0, "reason": "Rejected meme border"},
+            }
+    except Exception:
+        pass
 
     dur = frames_data[-1][0] / 0.95 if frames_data else 20.0
 

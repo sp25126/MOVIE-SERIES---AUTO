@@ -21,6 +21,7 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 BLOCKED_CHANNEL_TERMS = (
     "vevo", "official audio", "topic", "records", "music video", "t-series", "sony music",
     "screen culture", "kh studio", "teaserspro", "royal trailer", "dar trailer", "ai studio",
+    "patrick.jane3510", "moviealgo",
 )
 BANNED_TITLE_TERMS = (
     "full movie", "full episode", "official audio", "music video", "lyric video",
@@ -51,14 +52,15 @@ def _history_file() -> Path:
 
 
 def _load_history() -> set[str]:
-    hp = _history_file()
-    if hp.exists():
-        try:
-            data = json.loads(hp.read_text(encoding="utf-8"))
-            return set(data.get("used_clip_ids", data) if isinstance(data, dict) else data)
-        except Exception:
-            pass
-    return set()
+    merged: set[str] = set()
+    for hp in {_history_file(), HISTORY_PATH}:
+        if hp.exists():
+            try:
+                data = json.loads(hp.read_text(encoding="utf-8"))
+                merged.update(data.get("used_clip_ids", data) if isinstance(data, dict) else data)
+            except Exception:
+                pass
+    return merged
 
 
 def _save_history(ids: set[str]):
@@ -126,32 +128,40 @@ def is_clip_recently_used(candidate: dict, category_key: str = "general") -> boo
 def record_used_clip_signatures(clips: list[dict], category_key: str = "general"):
     """Persists clip IDs, URL hashes, normalized titles, and creator handles after rendering so
     subsequent videos in the same category never repeat the same clips or creators."""
-    hp = _history_file()
-    hp.parent.mkdir(parents=True, exist_ok=True)
-    data = _load_full_history_data()
-    ids = set(data.get("used_clip_ids") or [])
-    titles = list(data.get("used_titles") or [])
-    by_cat = dict(data.get("recent_creators_by_cat") or {})
-    cat_creators = list(by_cat.get(category_key) or [])
+    targets = [_history_file()]
+    if HISTORY_PATH.resolve() != _history_file().resolve():
+        targets.append(HISTORY_PATH)
+    for hp in targets:
+        hp.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            data = json.loads(hp.read_text(encoding="utf-8")) if hp.exists() else {}
+            if not isinstance(data, dict):
+                data = {"used_clip_ids": list(data)}
+        except Exception:
+            data = {}
+        ids = set(data.get("used_clip_ids") or [])
+        titles = list(data.get("used_titles") or [])
+        by_cat = dict(data.get("recent_creators_by_cat") or {})
+        cat_creators = list(by_cat.get(category_key) or [])
 
-    for c in clips:
-        if c.get("id"):
-            ids.add(str(c["id"]))
-        url = str(c.get("url") or "").strip()
-        if url:
-            ids.add(f"url_{hashlib.md5(url.encode('utf-8')).hexdigest()[:10]}")
-        sig = _norm_title_sig(c.get("title", ""))
-        if sig and sig not in titles:
-            titles.append(sig)
-        creator = str(c.get("creator") or "").strip()
-        if creator and creator.lower() not in ("creator", "youtube creator", "instagram creator", "tiktok creator"):
-            cat_creators.append(creator)
+        for c in clips:
+            if c.get("id"):
+                ids.add(str(c["id"]))
+            url = str(c.get("url") or "").strip()
+            if url:
+                ids.add(f"url_{hashlib.md5(url.encode('utf-8')).hexdigest()[:10]}")
+            sig = _norm_title_sig(c.get("title", ""))
+            if sig and sig not in titles:
+                titles.append(sig)
+            creator = str(c.get("creator") or "").strip()
+            if creator and creator.lower() not in ("creator", "youtube creator", "instagram creator", "tiktok creator"):
+                cat_creators.append(creator)
 
-    data["used_clip_ids"] = sorted(ids)[-800:]
-    data["used_titles"] = titles[-120:]
-    by_cat[category_key] = cat_creators[-18:]
-    data["recent_creators_by_cat"] = by_cat
-    hp.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+        data["used_clip_ids"] = sorted(ids)[-800:]
+        data["used_titles"] = titles[-120:]
+        by_cat[category_key] = cat_creators[-18:]
+        data["recent_creators_by_cat"] = by_cat
+        hp.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
 CID_DESC_TERMS = (
@@ -258,7 +268,7 @@ def is_genuine_fan_edit(meta: dict, strict: bool = True) -> tuple[bool, str]:
 def passes_copyright_prefilter(meta: dict, min_duration: int = 4, check_html: bool = False) -> tuple[bool, str]:
     """Rejects claimed music tracks, active YouTube CID cards, studio music channels, and fake AI trailers."""
     title = (meta.get("title") or "").lower()
-    channel = (meta.get("channel") or meta.get("uploader") or "").lower()
+    channel = (meta.get("channel") or meta.get("uploader") or meta.get("creator") or "").lower()
     desc = (meta.get("description") or "").lower()
     desc_tags = f"{desc} {' '.join(meta.get('tags') or [])}".lower()
 

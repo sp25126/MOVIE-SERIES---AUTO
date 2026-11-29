@@ -381,10 +381,14 @@ def _harvest_for_topic(
     import llm_director
     downloaded: list[dict] = []
     for cand in interleaved[:18]:
-        from clip_harvester import is_clip_recently_used
+        from clip_harvester import is_clip_recently_used, passes_copyright_prefilter
         cat_map = {1: "cinema", 2: "tv_series", 3: "mentalist", 4: "song_trends"}
         if is_clip_recently_used(cand, category_key=cat_map.get(curr_day, "general")):
             logging.info(f"  ✗ Skipped repeat/used clip ({cand.get('platform')}): {cand.get('title', '')[:45]}")
+            continue
+        ok_pre, why_pre = passes_copyright_prefilter(cand, min_duration=5, check_html=False)
+        if not ok_pre:
+            logging.info(f"  ✗ Skipped blocked/banned ({cand.get('platform')}): {why_pre}")
             continue
         if not _matches_topic(cand, topic, allowed_ents):
             logging.info(f"  ✗ Skipped unrelated ({cand.get('platform')}): {cand.get('title', '')[:45]}")

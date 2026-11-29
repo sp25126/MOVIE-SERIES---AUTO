@@ -154,16 +154,17 @@ def _draw_brand_and_credit(img: Image.Image, draw: ImageDraw.ImageDraw, handle: 
             mask = Image.new("L", (logo_sz, logo_sz), 0)
             ImageDraw.Draw(mask).ellipse([0, 0, logo_sz - 1, logo_sz - 1], fill=255)
             img.paste(logo, (x0, int(y_brand - logo_sz / 2)), mask)
-            draw.ellipse([x0 - 2, int(y_brand - logo_sz / 2) - 2, x0 + logo_sz + 1, int(y_brand + logo_sz / 2) + 1], outline=(0, 229, 255, 220), width=3)
+            draw.ellipse([x0 - 2, int(y_brand - logo_sz / 2) - 2, x0 + logo_sz + 1, int(y_brand + logo_sz / 2) + 1], outline=(235, 185, 70, 220), width=3)
             _draw_outlined_text(draw, (x0 + logo_sz + gap, y_brand), handle, f_brand, (255, 255, 255, 230), stroke=3, anchor="lm")
         except Exception:
             _draw_outlined_text(draw, (540, y_brand), handle, f_brand, (255, 255, 255, 230), stroke=3)
     else:
         _draw_outlined_text(draw, (540, y_brand), handle, f_brand, (255, 255, 255, 230), stroke=3)
 
-    if editor_credit:
+    generic_names = {"creator", "instagram creator", "tiktok creator", "youtube creator", "facebook creator", "social creator"}
+    if editor_credit and editor_credit.strip().lower() not in generic_names:
         clean_ed = editor_credit.strip()[:28]
-        _draw_outlined_text(draw, (540, y_brand + 56), f"Edit Credit: {clean_ed}", _font(28, bold=False), (220, 235, 255, 215), stroke=3)
+        _draw_outlined_text(draw, (540, y_brand + 56), f"Edit Credit: {clean_ed}", _font(28, bold=False), (225, 230, 240, 215), stroke=3)
 
 
 def _make_ranking_overlay(
