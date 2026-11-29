@@ -81,7 +81,25 @@ def load_in_process_text_slm():
 
 
 def run_text_slm(prompt: str, max_new_tokens: int = 240) -> str:
-    """Runs fast inference on SLM #2 (Qwen2.5-1.5B-Instruct) and returns raw text or ''."""
+    """Runs fast inference on SLM #2 (Ollama text fallback or Qwen2.5-1.5B-Instruct) and returns raw text or ''."""
+    # 1. Try local Ollama first if active (avoids loading a second 3GB HF model on T4 GPU)
+    try:
+        chat_url = OLLAMA_API_URL.replace("/api/generate", "/api/chat")
+        payload = json.dumps({
+            "model": OLLAMA_TEXT_MODEL if "OLLAMA_TEXT_MODEL" in globals() else OLLAMA_VISION_MODEL,
+            "messages": [{"role": "user", "content": prompt}],
+            "stream": False,
+            "options": {"num_predict": max_new_tokens, "temperature": 0.2},
+        }).encode("utf-8")
+        req = urllib.request.Request(chat_url, data=payload, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            txt = ((json.loads(resp.read().decode("utf-8")).get("message") or {}).get("content") or "").strip()
+            if txt:
+                return txt
+    except Exception:
+        pass
+
+    # 2. Fallback to in-process HuggingFace Qwen2.5-1.5B-Instruct
     mod, tok = load_in_process_text_slm()
     if mod is None or tok is None:
         return ""
@@ -234,6 +252,74 @@ def _repair_and_parse_vlm_json(raw_text: str, duration: float, clip_title: str =
     return res
 
 
+def _build_vlm_prompt(
+    sample_frames: list,
+    duration: float,
+    topic: str,
+    clip_title: str = "",
+    skill_block: str = "",
+    earshot_info: dict | None = None,
+    channel_lessons: str = "",
+    motion_scores: list[float] | None = None,
+) -> str:
+    """Builds a unified, dossier- + Earshot- + motion-enriched prompt for any Vision LLM."""
+    dossier_text = ""
+    try:
+        from topic_researcher import get_or_build_dossier
+        dossier = get_or_build_dossier(topic)
+        chars = ", ".join(dossier.get("characters", []))
+        actors = ", ".join(dossier.get("actors", []))
+        if chars or actors:
+            dossier_text = (
+                f"TOPIC KNOWLEDGE DOSSIER ('{topic}'):\n"
+                f"- Primary Characters: {chars}\n"
+                f"- Key Actors/Cast: {actors}\n"
+                f"- Aesthetic Mood: {dossier.get('mood', {}).get('mood_type', 'cinematic')}\n\n"
+            )
+    except Exception:
+        pass
+
+    earshot_block = ""
+    if earshot_info and earshot_info.get("ok"):
+        earshot_block = (
+            f"AUDIO EARSHOT TELEMETRY: BPM={earshot_info.get('bpm')}, "
+            f"Bass Drop at {earshot_info.get('drop_sec')}s, Beats={len(earshot_info.get('beats') or [])}, "
+            f"Spectral Flatness={earshot_info.get('flatness')}.\n\n"
+        )
+
+    m_scores = motion_scores or [5.0] * len(sample_frames)
+    ts_lines = ", ".join(
+        f"Frame {i+1}={sec:.1f}s (motion={m_scores[i] if i < len(m_scores) else 5.0}/10)"
+        for i, (sec, _, _) in enumerate(sample_frames)
+    )
+
+    return f"""You are an elite Hollywood & viral short-form video editor for @OtakuSnapster.
+{channel_lessons}{skill_block}
+{dossier_text}{earshot_block}Inspect these {len(sample_frames)} 1-fps frames from '{clip_title}' (Duration: {duration:.1f}s) for '{topic}'.
+Timestamps & Motion: {ts_lines}
+
+STRICT VISUAL & EDITORIAL APPROVAL RULES:
+1. REJECT (approved=false) if ROTATED 90° SIDEWAYS (sideways faces, sideways vertical text, rotated horizon).
+2. REJECT (approved=false) if OFF-TOPIC visually — must show characters/actors/scenes matching '{topic}' (NEVER accept random tourists, geisha, comedy skits, podcasts, car/ice-cream vlogs, or talking heads).
+3. REJECT (approved=false) if WHITE MEME BORDER BARS, 2D anime/Gacha/GL2/Roblox/gaming on live-action topics, or static slideshows.
+4. APPROVE (approved=true) ONLY IF upright, clean cinematic/TV footage or fan-edit genuinely matching '{topic}'.
+5. Choose optimal_cut (skip black/text intros; lock onto action/bass drop; trim trailing outro/watermark).
+6. Output a crisp 2-word organic scene_label (never 'Edit #1').
+
+Respond ONLY with valid JSON:
+{{
+  "approved": true,
+  "quality_score": 8.5,
+  "has_watermark_spam": false,
+  "scene_label": "2-3 word label",
+  "reject_reason": "",
+  "optimal_cut": {{"start_sec": 0.0, "end_sec": {duration:.1f}, "reason": "short reason"}},
+  "hook_description": "opening visual hook",
+  "climax_description": "peak action/emotion moment",
+  "vibe_sentiment": "hype_cool"
+}}"""
+
+
 def _analyze_with_qwen2_vl(
     model: Any,
     processor: Any,
@@ -243,6 +329,8 @@ def _analyze_with_qwen2_vl(
     skill: dict | None = None,
     clip_title: str = "",
     skill_block: str = "",
+    earshot_info: dict | None = None,
+    channel_lessons: str = "",
 ) -> dict:
     """Runs frame-by-frame multimodal inference directly on GPU using Qwen2.5-VL / Qwen2-VL with timestamped frames."""
     import torch
@@ -250,20 +338,9 @@ def _analyze_with_qwen2_vl(
     sample_frames = frames_data[:8]
     pil_images = [img for _, _, img in sample_frames]
     motion_scores = compute_frame_motion_scores("", sample_frames)
-    ts_list = ", ".join([f"Frame {i+1}={sec:.1f}s (motion={motion_scores[i]}/10)" for i, (sec, _, _) in enumerate(sample_frames)])
-
-    prompt_text = (
-        f"You are an elite YouTube Shorts editor for @OtakuSnapster analyzing a candidate clip at 1 fps.\n{skill_block}\n\n"
-        f"Candidate clip: '{clip_title}' | Topic: '{topic}' | Total Duration: {duration:.1f}s.\n"
-        f"We are making a @OtakuSnapster ranking Short matching the active specification above (high-impact fan edit / iconic scene with clean framing, no static slideshows, no 2D cartoon memes, no concert vlogs, no unrelated explainers).\n"
-        f"The {len(sample_frames)} sequential 1-fps images above are at timestamps: {ts_list}.\n"
-        f"Tasks:\n"
-        f"1. Reject (approved=false) if the footage is NOT genuinely about '{topic}' (e.g. reject 2D cartoon memes, concert vlogs, 3D medical explainers, gaming, sideways video, static slideshows, or heavy watermark spam).\n"
-        f"2. Choose optimal_cut.start_sec (skip black fade-in or static intro card) and optimal_cut.end_sec (cut before creator outro/subscribe card).\n"
-        f"3. Write a punchy 2-3 word scene_label (never 'Edit #1').\n"
-        f"Output ONLY valid JSON: "
-        f'{{"approved": true, "quality_score": 8.5, "has_watermark_spam": false, "scene_label": "2-3 word label", '
-        f'"optimal_cut": {{"start_sec": 0.0, "end_sec": {duration:.1f}, "reason": "short reason"}}, "vibe_sentiment": "hype_cool"}}'
+    prompt_text = _build_vlm_prompt(
+        sample_frames, duration, topic, clip_title=clip_title, skill_block=skill_block,
+        earshot_info=earshot_info, channel_lessons=channel_lessons, motion_scores=motion_scores,
     )
 
     messages = [
@@ -510,7 +587,10 @@ def analyze_clip_frames(
     res = None
     try:
         urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=2)
-        res = _analyze_with_ollama(frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block, earshot_info=earshot_info)
+        res = _analyze_with_ollama(
+            frames_data, dur, topic, skill=skill, clip_title=clip_title,
+            skill_block=skill_block, earshot_info=earshot_info, channel_lessons=channel_lessons,
+        )
     except Exception:
         pass
 
@@ -518,12 +598,15 @@ def analyze_clip_frames(
         model, processor = load_in_process_vlm()
         if model is not None and processor is not None:
             try:
-                res = _analyze_with_qwen2_vl(model, processor, frames_data, dur, topic, skill=skill, clip_title=clip_title, skill_block=skill_block)
+                res = _analyze_with_qwen2_vl(
+                    model, processor, frames_data, dur, topic, skill=skill, clip_title=clip_title,
+                    skill_block=skill_block, earshot_info=earshot_info, channel_lessons=channel_lessons,
+                )
             except Exception as e:
                 logger.warning(f"[LLM Director] In-process VLM inference failed: {e}; using Earshot/heuristic fallback.")
 
     if res is None:
-        res = _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill)
+        res = _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill, frames_data=frames_data)
 
     # Apply Earshot beat-locked optimal cut when trimming is allowed (prevents mid-word / mid-beat cuts)
     if skill.get("allow_trim", True) and earshot_info.get("recommended_cut"):
@@ -545,6 +628,7 @@ def _analyze_with_ollama(
     clip_title: str = "",
     skill_block: str = "",
     earshot_info: dict | None = None,
+    channel_lessons: str = "",
 ) -> dict:
     """Runs multimodal frame analysis using local Ollama vision model (e.g. qwen2.5vl:3b)."""
     sample_frames = (
@@ -552,54 +636,11 @@ def _analyze_with_ollama(
         if len(frames_data) >= 3
         else frames_data
     )
-    frame_list_text = "\n".join([f"- Frame {i+1}: at {sec:.1f}s" for i, (sec, _, _) in enumerate(sample_frames)])
-    # Retrieve topic research dossier to verify visual character cast
-    dossier_text = ""
-    try:
-        from topic_researcher import get_or_build_dossier
-        dossier = get_or_build_dossier(topic)
-        chars = ", ".join(dossier.get("characters", []))
-        actors = ", ".join(dossier.get("actors", []))
-        if chars or actors:
-            dossier_text = (
-                f"KNOWLEDGE DOSSIER FOR '{topic}':\n"
-                f"- Primary Characters: {chars}\n"
-                f"- Key Actors/Cast: {actors}\n"
-                f"- Visual Mood: {dossier.get('mood', {}).get('mood_type', 'cinematic')}\n\n"
-            )
-    except Exception:
-        pass
-
-    earshot_block = ""
-    if earshot_info and earshot_info.get("ok"):
-        earshot_block = (
-            f"AUDIO EARSHOT TELEMETRY: BPM={earshot_info.get('bpm')}, "
-            f"Bass Drop at {earshot_info.get('drop_sec')}s, Spectral Flatness={earshot_info.get('flatness')}.\n\n"
-        )
-
-    prompt = f"""You are an elite Hollywood & viral short-form video editor.
-{skill_block}
-{dossier_text}{earshot_block}
-Analyze these {len(sample_frames)} frames sampled at 1 FPS from a {duration:.1f}s clip for topic '{topic}' (Title: '{clip_title}').
-
-CRITICAL VISUAL VERIFICATION:
-- REJECT (approved=false) if: the video is ROTATED 90 DEGREES SIDEWAYS (sideways faces, sideways text, rotated frame).
-- REJECT (approved=false) if: the frames do NOT show the actual characters, actors, or scenes belonging to '{topic}'.
-- REJECT (approved=false) if: talking-head/interview footage, car/ice-cream vlog, gaming/anime/Gacha on a live-action topic, or static slideshow.
-- APPROVE (approved=true) ONLY IF: upright live-action cinematic footage legitimately featuring '{topic}'.
-
-Look at the attached frame images and respond ONLY with valid JSON:
-{{
-  "approved": <true/false based on visual character & film verification>,
-  "quality_score": <float 1.0-10.0>,
-  "has_watermark_spam": <true/false>,
-  "scene_label": <"2-4 word punchy organic scene label">,
-  "reject_reason": <"" if approved, else short reason e.g. "Visual character mismatch" or "Talking head">,
-  "optimal_cut": {{"start_sec": 0.0, "end_sec": {duration:.1f}, "reason": "string"}},
-  "hook_description": <"one sentence opening hook">,
-  "climax_description": <"one sentence peak moment">,
-  "vibe_sentiment": <"hype_cool" | "emotional_powerful" | "suspense_thriller" | "funny_twist" | "badass_sigma">
-}}"""
+    motion_scores = compute_frame_motion_scores("", sample_frames)
+    prompt = _build_vlm_prompt(
+        sample_frames, duration, topic, clip_title=clip_title, skill_block=skill_block,
+        earshot_info=earshot_info, channel_lessons=channel_lessons, motion_scores=motion_scores,
+    )
 
     # Send up to 3 representative frames (start, mid, end) via /api/chat for maximum Ollama compatibility
     chat_url = OLLAMA_API_URL.replace("/api/generate", "/api/chat")
@@ -657,7 +698,7 @@ def _derive_label_from_title(clip_title: str, topic: str) -> str:
     return "Top Edit"
 
 
-def _fallback_heuristic_analysis(video_path: Path, topic: str = "", clip_title: str = "", skill: dict | None = None) -> Dict[str, Any]:
+def _fallback_heuristic_analysis(video_path: Path, topic: str = "", clip_title: str = "", skill: dict | None = None, frames_data: list | None = None) -> Dict[str, Any]:
     import cv2
     cap = cv2.VideoCapture(str(video_path))
     fps = cap.get(cv2.CAP_PROP_FPS) or 30.0
@@ -671,11 +712,21 @@ def _fallback_heuristic_analysis(video_path: Path, topic: str = "", clip_title: 
     else:
         start = 1.0 if dur > 12.0 else 0.0
         end = max(dur - 2.0, 5.0) if dur > 12.0 else dur
-        reason = "Default heuristic fallback cut"
+        reason = "Motion + Earshot heuristic cut"
+
+    # Score using actual visual motion energy instead of a flat 7.5 tie
+    q_score = 7.5
+    if frames_data:
+        try:
+            ms = compute_frame_motion_scores(video_path, frames_data)
+            avg_m = sum(ms) / max(1, len(ms))
+            q_score = round(min(9.2, max(5.5, 5.8 + avg_m * 0.35)), 1)
+        except Exception:
+            pass
 
     return {
         "approved": True,
-        "quality_score": 7.5,
+        "quality_score": q_score,
         "has_watermark_spam": False,
         "scene_label": _derive_label_from_title(clip_title, topic),
         "optimal_cut": {
@@ -867,6 +918,29 @@ def inspect_rendered_proof_sheet(
         f"(2) sideways/rotated video, (3) overlapping unreadable text/HUD, or (4) static unmoving image across all frames. "
         f'Respond ONLY with JSON: {{"passed": true, "issues": [], "summary": "brief note"}}'
     )
+
+    # 1. Try local Ollama vision model first if active
+    try:
+        urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=2)
+        with open(p, "rb") as pf:
+            b64_sheet = base64.b64encode(pf.read()).decode("utf-8")
+        chat_url = OLLAMA_API_URL.replace("/api/generate", "/api/chat")
+        payload = json.dumps({
+            "model": OLLAMA_VISION_MODEL,
+            "format": "json",
+            "messages": [{"role": "user", "content": prompt, "images": [b64_sheet]}],
+            "stream": False,
+        }).encode("utf-8")
+        req = urllib.request.Request(chat_url, data=payload, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=45) as resp:
+            raw_o = ((json.loads(resp.read().decode("utf-8")).get("message") or {}).get("content") or "").strip()
+        if raw_o:
+            parsed_o = _repair_and_parse_vlm_json(raw_o, duration=30.0, topic=topic)
+            o_issues = [str(x.get("description") or x.get("issue") or x) if isinstance(x, dict) else str(x) for x in (parsed_o.get("issues") or [])]
+            passed_o = bool(parsed_o.get("passed", parsed_o.get("approved", True))) and not o_issues
+            return {"passed": passed_o, "issues": o_issues, "summary": parsed_o.get("summary") or "Ollama proof-sheet audit complete"}
+    except Exception:
+        pass
 
     if use_local_model:
         model, processor = load_in_process_vlm()
