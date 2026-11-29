@@ -18,6 +18,8 @@ config/*secret*.json
 # Runtime state & caches
 state/*
 !state/*.json
+state/colab_bridge_conn.json
+state/colab_live.log
 __pycache__/
 *.pyc
 .pytest_cache/
