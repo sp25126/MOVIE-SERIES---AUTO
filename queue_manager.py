@@ -142,6 +142,18 @@ def get_next_available_slot_utc(
     if extra_reserved_dates:
         reserved_dates.update(extra_reserved_dates)
 
+    # Also reserve slots from rendered metadata in output/
+    output_dir = ROOT / "output"
+    if output_dir.exists():
+        for mf in output_dir.glob("*_metadata.json"):
+            try:
+                mdata = json.loads(mf.read_text(encoding="utf-8"))
+                r_slot = mdata.get("recommended_slot_utc") or mdata.get("publish_at_utc")
+                if r_slot and len(r_slot) >= 10:
+                    reserved_dates.add(r_slot[:10])
+            except Exception:
+                pass
+
     now = datetime.datetime.now(datetime.timezone.utc)
     today = now.date()
 

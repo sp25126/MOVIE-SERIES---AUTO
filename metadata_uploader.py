@@ -177,8 +177,8 @@ def build_metadata(
     }
 
 
-def next_primetime_slot_utc(persist: bool = False) -> str:
-    """Previews the next guaranteed unique 7:30 PM IST (14:00 UTC) prime-time Shorts slot (1 video per day)."""
+def next_primetime_slot_utc(persist: bool = True) -> str:
+    """Previews and locks the next guaranteed unique 7:30 PM IST (14:00 UTC) prime-time Shorts slot (1 video per day)."""
     try:
         from queue_manager import get_next_available_slot_utc
         slot_iso, _ = get_next_available_slot_utc(min_lead_time_minutes=45, persist=persist)

@@ -33,7 +33,9 @@ BANNED_TITLE_TERMS = (
     "one piece", "bleach", "attack on titan", "solo leveling", "chainsaw man", "dragon ball",
     "my hero academia", "roblox", "free fire", "pubg", "minecraft", "fortnite", "valorant", "gta",
     "tutorial", "how to", "editing pack", "capcut template", "download link", "battle", "prize",
-    "worst ai", "editor award", "behind the scenes", "making of", "vlog",
+    "worst ai", "editor award", "behind the scenes", "behind the scene", "making of", "vlog",
+    "bts", "dance practice", "tari tango", "rehearsal", "bloopers", "blooper", "table read",
+    "press junket", "cast reacts", "cast playing", "funny moments", "meme", "pov:", "pov ", "replying to",
     "gl2", "gacha", "gmv", "animation", "dance trend", "grwm", "eating", "storytime", "explained", "outfit check",
 )
 FAKE_AI_DESC_TERMS = (
@@ -53,11 +55,49 @@ def _history_file() -> Path:
 
 def _load_history() -> set[str]:
     merged: set[str] = set()
-    for hp in {_history_file(), HISTORY_PATH}:
+    history_sources = {_history_file(), HISTORY_PATH, ROOT / "patrick_jane_series.json"}
+    # Also load from any rendered video metadata in output/
+    output_dir = ROOT / "output"
+    if output_dir.exists():
+        for mf in output_dir.glob("*_metadata.json"):
+            history_sources.add(mf)
+
+    for hp in history_sources:
         if hp.exists():
             try:
                 data = json.loads(hp.read_text(encoding="utf-8"))
-                merged.update(data.get("used_clip_ids", data) if isinstance(data, dict) else data)
+                raw_ids = []
+                if isinstance(data, dict):
+                    raw_ids.extend(data.get("used_clip_ids", []))
+                    # Also extract from original creator credit links in description
+                    desc = data.get("description", "")
+                    for v_match in re.findall(r"v=([A-Za-z0-9_-]{11})", desc):
+                        raw_ids.append(v_match)
+                    for ig_match in re.findall(r"/(?:reel|p)/([A-Za-z0-9_-]+)", desc):
+                        raw_ids.append(ig_match)
+                    for tt_match in re.findall(r"/video/([0-9]+)", desc):
+                        raw_ids.append(tt_match)
+                elif isinstance(data, list):
+                    raw_ids.extend(data)
+
+                for item in raw_ids:
+                    s = str(item).strip()
+                    if not s:
+                        continue
+                    merged.add(s)
+                    # Normalize prefixes so checking with or without prefix always matches
+                    if s.startswith("yt_"):
+                        merged.add(s[3:])
+                    else:
+                        merged.add(f"yt_{s}")
+                    if s.startswith("tt_"):
+                        merged.add(s[3:])
+                    else:
+                        merged.add(f"tt_{s}")
+                    if s.startswith("ig_"):
+                        merged.add(s[3:])
+                    else:
+                        merged.add(f"ig_{s}")
             except Exception:
                 pass
     return merged
@@ -97,29 +137,35 @@ def _norm_title_sig(title: str) -> str:
 
 def is_clip_recently_used(candidate: dict, category_key: str = "general") -> bool:
     """Prevents repeating clips across videos of the same category by checking ID, URL hash,
-    normalized title similarity (>=72%), and recent creator repeats."""
-    cid = str(candidate.get("id") or "")
+    normalized title similarity (>=55%), and recent creator repeats."""
+    cid = str(candidate.get("id") or "").strip()
     used_ids = _load_history()
-    if cid and (cid in used_ids or (cid.startswith("yt_") and cid[3:] in used_ids)):
+    if cid and (cid in used_ids or f"yt_{cid}" in used_ids or cid.removeprefix("yt_") in used_ids):
         return True
+
     url = str(candidate.get("url") or "").strip()
     if url:
         uh = f"url_{hashlib.md5(url.encode('utf-8')).hexdigest()[:10]}"
         if uh in used_ids:
             return True
+        # Check URL video ID directly
+        v_ids = re.findall(r"v=([A-Za-z0-9_-]{11})", url) + re.findall(r"/(?:reel|p)/([A-Za-z0-9_-]+)", url) + re.findall(r"/video/([0-9]+)", url)
+        for vid in v_ids:
+            if vid in used_ids or f"yt_{vid}" in used_ids:
+                return True
 
     data = _load_full_history_data()
     title = str(candidate.get("title") or "")
     t_tokens = set(_norm_title_sig(title).split())
     if len(t_tokens) >= 2:
-        for prev_sig in (data.get("used_titles") or [])[-80:]:
+        for prev_sig in (data.get("used_titles") or [])[-150:]:
             p_tokens = set(prev_sig.split())
-            if p_tokens and len(t_tokens & p_tokens) / max(len(t_tokens), len(p_tokens)) >= 0.72:
+            if p_tokens and len(t_tokens & p_tokens) / max(len(t_tokens), len(p_tokens)) >= 0.55:
                 return True
 
     creator = str(candidate.get("creator") or "").strip().lower()
     if creator and creator not in ("creator", "youtube creator", "instagram creator", "tiktok creator"):
-        recent_creators = [c.lower() for c in ((data.get("recent_creators_by_cat") or {}).get(category_key) or [])[-8:]]
+        recent_creators = [c.lower() for c in ((data.get("recent_creators_by_cat") or {}).get(category_key) or [])[-10:]]
         if creator in recent_creators:
             return True
     return False
@@ -200,13 +246,14 @@ RAW_EPISODE_MARKERS = (
 RAW_SCENE_DISQUALIFIERS = (
     "full scene", "deleted scene", "clip from", "scene from", "slapping scene",
     "funny scene", "death scene", "ending scene", "opening scene", "promo",
-    "teaser trailer", "official promo", "behind the scenes", "bloopers",
+    "teaser trailer", "official promo", "behind the scenes", "behind the scene", "bloopers",
     "interview", "once said", "compilation of", "compilation |", "tv series clip",
     "scene pack", "scenepack", "raw clip", "dialogue scene", "clip compilation",
     "quotes", "thought jane is", "trying to seduce", "threatens", "talks to",
     "confronts", "interrogates", "interrogation", "confession", "arrests",
     "shoots", "kills", "reaction", "review", "recap", "explained", "summary",
     "best lines", "iconic scene", "movie scene", "series scene", "bloopers",
+    "bts", "dance practice", "tari tango", "rehearsal", "meme", "pov:", "pov ", "replying to",
 )
 
 FAN_EDIT_TITLE_TERMS = (

@@ -205,8 +205,8 @@ def _build_cinema_candidates(digest: dict, topic_override: str, used_set: set[st
             _push({
                 "topic": bt,
                 "genre": bw.get("genre", "superhero_scifi"),
-                "recommended_format": bw.get("recommended_format", "release_hype"),
-                "query_suffix": "trailer edit shorts",
+                "recommended_format": "edit_ranking",
+                "query_suffix": "edit shorts",
                 "preempt": True,
             })
 
@@ -678,12 +678,13 @@ def run_autonomous_workflow(
             )
             return p_out
         if chosen_fmt == "release_hype":
-            from clip_harvester import harvest_intro_hook
-            p_out = output_dir / f"release_hype_{slug}_master_short.mp4"
-            hook = harvest_intro_hook(chosen_topic, exclude_ids={c["id"] for c in curated_clips})
-            dsp_renderer.render_release_hype(
-                f"THIS WEEK CAN'T HOLD THIS MUCH PEAK... ({chosen_topic})",
-                curated_clips, p_out, hook_clip=hook, genre=chosen_genre,
+            p_out = output_dir / f"ranking_{slug}_master_short.mp4"
+            dsp_renderer.render_edit_ranking(
+                topic=chosen_topic,
+                clips=curated_clips,
+                output_mp4=p_out,
+                clip_dur=cur_clip_dur if cur_clip_dur > 0 else 18.0,
+                genre=chosen_genre,
             )
             return p_out
         if chosen_fmt in ("movie_trivia", "scene_commentary"):

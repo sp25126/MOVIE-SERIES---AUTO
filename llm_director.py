@@ -209,10 +209,10 @@ def _repair_and_parse_vlm_json(raw_text: str, duration: float, clip_title: str =
         pass
 
     # Attempt 4: Regex-based field extraction fallback
-    logger.warning("[LLM Director] JSON parser repairing via regex fallback.")
+    logger.debug("[LLM Director] JSON parser repairing via regex fallback.")
     res = {
-        "approved": True,
-        "quality_score": 8.0,
+        "approved": False,
+        "quality_score": 5.0,
         "has_watermark_spam": False,
         "scene_label": _derive_label_from_title(clip_title, topic),
         "optimal_cut": {"start_sec": 0.0, "end_sec": duration, "reason": "AI parsed cut"},
@@ -301,10 +301,11 @@ Timestamps & Motion: {ts_lines}
 STRICT VISUAL & EDITORIAL APPROVAL RULES:
 1. REJECT (approved=false) if ROTATED 90° SIDEWAYS (sideways faces, sideways vertical text, rotated horizon).
 2. REJECT (approved=false) if OFF-TOPIC visually — must show characters/actors/scenes matching '{topic}' (NEVER accept random tourists, geisha, comedy skits, podcasts, car/ice-cream vlogs, or talking heads).
-3. REJECT (approved=false) if WHITE MEME BORDER BARS, 2D anime/Gacha/GL2/Roblox/gaming on live-action topics, or static slideshows.
-4. APPROVE (approved=true) ONLY IF upright, clean cinematic/TV footage or fan-edit genuinely matching '{topic}'.
-5. Choose optimal_cut (skip black/text intros; lock onto action/bass drop; trim trailing outro/watermark).
-6. Output a crisp 2-word organic scene_label (never 'Edit #1').
+3. REJECT (approved=false) if WHITE MEME BORDER BARS, embedded video cards, or static text slideshows.
+4. REJECT (approved=false) if BEHIND-THE-SCENES, DANCE PRACTICE, BLOOPERS, REHEARSALS, or INTERVIEWS. Footage must be the ACTUAL finished movie/series scenes or a polished fan edit.
+5. REJECT (approved=false) if GIANT HARDCODED FOREIGN SUBTITLES or watermark overlays covering >20% of the screen.
+6. APPROVE (approved=true) ONLY IF upright, clean, high-resolution cinematic footage or fan-edit genuinely matching '{topic}'.
+7. If uncertain whether it is genuine cinematic movie/series content, REJECT (approved=false).
 
 Respond ONLY with valid JSON:
 {{
@@ -552,19 +553,26 @@ def analyze_clip_frames(
     if not frames_data:
         return _fallback_heuristic_analysis(video_path, topic=topic, clip_title=clip_title, skill=skill)
 
-    # Reject white-border meme screenshot reposts (solid bright top/bottom bar colliding with header)
+    # Reject white-border meme screenshot reposts & tiny letterboxed square video cards
     try:
         import numpy as np
         mid_img = np.array(frames_data[len(frames_data) // 2][2])
-        h_f = mid_img.shape[0]
-        top_strip = mid_img[:max(1, int(h_f * 0.14)), :, :]
-        bot_strip = mid_img[int(h_f * 0.86):, :, :]
-        if (float(np.mean(top_strip)) > 215 and float(np.std(top_strip)) < 45) or (float(np.mean(bot_strip)) > 225 and float(np.std(bot_strip)) < 38):
-            logger.info(f"[LLM Director] Pre-rejected '{clip_title[:40]}': White meme text bar detected")
+        # Check white canvas percentage across the frame (e.g. meme templates, tweet screenshots)
+        white_ratio = float(np.mean(np.all(mid_img > 215, axis=-1)))
+        black_ratio = float(np.mean(np.all(mid_img < 15, axis=-1)))
+        if white_ratio > 0.20:
+            logger.info(f"[LLM Director] Pre-rejected '{clip_title[:40]}': White meme canvas detected ({white_ratio*100:.1f}% white)")
             return {
-                "approved": False, "quality_score": 2.0, "has_watermark_spam": True,
-                "scene_label": "Meme Border", "reject_reason": "White meme caption bar detected",
+                "approved": False, "quality_score": 1.0, "has_watermark_spam": True,
+                "scene_label": "Meme Border", "reject_reason": f"White meme canvas detected ({white_ratio*100:.1f}% white pixels)",
                 "optimal_cut": {"start_sec": 0.0, "end_sec": 10.0, "reason": "Rejected meme border"},
+            }
+        if black_ratio > 0.45:
+            logger.info(f"[LLM Director] Pre-rejected '{clip_title[:40]}': Excessive black letterboxing ({black_ratio*100:.1f}%)")
+            return {
+                "approved": False, "quality_score": 2.0, "has_watermark_spam": False,
+                "scene_label": "Letterbox", "reject_reason": f"Excessive black letterbox ({black_ratio*100:.1f}%)",
+                "optimal_cut": {"start_sec": 0.0, "end_sec": 10.0, "reason": "Rejected letterbox"},
             }
     except Exception:
         pass
