@@ -1,19 +1,19 @@
 {
-  "scan_time_utc": "2026-11-29T11:44:39Z",
+  "scan_time_utc": "2026-11-29T13:33:51Z",
   "winner": {
-    "topic": "Lines",
+    "topic": "I Am the Danger",
     "genre": "drama_prestige",
     "subcategory": "coldest_drama_edits",
     "recommended_format": "edit_ranking",
     "query_suffix": "coldest edit shorts",
-    "score": 80.87,
+    "score": 82.0,
     "horizons": {
       "3d": 100.0,
       "7d": 100.0,
-      "30d": 54.4,
+      "30d": 60.0,
       "1y": 0.0
     },
-    "yt_views": 1257585,
+    "yt_views": 5530749,
     "yt_hits": 3,
     "reddit_hits": 0,
     "sources": [
@@ -27,72 +27,72 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1944.6,
-      "top_topic": "Hunger Games",
-      "count": 118
+      "total_score": 2016.9,
+      "top_topic": "John Wick",
+      "count": 121
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 658.4,
-      "top_topic": "Lines",
-      "count": 17
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 516.2,
-      "top_topic": "Kung Fu Panda",
+      "total_score": 855.7,
+      "top_topic": "I Am the Danger",
       "count": 17
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 492.9,
+      "total_score": 565.7,
       "top_topic": "Deeply Disappointed",
-      "count": 31
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 487.8,
-      "top_topic": "VAATHI RAID",
-      "count": 19
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 422.9,
-      "top_topic": "Time",
-      "count": 11
+      "count": 38
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 360.8,
-      "top_topic": "Ex-Mob",
-      "count": 11
+      "total_score": 444.6,
+      "top_topic": "Mob Boss Rates",
+      "count": 15
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 334.5,
+      "total_score": 427.0,
       "top_topic": "Arrested Development",
-      "count": 13
+      "count": 20
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 393.1,
+      "top_topic": "Kdrama",
+      "count": 18
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 342.6,
+      "top_topic": "Greatest",
+      "count": 9
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 249.3,
+      "top_topic": "In Deadpool",
+      "count": 9
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 308.5,
-      "top_topic": "True Myth",
-      "count": 20
+      "total_score": 125.1,
+      "top_topic": "Time",
+      "count": 10
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 149.4,
-      "top_topic": "Destination",
-      "count": 10
+      "total_score": 78.2,
+      "top_topic": "Need",
+      "count": 6
     },
     {
       "genre": "romance_teen_drama",
@@ -110,6 +110,98 @@
     }
   ],
   "top_topics": [
+    {
+      "topic": "I Am the Danger",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 82.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 60.0,
+        "1y": 0.0
+      },
+      "yt_views": 5530749,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Am the Danger",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 82.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 60.0,
+        "1y": 0.0
+      },
+      "yt_views": 5530749,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Breaking Bad",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 82.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 60.0,
+        "1y": 0.0
+      },
+      "yt_views": 5530749,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Cornered",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 82.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 60.0,
+        "1y": 0.0
+      },
+      "yt_views": 5530749,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
     {
       "topic": "Lines",
       "genre": "drama_prestige",
@@ -215,7 +307,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 2218740,
+      "yt_views": 2218856,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -225,97 +317,61 @@
       "headlines": []
     },
     {
-      "topic": "Chosen",
+      "topic": "John Wick",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 64.0,
+      "horizons": {
+        "3d": 72.8,
+        "7d": 83.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 11726411,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "Collider",
+        "YT-Week"
+      ],
+      "headlines": [
+        "Keanu Reeves’ Original ‘John Wick’ Movie Is Officially Streaming for Free"
+      ]
+    },
+    {
+      "topic": "Adventures of Cliff Booth",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 54.0,
+      "horizons": {
+        "3d": 48.0,
+        "7d": 36.0,
+        "30d": 20.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 0,
+      "sources": [
+        "Deadline",
+        "Netflix",
+        "The Seattle Times"
+      ],
+      "headlines": [
+        "‘The Further Mis-Adventures of Cliff Booth’ may be too much of a good thing | Review",
+        "David Fincher Reveals ‘The Further Mis-Adventures of Cliff Booth’ Could Be His “Last Movie”"
+      ]
+    },
+    {
+      "topic": "Expert",
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
       "recommended_format": "edit_ranking",
       "query_suffix": "funny moments edit shorts",
-      "score": 70.0,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 286526,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Ex-Mob",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 69.0,
-      "horizons": {
-        "3d": 97.5,
-        "7d": 100.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 25732929,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "VAATHI RAID",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "mass edit shorts",
-      "score": 64.94,
-      "horizons": {
-        "3d": 87.3,
-        "7d": 100.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 456339,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Time",
-      "genre": "sports_underdog",
-      "subcategory": "sports_comeback_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "comeback edit shorts",
-      "score": 53.19,
-      "horizons": {
-        "3d": 48.8,
-        "7d": 65.0,
-        "30d": 20.9,
-        "1y": 0.0
-      },
-      "yt_views": 5187553,
-      "yt_hits": 1,
-      "reddit_hits": 1,
-      "sources": [
-        "Reddit-30d(r/Fantasy)",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "I Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
       "score": 45.75,
       "horizons": {
         "3d": 75.0,
@@ -323,7 +379,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 1843452,
+      "yt_views": 33082066,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -332,11 +388,11 @@
       "headlines": []
     },
     {
-      "topic": "Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Sketch",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
+      "query_suffix": "funny moments edit shorts",
       "score": 45.75,
       "horizons": {
         "3d": 75.0,
@@ -344,7 +400,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 1843452,
+      "yt_views": 33082066,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -353,7 +409,7 @@
       "headlines": []
     },
     {
-      "topic": "Breaking Bad",
+      "topic": "Franklin vs Franklin",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "recommended_format": "edit_ranking",
@@ -365,7 +421,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 1843452,
+      "yt_views": 1266740,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -374,7 +430,7 @@
       "headlines": []
     },
     {
-      "topic": "Cornered",
+      "topic": "Snowfall",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "recommended_format": "edit_ranking",
@@ -386,7 +442,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 1843452,
+      "yt_views": 1266740,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -445,7 +501,7 @@
       ]
     },
     {
-      "topic": "Adventures of Cliff Booth",
+      "topic": "Ranbir Kapoor",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "recommended_format": "edit_ranking",
@@ -461,12 +517,12 @@
       "yt_hits": 0,
       "reddit_hits": 0,
       "sources": [
-        "Deadline",
-        "The Seattle Times"
+        "NDTV",
+        "The Times of India"
       ],
       "headlines": [
-        "‘The Further Mis-Adventures of Cliff Booth’ may be too much of a good thing | Review",
-        "David Fincher Reveals ‘The Further Mis-Adventures of Cliff Booth’ Could Be His “Last Movie”"
+        "'Ramayana' box office collection Day 24: Ranbir Kapoor, Sai Pallavi, and Yash starrer crosses Rs 1012 cro",
+        "Ramayana Box Office Collection Day 24: Ranbir Kapoor's Film Eyes Rs 2,000 Crore Worldwide"
       ]
     },
     {
@@ -518,62 +574,26 @@
         "Denis Villeneuve “Deeply Disappointed” That ‘Avengers: Doomsday’ Will Launch On Same Weekend As ‘Dune: Part Three’",
         "Denis Villeneuve “Deeply Disappointed” Disney Put ‘Avengers: Doomsday’ Against ‘Dune 3’"
       ]
-    },
-    {
-      "topic": "Denis Villeneuve",
-      "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
-      "recommended_format": "release_hype",
-      "query_suffix": "trailer edit shorts",
-      "score": 40.0,
-      "horizons": {
-        "3d": 48.0,
-        "7d": 36.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 0,
-      "sources": [
-        "Deadline",
-        "THR"
-      ],
-      "headlines": [
-        "Denis Villeneuve “Deeply Disappointed” That ‘Avengers: Doomsday’ Will Launch On Same Weekend As ‘Dune: Part Three’",
-        "Denis Villeneuve “Deeply Disappointed” Disney Put ‘Avengers: Doomsday’ Against ‘Dune 3’"
-      ]
-    },
-    {
-      "topic": "Battleship",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 39.0,
-      "horizons": {
-        "3d": 48.8,
-        "7d": 65.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 111277742,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Week"
-      ],
-      "headlines": []
     }
   ],
   "top_yt_today": [
+    {
+      "id": "BKorP55Aqvg",
+      "window": "today",
+      "genre_hint": "comedy_sitcom",
+      "title": "The Expert (Short Comedy Sketch)",
+      "channel": "Lauris Beinerts",
+      "views": 33082066,
+      "duration": 455.0,
+      "url": "https://www.youtube.com/watch?v=BKorP55Aqvg"
+    },
     {
       "id": "hIbcd_Fncvw",
       "window": "today",
       "genre_hint": "comedy_sitcom",
       "title": "the office try not to laugh challenge | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 5691580,
+      "views": 5691648,
       "duration": 501.0,
       "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
     },
@@ -583,7 +603,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 3393763,
+      "views": 3393777,
       "duration": 588.0,
       "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
     },
@@ -593,7 +613,7 @@
       "genre_hint": "drama_prestige",
       "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
       "channel": "Breaking Bad & Beyond",
-      "views": 1843452,
+      "views": 1843583,
       "duration": 132.0,
       "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
     },
@@ -603,9 +623,19 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1520482,
+      "views": 1520715,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
+    },
+    {
+      "id": "NYiSURoYnMI",
+      "window": "today",
+      "genre_hint": "drama_prestige",
+      "title": "Franklin vs Franklin | Snowfall | FX",
+      "channel": "FX Networks",
+      "views": 1266740,
+      "duration": 180.0,
+      "url": "https://www.youtube.com/watch?v=NYiSURoYnMI"
     },
     {
       "id": "ZFdbh7oeQrU",
@@ -613,7 +643,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "Arrested Development being the funniest sitcom ever (best clips compilation)",
       "channel": "edward bluth",
-      "views": 1109370,
+      "views": 1109428,
       "duration": 794.0,
       "url": "https://www.youtube.com/watch?v=ZFdbh7oeQrU"
     },
@@ -636,26 +666,6 @@
       "views": 419195,
       "duration": 239.0,
       "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
-    },
-    {
-      "id": "y6Qzuo3glcU",
-      "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "The Chosen being a comedy show for 3 minutes",
-      "channel": "goracalucyna69",
-      "views": 143263,
-      "duration": 204.0,
-      "url": "https://www.youtube.com/watch?v=y6Qzuo3glcU"
-    },
-    {
-      "id": "itG1CveyshE",
-      "window": "today",
-      "genre_hint": "fantasy_mythology",
-      "title": "\"True Myth\" Cinematic Short (Epic Fantasy Series)",
-      "channel": "Nevekari Enterprises",
-      "views": 22366,
-      "duration": 355.0,
-      "url": "https://www.youtube.com/watch?v=itG1CveyshE"
     }
   ],
   "top_yt_week": [
@@ -665,39 +675,9 @@
       "genre_hint": "action_thriller",
       "title": "Battleship | The Final Battle in 4K HDR",
       "channel": "Universal Pictures",
-      "views": 111277742,
+      "views": 111279707,
       "duration": 620.0,
       "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
-    },
-    {
-      "id": "nTbA7qrEsP0",
-      "window": "week",
-      "genre_hint": "animated_cinema",
-      "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
-      "channel": "Ash Edits",
-      "views": 28627086,
-      "duration": 13.0,
-      "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
-    },
-    {
-      "id": "HK6_l3xjPBg",
-      "window": "week",
-      "genre_hint": "action_thriller",
-      "title": "SONIC Vs ROBOTNIK Best Action Scenes 4K ᴴᴰ",
-      "channel": " Boxoffice ANIMATION ☆ Movie Scenes ",
-      "views": 24098929,
-      "duration": 605.0,
-      "url": "https://www.youtube.com/watch?v=HK6_l3xjPBg"
-    },
-    {
-      "id": "ju0DMF4Vhfc",
-      "window": "week",
-      "genre_hint": "action_thriller",
-      "title": "All the Best Scenes from The Super Mario Bros. Movie 🌀 4K",
-      "channel": "Boxoffice Movie Scenes",
-      "views": 21347228,
-      "duration": 608.0,
-      "url": "https://www.youtube.com/watch?v=ju0DMF4Vhfc"
     },
     {
       "id": "_HZbkdEggHI",
@@ -705,19 +685,19 @@
       "genre_hint": "crime_mafia",
       "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
       "channel": "Insider",
-      "views": 16258287,
+      "views": 16258338,
       "duration": 503.0,
       "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
     },
     {
-      "id": "nuWDXoSe9Vo",
+      "id": "9YNoIdwrFWQ",
       "window": "week",
-      "genre_hint": "crime_mafia",
-      "title": "Ex-Mob Boss Reviews Mafia Movie Scenes",
-      "channel": "BuzzFeedVideo",
-      "views": 9474642,
-      "duration": 542.0,
-      "url": "https://www.youtube.com/watch?v=nuWDXoSe9Vo"
+      "genre_hint": "action_thriller",
+      "title": "7 Scenes that made John Wick's LORE Legendary ⚡ 4K",
+      "channel": "Boxoffice ACTION",
+      "views": 11726411,
+      "duration": 1411.0,
+      "url": "https://www.youtube.com/watch?v=9YNoIdwrFWQ"
     },
     {
       "id": "hIbcd_Fncvw",
@@ -725,29 +705,9 @@
       "genre_hint": "comedy_sitcom",
       "title": "the office try not to laugh challenge | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 5691580,
+      "views": 5691648,
       "duration": 501.0,
       "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
-    },
-    {
-      "id": "7fmW9faGDDI",
-      "window": "week",
-      "genre_hint": "animated_cinema",
-      "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
-      "channel": "Jemartob",
-      "views": 5570453,
-      "duration": 21.0,
-      "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
-    },
-    {
-      "id": "YD9DR9NkefU",
-      "window": "week",
-      "genre_hint": "sports_underdog",
-      "title": "Winning Time - Coach Riley Speech!",
-      "channel": "DaweLUL",
-      "views": 5187553,
-      "duration": 173.0,
-      "url": "https://www.youtube.com/watch?v=YD9DR9NkefU"
     },
     {
       "id": "sLzgkUT7thU",
@@ -755,21 +715,111 @@
       "genre_hint": "world_indian_cinema",
       "title": "That's my girl | Multifemale",
       "channel": "Sofia 소피아",
-      "views": 4336618,
+      "views": 4337149,
       "duration": 205.0,
       "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
+    },
+    {
+      "id": "mb6q7GslMYo",
+      "window": "week",
+      "genre_hint": "world_indian_cinema",
+      "title": "GOD IS A WOMAN | INDIAN MULTIFEMALE EDIT",
+      "channel": "Btsly Edits",
+      "views": 3974188,
+      "duration": 165.0,
+      "url": "https://www.youtube.com/watch?v=mb6q7GslMYo"
+    },
+    {
+      "id": "L7wCy1IOwOw",
+      "window": "week",
+      "genre_hint": "comedy_sitcom",
+      "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
+      "channel": "Comedy Bites",
+      "views": 3393777,
+      "duration": 588.0,
+      "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
+    },
+    {
+      "id": "mOwGBeS5QzM",
+      "window": "week",
+      "genre_hint": "action_thriller",
+      "title": "Top Gun Maverick | Goosebumps - Travis Scott | 4K 120fps",
+      "channel": "Andrew Gibson YT",
+      "views": 3288795,
+      "duration": 77.0,
+      "url": "https://www.youtube.com/watch?v=mOwGBeS5QzM"
+    },
+    {
+      "id": "zAjJYkUnTEs",
+      "window": "week",
+      "genre_hint": "drama_prestige",
+      "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
+      "channel": "Breaking Bad & Beyond",
+      "views": 1843583,
+      "duration": 132.0,
+      "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
+    },
+    {
+      "id": "hvUQpMSyzAY",
+      "window": "week",
+      "genre_hint": "action_thriller",
+      "title": "Wolf Pack Ambush | HEART OF THE BEAST (2026) Movie CLIP 4K",
+      "channel": "JoBlo Movie Clips",
+      "views": 1713746,
+      "duration": 312.0,
+      "url": "https://www.youtube.com/watch?v=hvUQpMSyzAY"
     }
   ],
   "top_yt_month": [
+    {
+      "id": "WKqhYq8oETo",
+      "window": "month",
+      "genre_hint": "drama_prestige",
+      "title": "The Coldest Mf To Ever Exist!",
+      "channel": "Balding802",
+      "views": 15667089,
+      "duration": 50.0,
+      "url": "https://www.youtube.com/watch?v=WKqhYq8oETo"
+    },
+    {
+      "id": "y7dKQSYfokU",
+      "window": "month",
+      "genre_hint": "comedy_sitcom",
+      "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
+      "channel": "PAW YTP",
+      "views": 6491885,
+      "duration": 848.0,
+      "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
+    },
+    {
+      "id": "zAjJYkUnTEs",
+      "window": "month",
+      "genre_hint": "drama_prestige",
+      "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
+      "channel": "Breaking Bad & Beyond",
+      "views": 1843583,
+      "duration": 132.0,
+      "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
+    },
     {
       "id": "FpD9YReYJZQ",
       "window": "month",
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1520539,
+      "views": 1520715,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
+    },
+    {
+      "id": "1MfLWuKmmnI",
+      "window": "month",
+      "genre_hint": "comedy_sitcom",
+      "title": "Bloopers & Outtakes | Minimum Wage",
+      "channel": "American High",
+      "views": 677498,
+      "duration": 521.0,
+      "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
     },
     {
       "id": "_O0FmrKHXWg",
@@ -787,19 +837,19 @@
       "genre_hint": "horror_mystery",
       "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
       "channel": "AB Toon Tv",
-      "views": 262383,
+      "views": 262879,
       "duration": 491.0,
       "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
     },
     {
-      "id": "smpgG3ABGaY",
+      "id": "uKWVdh4bOfk",
       "window": "month",
-      "genre_hint": "drama_prestige",
-      "title": "Snowfall S04E08 Betrayal Franklin - Let Me Get Us Out of This Scene",
-      "channel": "Ctrice",
-      "views": 134713,
-      "duration": 83.0,
-      "url": "https://www.youtube.com/watch?v=smpgG3ABGaY"
+      "genre_hint": "comedy_sitcom",
+      "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
+      "channel": "Star  upsc 01",
+      "views": 53110,
+      "duration": 223.0,
+      "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
     }
   ],
   "top_reddit_week": [
@@ -811,6 +861,15 @@
       "engagement": 2428,
       "days": 7,
       "url": "https://www.reddit.com/r/MovieDetails/comments/1y6lizt/in_deadpool_wolverine_2024_a_variant_of_david/"
+    },
+    {
+      "sub": "bollywoodmemes",
+      "title": "Current scenario at Raichand House",
+      "score": 1978,
+      "comments": 31,
+      "engagement": 2071,
+      "days": 7,
+      "url": "https://www.reddit.com/r/bollywoodmemes/comments/1y7kslb/current_scenario_at_raichand_house/"
     },
     {
       "sub": "MovieDetails",
@@ -831,15 +890,6 @@
       "url": "https://www.reddit.com/r/ActionMovies/comments/1y7qnrr/who_else_could_have_portrayed_detective_john/"
     },
     {
-      "sub": "bollywoodmemes",
-      "title": "Current scenario at Raichand House",
-      "score": 1364,
-      "comments": 25,
-      "engagement": 1439,
-      "days": 7,
-      "url": "https://www.reddit.com/r/bollywoodmemes/comments/1y7kslb/current_scenario_at_raichand_house/"
-    },
-    {
       "sub": "MovieDetails",
       "title": "Planes Trains and Automobiles (1987) a dirty hand print on each side of the framed picture of the motel wall suggests activities of a previous guest",
       "score": 1001,
@@ -858,22 +908,22 @@
       "url": "https://www.reddit.com/r/MovieDetails/comments/1y7jgqt/in_jimmy_neutron_boy_genius_2001_libbys_music/"
     },
     {
-      "sub": "television",
-      "title": "What's the worst written season of a popular/good show?",
-      "score": 20,
-      "comments": 252,
-      "engagement": 776,
+      "sub": "memes",
+      "title": "all clothing is unisex when you're normal about it",
+      "score": 206,
+      "comments": 147,
+      "engagement": 647,
       "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1y866fo/whats_the_worst_written_season_of_a_populargood/"
+      "url": "https://www.reddit.com/r/memes/comments/1y8avur/all_clothing_is_unisex_when_youre_normal_about_it/"
     },
     {
-      "sub": "KDRAMA",
-      "title": "100 Days of Deception [Episodes 15 & 16]",
-      "score": 197,
-      "comments": 114,
-      "engagement": 539,
+      "sub": "television",
+      "title": "What's a TV show you still think about even years after finishing it?",
+      "score": 41,
+      "comments": 184,
+      "engagement": 593,
       "days": 7,
-      "url": "https://www.reddit.com/r/KDRAMA/comments/1y7fj4w/100_days_of_deception_episodes_15_16/"
+      "url": "https://www.reddit.com/r/television/comments/1y872we/whats_a_tv_show_you_still_think_about_even_years/"
     },
     {
       "sub": "scifi",
@@ -886,12 +936,12 @@
     },
     {
       "sub": "television",
-      "title": "What's a TV show you still think about even years after finishing it?",
-      "score": 32,
-      "comments": 155,
-      "engagement": 497,
+      "title": "Has any modern/recent TV show jumped the shark harder than ABCs the rookie show.",
+      "score": 152,
+      "comments": 79,
+      "engagement": 389,
       "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1y872we/whats_a_tv_show_you_still_think_about_even_years/"
+      "url": "https://www.reddit.com/r/television/comments/1y8c5lj/has_any_modernrecent_tv_show_jumped_the_shark/"
     }
   ]
 }

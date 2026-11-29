@@ -1,7 +1,6 @@
 {
-  "last_3day_sync_utc": "2026-11-29T11:44:39Z",
+  "last_3day_sync_utc": "2026-11-29T13:33:51Z",
   "recent_topics": [
-    "Mr Darcy",
     "Drive to Survive",
     "Succession Finale",
     "Sherlock Holmes",
@@ -12,88 +11,89 @@
     "Ramayana",
     "My Demon Ep 6",
     "Sai Pallavi",
-    "Godzilla"
+    "Godzilla",
+    "Avengers: Doomsday"
   ],
   "recent_genres": [
-    "superhero_scifi",
     "drama_prestige",
     "fantasy_mythology",
     "action_thriller",
     "fantasy_mythology",
     "action_thriller",
     "fantasy_mythology",
-    "action_thriller"
+    "action_thriller",
+    "superhero_scifi"
   ],
   "live_genre_leaderboard": [
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1944.6,
-      "top_topic": "Hunger Games",
-      "count": 118
+      "total_score": 2016.9,
+      "top_topic": "John Wick",
+      "count": 121
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 658.4,
-      "top_topic": "Lines",
-      "count": 17
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 516.2,
-      "top_topic": "Kung Fu Panda",
+      "total_score": 855.7,
+      "top_topic": "I Am the Danger",
       "count": 17
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 492.9,
+      "total_score": 565.7,
       "top_topic": "Deeply Disappointed",
-      "count": 31
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 487.8,
-      "top_topic": "VAATHI RAID",
-      "count": 19
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 422.9,
-      "top_topic": "Time",
-      "count": 11
+      "count": 38
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 360.8,
-      "top_topic": "Ex-Mob",
-      "count": 11
+      "total_score": 444.6,
+      "top_topic": "Mob Boss Rates",
+      "count": 15
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 334.5,
+      "total_score": 427.0,
       "top_topic": "Arrested Development",
-      "count": 13
+      "count": 20
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 393.1,
+      "top_topic": "Kdrama",
+      "count": 18
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 342.6,
+      "top_topic": "Greatest",
+      "count": 9
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 249.3,
+      "top_topic": "In Deadpool",
+      "count": 9
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 308.5,
-      "top_topic": "True Myth",
-      "count": 20
+      "total_score": 125.1,
+      "top_topic": "Time",
+      "count": 10
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 149.4,
-      "top_topic": "Destination",
-      "count": 10
+      "total_score": 78.2,
+      "top_topic": "Need",
+      "count": 6
     },
     {
       "genre": "romance_teen_drama",
@@ -111,6 +111,54 @@
     }
   ],
   "live_3day_top_topics": [
+    {
+      "topic": "I Am the Danger",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Am the Danger",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Breaking Bad",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Cornered",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
     {
       "topic": "Lines",
       "genre": "drama_prestige",
@@ -171,49 +219,50 @@
       ]
     },
     {
-      "topic": "Chosen",
+      "topic": "John Wick",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 64.0,
+      "sources": [
+        "Collider",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Adventures of Cliff Booth",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 54.0,
+      "sources": [
+        "Deadline",
+        "Netflix",
+        "The Seattle Times"
+      ]
+    },
+    {
+      "topic": "Expert",
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 45.75,
       "sources": [
-        "YT-Today",
-        "YT-Week"
+        "YT-Today"
       ]
     },
     {
-      "topic": "Ex-Mob",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
+      "topic": "Sketch",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
-      "score": 69.0,
+      "score": 45.75,
       "sources": [
-        "YT-Week"
+        "YT-Today"
       ]
     },
     {
-      "topic": "VAATHI RAID",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 64.94,
-      "sources": [
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Time",
-      "genre": "sports_underdog",
-      "subcategory": "sports_comeback_ranking",
-      "format": "edit_ranking",
-      "score": 53.19,
-      "sources": [
-        "Reddit-30d(r/Fantasy)",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "I Am the Danger",
+      "topic": "Franklin vs Franklin",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
@@ -223,55 +272,13 @@
       ]
     },
     {
-      "topic": "Am the Danger",
+      "topic": "Snowfall",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
         "YT-Today"
-      ]
-    },
-    {
-      "topic": "Breaking Bad",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Cornered",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Hunger Games",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 40.0,
-      "sources": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "topic": "Hunger Games: Sunrise",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 40.0,
-      "sources": [
-        "THR",
-        "Variety"
       ]
     }
   ],
