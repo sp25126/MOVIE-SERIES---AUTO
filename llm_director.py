@@ -508,21 +508,40 @@ def _analyze_with_ollama(
         else frames_data
     )
     frame_list_text = "\n".join([f"- Frame {i+1}: at {sec:.1f}s" for i, (sec, _, _) in enumerate(sample_frames)])
-    prompt = f"""You are an elite Hollywood & viral short-form video editor.
-{skill_block}
+    # Retrieve topic research dossier to verify visual character cast
+    dossier_text = ""
+    try:
+        from topic_researcher import get_or_build_dossier
+        dossier = get_or_build_dossier(topic)
+        chars = ", ".join(dossier.get("characters", []))
+        actors = ", ".join(dossier.get("actors", []))
+        if chars or actors:
+            dossier_text = (
+                f"KNOWLEDGE DOSSIER FOR '{topic}':\n"
+                f"- Primary Characters: {chars}\n"
+                f"- Key Actors/Cast: {actors}\n"
+                f"- Visual Mood: {dossier.get('mood', {}).get('mood_type', 'cinematic')}\n\n"
+            )
+    except Exception:
+        pass
 
+    prompt = f"""You are an elite Hollywood & viral short-form video editor.
+{channel_lessons}{skill_block}
+{dossier_text}
 Analyze these {len(sample_frames)} frames sampled at 1 FPS from a {duration:.1f}s clip for topic '{topic}' (Title: '{clip_title}').
 
-REJECT (approved=false) if: talking-head/interview footage, gameplay/anime/cartoon, slideshow/text-only frames, or clip has nothing to do with '{topic}'.
-APPROVE (approved=true) if: live-action cinematic footage, fan-edit/scene-pack, good motion + drama.
+CRITICAL VISUAL VERIFICATION:
+- REJECT (approved=false) if: the frames do NOT show the actual characters, actors, or scenes belonging to '{topic}'.
+- REJECT (approved=false) if: talking-head/interview footage, gaming/anime/cartoon on a live-action topic, static slideshow/text-only images, or podcast reactions.
+- APPROVE (approved=true) ONLY IF: live-action footage legitimately featuring the cinematic/TV world, characters, or aesthetics of '{topic}'.
 
 Look at the attached frame images and respond ONLY with valid JSON:
 {{
-  "approved": <true/false based on visual content>,
+  "approved": <true/false based on visual character & film verification>,
   "quality_score": <float 1.0-10.0>,
   "has_watermark_spam": <true/false>,
-  "scene_label": <"2-4 word punchy HUD label">,
-  "reject_reason": <"" if approved, else short reason>,
+  "scene_label": <"2-4 word punchy organic scene label">,
+  "reject_reason": <"" if approved, else short reason e.g. "Visual character mismatch" or "Talking head">,
   "optimal_cut": {{"start_sec": 0.0, "end_sec": {duration:.1f}, "reason": "string"}},
   "hook_description": <"one sentence opening hook">,
   "climax_description": <"one sentence peak moment">,

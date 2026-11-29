@@ -166,34 +166,62 @@ def _draw_brand_and_credit(img: Image.Image, draw: ImageDraw.ImageDraw, handle: 
         _draw_outlined_text(draw, (540, y_brand + 56), f"Edit Credit: {clean_ed}", _font(28, bold=False), (220, 235, 255, 215), stroke=3)
 
 
-def _make_ranking_overlay(topic: str, rank: int, total: int, labels: list[str], handle: str, out_png: Path, editor_credit: str = "", revealed_ranks: set[int] | None = None) -> Path:
-    """Krylo Ranks / Silenthaze style: stacked colored top title + persistent left ladder + logo & editor credit."""
+def _make_ranking_overlay(
+    topic: str,
+    rank: int,
+    total: int,
+    labels: list[str],
+    handle: str,
+    out_png: Path,
+    editor_credit: str = "",
+    revealed_ranks: set[int] | None = None,
+    mood_cfg: dict | None = None,
+) -> Path:
+    """
+    Organic Film Editorial Layout:
+    Replaces tech-savvy/neon clutter with film-matched typography, elegant organic tracking,
+    and a minimalist aesthetic rank counter matching the reference style (e.g. Kimball Cho / Mentalist).
+    """
     img = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
     draw = ImageDraw.Draw(img)
 
-    # Top title (stacked like Ref #9: "Ranking Best" / "<Topic> Edits")
-    f_top = _font(64, bold=True)
-    f_sub = _font(72, bold=True)
-    _draw_outlined_text(draw, (410, 145), "Ranking", f_top, (255, 255, 255), stroke=6)
-    _draw_outlined_text(draw, (650, 145), "Best", f_top, (57, 255, 20), stroke=6)
-    short_topic = topic[:18].strip()
-    _draw_outlined_text(draw, (540, 232), f"{short_topic} Edits", f_sub, (0, 229, 255), stroke=6)
+    # Resolve palette from topic research mood or defaults
+    mood = mood_cfg or {}
+    primary_col = mood.get("primary_color", "#FFFFFF")
+    accent_col = mood.get("accent_color", "#E5A93C")  # Warm cinematic amber/gold
 
-    # Left-side persistent ladder (1. .. total.) populating as each rank plays (supports shuffled 2->4->5->3->1!)
-    f_lad = _font(42, bold=True)
-    rank_colors = {1: (255, 65, 85), 2: (0, 229, 255), 3: (255, 230, 0), 4: (255, 255, 255), 5: (220, 220, 220)}
-    y0 = 640
-    for r in range(1, total + 1):
-        y = y0 + (r - 1) * 72
-        revealed = (r in revealed_ranks) if revealed_ranks is not None else (r >= rank)
-        is_active = r == rank
-        lbl = labels[r - 1][:22] if (revealed and r - 1 < len(labels)) else ""
-        text = f"{r}. {lbl}" if lbl else f"{r}."
-        color = rank_colors.get(r, (255, 255, 255)) if is_active else ((235, 235, 235) if revealed else (160, 160, 160))
-        _draw_outlined_text(draw, (44, y), text, f_lad, color, stroke=4, anchor="lm")
+    def _hex_to_rgb(hex_str: str, alpha: int = 255) -> tuple:
+        h = hex_str.lstrip("#")
+        return (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), alpha)
 
-    # Channel logo + @OtakuSnapster + on-screen Editor Credit below main video frame
-    _draw_brand_and_credit(img, draw, handle, y_brand=1505, editor_credit=editor_credit)
+    col_primary = _hex_to_rgb(primary_col)
+    col_accent = _hex_to_rgb(accent_col)
+
+    # 1. Elegant Film Header: Minimalist, clean tracking, zero boxy pills
+    f_title = _font(64, bold=True)
+    f_sub = _font(42, bold=False)
+
+    short_topic = topic.strip()[:24].upper()
+    _draw_outlined_text(draw, (540, 120), short_topic, f_title, col_primary, stroke=5)
+    _draw_outlined_text(draw, (540, 185), "BEST MOMENTS RANKED", f_sub, col_accent, stroke=4)
+
+    # 2. Minimalist Organic Rank Indicator (Upper Left)
+    # Instead of robotic multi-color ladders, uses clean filmic rank: e.g. "01 / 03 • CHO DEADPAN"
+    f_rank_num = _font(54, bold=True)
+    f_rank_lbl = _font(38, bold=True)
+
+    curr_label = labels[rank - 1][:24].upper() if rank - 1 < len(labels) else ""
+    rank_str = f"0{rank}" if rank < 10 else f"{rank}"
+    total_str = f"0{total}" if total < 10 else f"{total}"
+
+    # Draw minimalist rank counter in safe zone
+    _draw_outlined_text(draw, (70, 275), f"{rank_str}", f_rank_num, col_accent, stroke=4, anchor="lm")
+    _draw_outlined_text(draw, (145, 277), f"/ {total_str}", _font(34, bold=False), (200, 200, 200, 220), stroke=3, anchor="lm")
+    if curr_label:
+        _draw_outlined_text(draw, (230, 277), f"•  {curr_label}", f_rank_lbl, col_primary, stroke=4, anchor="lm")
+
+    # 3. Channel signature + Editor Credit cleanly at bottom
+    _draw_brand_and_credit(img, draw, handle, y_brand=1520, editor_credit=editor_credit)
     out_png.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_png)
     return out_png
@@ -309,6 +337,16 @@ def render_edit_ranking(
     labels = [c.get("short_label") or f"Edit #{i}" for i, c in enumerate(clips, 1)]
     play_order = [r for r in (2, 4, 5, 3, 1) if r <= total] if (shuffled_order and total >= 4) else list(range(total, 0, -1))
 
+    # Load topic research dossier if available to style overlays with authentic film mood
+    mood_cfg = None
+    try:
+        from topic_researcher import get_cached_dossier
+        dossier = get_cached_dossier(topic)
+        if dossier:
+            mood_cfg = dossier.get("mood")
+    except Exception:
+        pass
+
     segment_paths = []
     revealed: set[int] = set()
     for rank in play_order:
@@ -319,6 +357,7 @@ def render_edit_ranking(
             topic, rank, total, labels, handle, TEMP_DIR / f"rank_ov_{rank}.png",
             editor_credit=clip.get("creator", ""),
             revealed_ranks=set(revealed),
+            mood_cfg=mood_cfg,
         )
         seg = TEMP_DIR / f"rank_seg_{rank}.mp4"
         src_dur = float(clip.get("duration") or 30.0)

@@ -299,6 +299,19 @@ def _harvest_for_topic(
     else:
         queries = [f"{topic} 4k edit #shorts", f"{topic} badass edit #shorts", f"{topic} {q_suffix}"]
 
+    # Pre-Harvest Intelligence: Build or load comprehensive topic dossier (characters, actors, aesthetic)
+    try:
+        from topic_researcher import get_or_build_dossier
+        dossier = get_or_build_dossier(topic)
+        if dossier.get("characters") and not allowed_ents:
+            allowed_ents = dossier["characters"]
+        # Add character-anchored query for higher quality results
+        for cq in dossier.get("character_queries", [])[:2]:
+            if cq not in queries:
+                queries.append(cq)
+    except Exception as e:
+        logging.warning(f"Topic researcher step skipped ({e})")
+
     raw_candidates: list[dict] = []
     seen_ids: set[str] = set()
 
