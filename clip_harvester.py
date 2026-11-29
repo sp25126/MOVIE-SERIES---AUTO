@@ -1,5 +1,6 @@
 """Multi-platform clip & meme harvester (YouTube, Reddit, TikTok, IG/FB) with Anti-CID pre-filter."""
 
+import hashlib
 import json
 import os
 import re
@@ -32,6 +33,7 @@ BANNED_TITLE_TERMS = (
     "my hero academia", "roblox", "free fire", "pubg", "minecraft", "fortnite", "valorant", "gta",
     "tutorial", "how to", "editing pack", "capcut template", "download link", "battle", "prize",
     "worst ai", "editor award", "behind the scenes", "making of", "vlog",
+    "gl2", "gacha", "gmv", "animation", "dance trend", "grwm", "eating", "storytime", "explained", "outfit check",
 )
 FAKE_AI_DESC_TERMS = (
     "concept trailer", "fan-made", "fan made", "fanmade", "not an official", "unofficial trailer",
@@ -72,6 +74,84 @@ def _save_history(ids: set[str]):
         except Exception:
             pass
     hp.write_text(json.dumps(sorted(ids)[-500:], indent=2), encoding="utf-8")
+
+
+def _load_full_history_data() -> dict:
+    hp = _history_file()
+    if hp.exists():
+        try:
+            data = json.loads(hp.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                return data
+            return {"used_clip_ids": list(data)}
+        except Exception:
+            pass
+    return {"used_clip_ids": [], "used_titles": [], "recent_creators_by_cat": {}}
+
+
+def _norm_title_sig(title: str) -> str:
+    return " ".join(sorted(set(re.findall(r"[a-z0-9]{3,}", (title or "").lower())) - {"the", "edit", "edits", "shorts", "4k", "hd", "official", "instagram", "tiktok"}))
+
+
+def is_clip_recently_used(candidate: dict, category_key: str = "general") -> bool:
+    """Prevents repeating clips across videos of the same category by checking ID, URL hash,
+    normalized title similarity (>=72%), and recent creator repeats."""
+    cid = str(candidate.get("id") or "")
+    used_ids = _load_history()
+    if cid and (cid in used_ids or (cid.startswith("yt_") and cid[3:] in used_ids)):
+        return True
+    url = str(candidate.get("url") or "").strip()
+    if url:
+        uh = f"url_{hashlib.md5(url.encode('utf-8')).hexdigest()[:10]}"
+        if uh in used_ids:
+            return True
+
+    data = _load_full_history_data()
+    title = str(candidate.get("title") or "")
+    t_tokens = set(_norm_title_sig(title).split())
+    if len(t_tokens) >= 2:
+        for prev_sig in (data.get("used_titles") or [])[-80:]:
+            p_tokens = set(prev_sig.split())
+            if p_tokens and len(t_tokens & p_tokens) / max(len(t_tokens), len(p_tokens)) >= 0.72:
+                return True
+
+    creator = str(candidate.get("creator") or "").strip().lower()
+    if creator and creator not in ("creator", "youtube creator", "instagram creator", "tiktok creator"):
+        recent_creators = [c.lower() for c in ((data.get("recent_creators_by_cat") or {}).get(category_key) or [])[-8:]]
+        if creator in recent_creators:
+            return True
+    return False
+
+
+def record_used_clip_signatures(clips: list[dict], category_key: str = "general"):
+    """Persists clip IDs, URL hashes, normalized titles, and creator handles after rendering so
+    subsequent videos in the same category never repeat the same clips or creators."""
+    hp = _history_file()
+    hp.parent.mkdir(parents=True, exist_ok=True)
+    data = _load_full_history_data()
+    ids = set(data.get("used_clip_ids") or [])
+    titles = list(data.get("used_titles") or [])
+    by_cat = dict(data.get("recent_creators_by_cat") or {})
+    cat_creators = list(by_cat.get(category_key) or [])
+
+    for c in clips:
+        if c.get("id"):
+            ids.add(str(c["id"]))
+        url = str(c.get("url") or "").strip()
+        if url:
+            ids.add(f"url_{hashlib.md5(url.encode('utf-8')).hexdigest()[:10]}")
+        sig = _norm_title_sig(c.get("title", ""))
+        if sig and sig not in titles:
+            titles.append(sig)
+        creator = str(c.get("creator") or "").strip()
+        if creator and creator.lower() not in ("creator", "youtube creator", "instagram creator", "tiktok creator"):
+            cat_creators.append(creator)
+
+    data["used_clip_ids"] = sorted(ids)[-800:]
+    data["used_titles"] = titles[-120:]
+    by_cat[category_key] = cat_creators[-18:]
+    data["recent_creators_by_cat"] = by_cat
+    hp.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
 CID_DESC_TERMS = (
@@ -289,6 +369,7 @@ def _deduplicate_by_title(candidates: list[dict], threshold: float = 0.80) -> li
 
 def scout_youtube_innertube(query: str, count: int = 5, max_duration: int = 65, min_duration: int = 5) -> list[dict]:
     """Scouts YouTube via direct InnerTube API (no yt_dlp, no bot-check) — faster and cloud-IP friendly."""
+    used = _load_history()
     candidates = []
     seen: set[str] = set()
     try:
@@ -332,7 +413,7 @@ def scout_youtube_innertube(query: str, count: int = 5, max_duration: int = 65, 
                 if not vr:
                     continue
                 vid = vr.get("videoId", "")
-                if not vid or vid in seen:
+                if not vid or vid in seen or vid in used or f"yt_{vid}" in used:
                     continue
                 seen.add(vid)
                 title = "".join(
@@ -493,6 +574,9 @@ def download_social_url(url: str, tag_id: str, out_dir: Path | None = None, brow
     safe_id = re.sub(r"[^A-Za-z0-9_\-]", "_", tag_id)[:48]
     out_mp4 = target_dir / f"{safe_id}.mp4"
     if out_mp4.exists() and out_mp4.stat().st_size > 20_000:
+        used = _load_history()
+        used.add(candidate["id"])
+        _save_history(used)
         return out_mp4
 
     try:
@@ -514,6 +598,9 @@ def download_clip(candidate: dict, out_dir: Path | None = None, browser_cookies:
     safe_id = re.sub(r"[^A-Za-z0-9_\-]", "_", candidate["id"])[:48]
     out_mp4 = target_dir / f"{safe_id}.mp4"
     if out_mp4.exists() and out_mp4.stat().st_size > 20_000:
+        used = _load_history()
+        used.add(candidate["id"])
+        _save_history(used)
         return out_mp4
 
     if candidate.get("direct_mp4"):
@@ -577,7 +664,7 @@ def scout_fb_ig_fallback(query: str, count: int = 3) -> list[dict]:
                 title = (item.findtext("title") or query).strip()
                 if f"{platform}.com/" not in link.lower():
                     continue
-                cid = f"{platform[:2]}_{abs(hash(link)) % 1000000}"
+                cid = f"{platform[:2]}_{hashlib.md5(link.encode('utf-8')).hexdigest()[:10]}"
                 if link and cid not in used:
                     results.append({
                         "id": cid, "platform": platform, "title": title[:90],
@@ -608,7 +695,7 @@ def harvest_video_pack(
     for idx, u in enumerate(extra_urls or [], 1):
         if len(picked) >= target_count:
             break
-        cid = f"url_{idx}_{abs(hash(u)) % 100000}"
+        cid = f"url_{idx}_{hashlib.md5(u.encode('utf-8')).hexdigest()[:10]}"
         path = download_social_url(u, cid, browser_cookies=browser_cookies)
         if path:
             picked.append({

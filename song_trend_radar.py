@@ -39,6 +39,7 @@ NON_SONG_NOISE = {
     "pack", "free download", "project file", "alight motion", "plug in", "filter",
     "roblox", "free fire", "ff edit", "bgmi", "pubg", "minecraft", "gta", "fortnite",
     "valorant", "trending status", "whatsapp status",
+    "gl2", "gacha", "gmv", "animation", "dance trend", "grwm", "eating", "storytime", "explained",
 }
 
 
@@ -216,10 +217,12 @@ def scout_song_subcategories(subcategory_type: str, song_or_franchise: str = "St
         }
 
     else:
-        # Default: 'one_song_multi_franchise' (e.g. Starboy / Paparazzi across diverse characters)
-        q = f"{song_or_franchise} trend edit shorts"
+        # Default: 'one_song_multi_franchise' anchored to live-action cinema/TV character edits (avoids vlogs/GL2/Gacha)
+        q = f"{song_or_franchise} movie edit 4k #shorts"
         banner = f"RANKING THE BEST {song_or_franchise.upper()} TREND EDITS"
-        edits = scout_song_creator_edits(q, count=4)
+        edits = scout_song_creator_edits(q, count=5)
+        if len(edits) < 3:
+            edits.extend(scout_song_creator_edits(f"{song_or_franchise} batman marvel edit #shorts", count=4))
         return {
             "subcategory": "one_song_multi_franchise",
             "banner_title": banner,

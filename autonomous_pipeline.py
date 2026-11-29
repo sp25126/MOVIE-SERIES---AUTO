@@ -381,6 +381,11 @@ def _harvest_for_topic(
     import llm_director
     downloaded: list[dict] = []
     for cand in interleaved[:18]:
+        from clip_harvester import is_clip_recently_used
+        cat_map = {1: "cinema", 2: "tv_series", 3: "mentalist", 4: "song_trends"}
+        if is_clip_recently_used(cand, category_key=cat_map.get(curr_day, "general")):
+            logging.info(f"  ✗ Skipped repeat/used clip ({cand.get('platform')}): {cand.get('title', '')[:45]}")
+            continue
         if not _matches_topic(cand, topic, allowed_ents):
             logging.info(f"  ✗ Skipped unrelated ({cand.get('platform')}): {cand.get('title', '')[:45]}")
             continue
@@ -535,18 +540,42 @@ def run_autonomous_workflow(
                 edits = sub_data.get("edits", [])
                 subj = sub_data.get("subject", cand_song)
                 cand_dl: list[dict] = []
+                import llm_director
+                from clip_harvester import is_genuine_fan_edit, passes_copyright_prefilter, is_clip_recently_used
                 for e in edits:
+                    if is_clip_recently_used(e, category_key="song_trends"):
+                        logging.info(f"  ✗ Skipped repeat/used song clip: {e.get('title', '')[:45]}")
+                        continue
+                    ok_pre, why_pre = passes_copyright_prefilter(e, min_duration=5, check_html=False)
+                    if not ok_pre:
+                        logging.info(f"  ✗ Skipped banned/CID song clip: {why_pre}")
+                        continue
+                    ok_edit, why_edit = is_genuine_fan_edit(e, strict=True)
+                    if not ok_edit:
+                        logging.info(f"  ✗ Skipped non-edit song clip: {why_edit}")
+                        continue
                     if not _matches_topic(e, cand_song) and not _matches_topic(e, subj):
                         continue
                     p = download_clip(e, out_dir=input_dir)
                     if p and p.exists() and p.stat().st_size > 20_000:
+                        if os.environ.get("SKIP_INLINE_1FPS_VLM") != "1":
+                            analysis = llm_director.analyze_clip_frames(
+                                p, topic=f"{subj} cinema movie edit", use_local_model=use_local_vlm,
+                                clip_title=e.get("title", ""), pillar_day=curr_day,
+                            )
+                            if analysis and not analysis.get("approved", True):
+                                logging.info(f"  ✗ [LLM #1 1fps Reject] Discarding {p.name} ({analysis.get('reject_reason', 'off-topic')})")
+                                p.unlink(missing_ok=True)
+                                continue
+                            if analysis:
+                                e["_pre_analysis"] = analysis
                         e["local_path"] = str(p)
                         cand_dl.append(e)
                         if len(cand_dl) >= 4:
                             break
                 if len(cand_dl) < 2:
-                    # Fallback direct multi-platform harvest for this song
-                    cand_dl = _harvest_for_topic(cand_song, curr_day, "song_ranking", "trend edit shorts", use_local_vlm=use_local_vlm)
+                    # Fallback direct multi-platform harvest for this song anchored to live-action edits
+                    cand_dl = _harvest_for_topic(cand_song, curr_day, "song_ranking", "movie edit 4k #shorts", use_local_vlm=use_local_vlm)
                 if len(cand_dl) >= 2:
                     chosen_topic = cand_song
                     chosen_genre = "song_trends"
@@ -719,7 +748,13 @@ def run_autonomous_workflow(
     except Exception as cg_err:
         logging.warning(f"[Copyright Guardian] Audit skipped: {cg_err}")
 
-    # Record topic & series state ONLY after successful render + QA
+    # Record topic, used clip signatures (ID/title/creator), & series state ONLY after successful render + QA
+    try:
+        from clip_harvester import record_used_clip_signatures
+        cat_map = {1: "cinema", 2: "tv_series", 3: "mentalist", 4: "song_trends"}
+        record_used_clip_signatures(curated_clips, category_key=cat_map.get(curr_day, "general"))
+    except Exception:
+        pass
     if curr_day == 1:
         _record_used_topic("cinema", chosen_topic)
     elif curr_day == 2:
