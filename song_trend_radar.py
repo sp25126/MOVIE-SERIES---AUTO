@@ -185,30 +185,70 @@ def scout_song_creator_edits(query: str, count: int = 5) -> List[dict]:
     return interleaved[:count]
 
 
+SONG_CINEMA_PAIRINGS: Dict[str, List[str]] = {
+    "breathe": ["The Boys", "Peaky Blinders", "Batman"],
+    "starboy": ["Spider-Man", "Blade Runner 2049", "Batman"],
+    "heartless": ["American Psycho", "Drive", "Fight Club"],
+    "memory reboot": ["Cyberpunk", "Drive", "Blade Runner 2049"],
+    "after dark": ["American Psycho", "Fight Club", "Blade Runner 2049"],
+    "metamorphosis": ["Breaking Bad", "John Wick", "Fight Club"],
+    "murder in my mind": ["Joker", "John Wick", "The Boys"],
+    "royalty": ["Gladiator", "Vikings", "Peaky Blinders"],
+    "paparazzi": ["Wednesday", "Stranger Things", "Spider-Man"],
+    "her": ["Interstellar", "Spider-Man", "The Batman"],
+}
+
+
 def scout_song_subcategories(subcategory_type: str, song_or_franchise: str = "Starboy") -> dict:
     """
-    Dispatches specialized song subcategory harvesting:
-    1. 'one_song_multi_franchise': 1 song used across different cinema/anime characters.
-    2. 'one_song_single_franchise_multi_edits': 1 song used on 1 specific movie/show across different creator edits.
-    3. 'one_franchise_multi_song_edits': 1 character/franchise ranked on different viral audio tracks.
+    Dispatches specialized song subcategory harvesting with full virality engine integration:
+    1. 'one_song_multi_franchise': 1 song ranked across 3 iconic cinema characters (e.g. John Wick -> Thomas Shelby -> Batman).
+    2. 'one_song_single_franchise_multi_edits': 1 song used on 1 specific movie/show across 3 different creator edits.
+    3. 'one_franchise_multi_song_edits': 1 character/franchise ranked across 3 distinct viral songs.
     """
+    song_clean = (song_or_franchise or "Starboy").strip()
+    song_lower = song_clean.lower()
+    pairings = SONG_CINEMA_PAIRINGS.get(song_lower, ["John Wick", "Peaky Blinders", "Batman"])
+
     if subcategory_type == "one_song_single_franchise_multi_edits":
-        franchise = "Spider-Man" if song_or_franchise in ("Starboy", "Paparazzi", "Her") else "Batman"
-        q = f"{franchise} {song_or_franchise} edit shorts"
-        banner = f"RANKING THE BEST {franchise.upper()} '{song_or_franchise.upper()}' EDITS"
-        edits = scout_song_creator_edits(q, count=4)
+        franchise = pairings[-1] # Pick the #1 iconic franchise
+        q_list = [
+            f'"{franchise}" "{song_clean}" 4k edit #shorts',
+            f'{franchise} {song_clean} velocity edit #shorts',
+            f'{franchise} {song_clean} edit #shorts',
+        ]
+        banner = f"RANKING THE BEST {franchise.upper()} '{song_clean.upper()}' EDITS"
+        edits = []
+        for q in q_list:
+            found = scout_song_creator_edits(q, count=4)
+            for f in found:
+                if f["id"] not in {e["id"] for e in edits}:
+                    edits.append(f)
+            if len(edits) >= 5:
+                break
         return {
             "subcategory": subcategory_type,
             "banner_title": banner,
-            "subject": f"{franchise} x {song_or_franchise}",
+            "subject": f"{franchise} x {song_clean}",
             "edits": edits,
         }
 
     elif subcategory_type == "one_franchise_multi_song_edits":
-        franchise = song_or_franchise if song_or_franchise not in ("Starboy", "Paparazzi") else "Thomas Shelby"
-        q = f"{franchise} best audio edit shorts"
+        franchise = song_clean if song_clean not in ("Starboy", "Paparazzi", "Breathe") else pairings[-1]
+        q_list = [
+            f'"{franchise}" best 4k edit #shorts',
+            f'"{franchise}" viral audio edit #shorts',
+            f'"{franchise}" phonk edit #shorts',
+        ]
         banner = f"RANKING THE BEST {franchise.upper()} SONG EDITS"
-        edits = scout_song_creator_edits(q, count=4)
+        edits = []
+        for q in q_list:
+            found = scout_song_creator_edits(q, count=4)
+            for f in found:
+                if f["id"] not in {e["id"] for e in edits}:
+                    edits.append(f)
+            if len(edits) >= 5:
+                break
         return {
             "subcategory": subcategory_type,
             "banner_title": banner,
@@ -217,16 +257,28 @@ def scout_song_subcategories(subcategory_type: str, song_or_franchise: str = "St
         }
 
     else:
-        # Default: 'one_song_multi_franchise' anchored to live-action cinema/TV character edits (avoids vlogs/GL2/Gacha)
-        q = f"{song_or_franchise} movie edit 4k #shorts"
-        banner = f"RANKING THE BEST {song_or_franchise.upper()} TREND EDITS"
-        edits = scout_song_creator_edits(q, count=5)
+        # Default: 'one_song_multi_franchise' — rank 3 distinct cinema franchises to the same trending song
+        banner = f"RANKING THE BEST {song_clean.upper()} CINEMA EDITS"
+        edits = []
+        for f_name in pairings:
+            found = scout_song_creator_edits(f'"{song_clean}" "{f_name}" 4k edit #shorts', count=3)
+            if not found:
+                found = scout_song_creator_edits(f'{song_clean} {f_name} edit #shorts', count=3)
+            for f in found:
+                if f["id"] not in {e["id"] for e in edits}:
+                    f["short_label"] = f_name
+                    edits.append(f)
+                    break # Take the best edit from each franchise to guarantee diversity!
+        # If fewer than 3, fallback to top edits for the song
         if len(edits) < 3:
-            edits.extend(scout_song_creator_edits(f"{song_or_franchise} batman marvel edit #shorts", count=4))
+            more = scout_song_creator_edits(f'"{song_clean}" cinema edit 4k #shorts', count=4)
+            for m in more:
+                if m["id"] not in {e["id"] for e in edits}:
+                    edits.append(m)
         return {
             "subcategory": "one_song_multi_franchise",
             "banner_title": banner,
-            "subject": song_or_franchise,
+            "subject": f"{song_clean} Cinema Edits",
             "edits": edits,
         }
 

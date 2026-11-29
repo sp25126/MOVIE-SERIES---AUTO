@@ -577,17 +577,17 @@ def run_autonomous_workflow(
                         cand_dl.append(e)
                         if len(cand_dl) >= 4:
                             break
-                if len(cand_dl) < 2:
+                if len(cand_dl) < 3:
                     # Fallback direct multi-platform harvest for this song anchored to live-action edits
                     cand_dl = _harvest_for_topic(cand_song, curr_day, "song_ranking", "movie edit 4k #shorts", use_local_vlm=use_local_vlm)
-                if len(cand_dl) >= 2:
+                if len(cand_dl) >= 3:
                     chosen_topic = cand_song
                     chosen_genre = "song_trends"
                     chosen_fmt = "song_ranking"
                     chosen_banner = sub_data.get("banner_title", f"RANKING THE BEST {cand_song.upper()} EDITS")
                     downloaded = cand_dl
                     break
-                logging.warning(f"  ↷ Insufficient clips ({len(cand_dl)}/2) for '{cand_song}', cascading to next song...")
+                logging.warning(f"  ↷ Insufficient clips ({len(cand_dl)}/3) for '{cand_song}', cascading to next song...")
 
     if not chosen_topic or not downloaded:
         raise RuntimeError(f"Starvation: Not enough valid clips harvested across candidates for Pillar #{curr_day}.")
@@ -635,11 +635,12 @@ def run_autonomous_workflow(
         )
 
     import metadata_uploader
+    topic_for_meta = f"'{chosen_topic}' Trending Phonk/Audio Cinema Edits" if curr_day == 4 else chosen_topic
     meta = metadata_uploader.build_metadata(
-        topic=chosen_topic,
+        topic=topic_for_meta,
         fmt="edit_ranking" if chosen_fmt == "song_ranking" else chosen_fmt,
         clips=curated_clips,
-        genre=chosen_genre,
+        genre="cinema_edits" if curr_day == 4 else chosen_genre,
     )
     if is_mentalist and pj_cfg:
         ep_num = int(pj_cfg.get("completed_episodes", 0)) + 1
@@ -674,7 +675,7 @@ def run_autonomous_workflow(
             p_out = output_dir / f"song_ranking_{slug}_{current_subcat}_master.mp4"
             render_song_edit_ranking(
                 chosen_banner or f"RANKING THE BEST {chosen_topic.upper()} EDITS",
-                curated_clips, p_out, clip_dur=cur_clip_dur if cur_clip_dur > 0 else 8.0,
+                curated_clips, p_out, clip_dur=cur_clip_dur if cur_clip_dur > 0 else 18.0,
             )
             return p_out
         if chosen_fmt == "release_hype":
