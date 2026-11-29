@@ -185,37 +185,83 @@ def scout_song_creator_edits(query: str, count: int = 5) -> List[dict]:
     return interleaved[:count]
 
 
-SONG_CINEMA_PAIRINGS: Dict[str, List[str]] = {
-    "breathe": ["The Boys", "Peaky Blinders", "Batman"],
-    "starboy": ["Spider-Man", "Blade Runner 2049", "Batman"],
-    "heartless": ["American Psycho", "Drive", "Fight Club"],
-    "memory reboot": ["Cyberpunk", "Drive", "Blade Runner 2049"],
-    "after dark": ["American Psycho", "Fight Club", "Blade Runner 2049"],
-    "metamorphosis": ["Breaking Bad", "John Wick", "Fight Club"],
-    "murder in my mind": ["Joker", "John Wick", "The Boys"],
-    "royalty": ["Gladiator", "Vikings", "Peaky Blinders"],
-    "paparazzi": ["Wednesday", "Stranger Things", "Spider-Man"],
-    "her": ["Interstellar", "Spider-Man", "The Batman"],
-}
+def discover_trending_franchises_for_song(song_name: str, count: int = 3) -> List[str]:
+    """Dynamically probes live YouTube and social search to discover which cinema/TV franchises
+    are ACTUALLY trending with this specific song, with zero hardcoding."""
+    discovered = []
+    seen = set()
+
+    search_queries = [
+        f'"{song_name}" edit #shorts',
+        f'"{song_name}" 4k velocity edit',
+    ]
+
+    for sq in search_queries:
+        cmd = [
+            sys.executable, "-m", "yt_dlp",
+            "--flat-playlist", "--dump-json", "--no-warnings",
+            f"ytsearch10:{sq}",
+        ]
+        try:
+            proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=30)
+            for line in proc.stdout.splitlines():
+                if not line.strip():
+                    continue
+                try:
+                    d = json.loads(line)
+                except Exception:
+                    continue
+                title = d.get("title") or ""
+                # Extract potential franchise/character proper nouns from edit title
+                chunks = re.split(r"[|•\-–—x/]", title)
+                for chunk in chunks:
+                    cleaned = re.sub(r"(?i)\b(?:4k|hd|edit|edits|shorts|velocity|audio|remix|slowed|reverb|loop|status|soundtrack)\b", "", chunk).strip()
+                    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+                    if 3 <= len(cleaned) <= 25 and cleaned.lower() not in song_name.lower():
+                        c_lower = cleaned.lower()
+                        if c_lower not in seen and not any(w in c_lower for w in NON_SONG_NOISE):
+                            seen.add(c_lower)
+                            discovered.append(cleaned)
+                            if len(discovered) >= count:
+                                return discovered
+        except Exception as e:
+            logger.debug(f"[Song Radar] Dynamic franchise discovery error: {e}")
+
+    # Fallback to general dynamic radar categories if live search didn't isolate 3 distinct franchises
+    if len(discovered) < count:
+        try:
+            from virality_radar import load_virality_report
+            rep = load_virality_report()
+            for cat in ("cinema", "tv_series"):
+                for cand in rep.get(cat, {}).get("top_candidates", []):
+                    t = (cand.get("topic") or "").strip()
+                    if t and t.lower() not in seen and len(t) >= 3:
+                        seen.add(t.lower())
+                        discovered.append(t)
+                        if len(discovered) >= count:
+                            return discovered
+        except Exception:
+            pass
+
+    return discovered[:count]
 
 
-def scout_song_subcategories(subcategory_type: str, song_or_franchise: str = "Starboy") -> dict:
+def scout_song_subcategories(subcategory_type: str, song_or_franchise: str = "") -> dict:
     """
-    Dispatches specialized song subcategory harvesting with full virality engine integration:
-    1. 'one_song_multi_franchise': 1 song ranked across 3 iconic cinema characters (e.g. John Wick -> Thomas Shelby -> Batman).
-    2. 'one_song_single_franchise_multi_edits': 1 song used on 1 specific movie/show across 3 different creator edits.
-    3. 'one_franchise_multi_song_edits': 1 character/franchise ranked across 3 distinct viral songs.
+    Dispatches specialized song subcategory harvesting with 100% dynamic discovery:
+    1. 'one_song_multi_franchise': Discovers which 3 cinema/TV franchises are trending with this song dynamically.
+    2. 'one_song_single_franchise_multi_edits': Picks the #1 dynamically discovered franchise trending with this song.
+    3. 'one_franchise_multi_song_edits': Ranks the given franchise across live trending audios.
     """
-    song_clean = (song_or_franchise or "Starboy").strip()
-    song_lower = song_clean.lower()
-    pairings = SONG_CINEMA_PAIRINGS.get(song_lower, ["John Wick", "Peaky Blinders", "Batman"])
+    song_clean = (song_or_franchise or "").strip()
 
     if subcategory_type == "one_song_single_franchise_multi_edits":
-        franchise = pairings[-1] # Pick the #1 iconic franchise
+        top_pairings = discover_trending_franchises_for_song(song_clean, count=1)
+        franchise = top_pairings[0] if top_pairings else song_clean
         q_list = [
             f'"{franchise}" "{song_clean}" 4k edit #shorts',
-            f'{franchise} {song_clean} velocity edit #shorts',
-            f'{franchise} {song_clean} edit #shorts',
+            f'"{franchise}" "{song_clean}" velocity edit #shorts',
+            f'"{franchise}" "{song_clean}" edit #shorts',
         ]
         banner = f"RANKING THE BEST {franchise.upper()} '{song_clean.upper()}' EDITS"
         edits = []
@@ -234,7 +280,7 @@ def scout_song_subcategories(subcategory_type: str, song_or_franchise: str = "St
         }
 
     elif subcategory_type == "one_franchise_multi_song_edits":
-        franchise = song_clean if song_clean not in ("Starboy", "Paparazzi", "Breathe") else pairings[-1]
+        franchise = song_clean
         q_list = [
             f'"{franchise}" best 4k edit #shorts',
             f'"{franchise}" viral audio edit #shorts',
@@ -257,10 +303,11 @@ def scout_song_subcategories(subcategory_type: str, song_or_franchise: str = "St
         }
 
     else:
-        # Default: 'one_song_multi_franchise' — rank 3 distinct cinema franchises to the same trending song
+        # Default: 'one_song_multi_franchise' — dynamically discover the top 3 franchises using this song
         banner = f"RANKING THE BEST {song_clean.upper()} CINEMA EDITS"
+        discovered_franchises = discover_trending_franchises_for_song(song_clean, count=3)
         edits = []
-        for f_name in pairings:
+        for f_name in discovered_franchises:
             found = scout_song_creator_edits(f'"{song_clean}" "{f_name}" 4k edit #shorts', count=3)
             if not found:
                 found = scout_song_creator_edits(f'{song_clean} {f_name} edit #shorts', count=3)
@@ -268,10 +315,10 @@ def scout_song_subcategories(subcategory_type: str, song_or_franchise: str = "St
                 if f["id"] not in {e["id"] for e in edits}:
                     f["short_label"] = f_name
                     edits.append(f)
-                    break # Take the best edit from each franchise to guarantee diversity!
-        # If fewer than 3, fallback to top edits for the song
+                    break
+
         if len(edits) < 3:
-            more = scout_song_creator_edits(f'"{song_clean}" cinema edit 4k #shorts', count=4)
+            more = scout_song_creator_edits(f'"{song_clean}" cinema edit 4k #shorts', count=5)
             for m in more:
                 if m["id"] not in {e["id"] for e in edits}:
                     edits.append(m)
@@ -318,10 +365,10 @@ def scan_dynamic_song_virality(max_cache_age_sec: int = 10800) -> dict:
 
     ranked_trends.sort(key=lambda x: x["virality_score"], reverse=True)
     winner = ranked_trends[0] if ranked_trends else {
-        "song_name": "Starboy",
-        "banner_title": "RANKING THE BEST STARBOY TREND EDITS",
-        "total_views": 5000000,
-        "virality_score": 100.0,
+        "song_name": song_candidates[0] if song_candidates else "Trending Audio",
+        "banner_title": f"RANKING THE BEST {(song_candidates[0] if song_candidates else 'TREND').upper()} EDITS",
+        "total_views": 1000000,
+        "virality_score": 90.0,
         "edits": [],
     }
 
