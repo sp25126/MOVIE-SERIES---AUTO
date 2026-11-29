@@ -552,6 +552,7 @@ Look at the attached frame images and respond ONLY with valid JSON:
     chat_url = OLLAMA_API_URL.replace("/api/generate", "/api/chat")
     payload = json.dumps({
         "model": OLLAMA_VISION_MODEL,
+        "format": "json",
         "messages": [
             {
                 "role": "user",

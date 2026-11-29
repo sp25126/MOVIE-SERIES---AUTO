@@ -27,7 +27,9 @@ BANNED_TITLE_TERMS = (
     "concept", "fan made", "fan-made", "fanmade", "fan trailer", "unofficial",
     "ai trailer", "ai generated", "ai video", "made with ai", "parody", "spoof", "unreal engine",
     "kissing scene", "hot scene", "hot kissing", "sexy", "18+", "nude", "bold scene", "scenepack",
-    "amv", "anime", "cyberpunk", "edgerunners",
+    "amv", "anime", "cyberpunk", "edgerunners", "demon slayer", "kimetsu", "jujutsu", "naruto",
+    "one piece", "bleach", "attack on titan", "solo leveling", "chainsaw man", "dragon ball",
+    "my hero academia", "roblox", "free fire", "pubg", "minecraft", "fortnite", "valorant", "gta",
     "tutorial", "how to", "editing pack", "capcut template", "download link", "battle", "prize",
     "worst ai", "editor award", "behind the scenes", "making of", "vlog",
 )

@@ -73,6 +73,15 @@ def _download_youtube_innertube(url: str, out_mp4: Path) -> bool:
         return False
     clients = [
         {
+            "clientName": "ANDROID_VR",
+            "clientVersion": "1.60.19",
+            "deviceMake": "Oculus",
+            "deviceModel": "Quest 3",
+            "osName": "Android",
+            "osVersion": "12L",
+            "androidSdkVersion": 32,
+        },
+        {
             "clientName": "IOS",
             "clientVersion": "19.29.1",
             "deviceModel": "iPhone16,2",
@@ -288,19 +297,36 @@ def download_video(url: str, out_mp4: Path, browser_cookies: str = "") -> Option
         if _download_youtube_innertube(url, out_mp4):
             return out_mp4
 
-        # 1c. pytubefix
+        # 1c. pytubefix (with PO token generator & adaptive fallback)
         try:
             from pytubefix import YouTube
-            for cl in ("WEB", "ANDROID_VR", "IOS"):
-                try:
-                    yt = YouTube(url, client=cl)
-                    st = yt.streams.filter(progressive=True, file_extension="mp4").order_by("resolution").desc().first()
-                    if st:
-                        st.download(output_path=str(out_mp4.parent), filename=out_mp4.name)
-                        if out_mp4.exists() and out_mp4.stat().st_size > 20_000:
-                            return out_mp4
-                except Exception:
-                    continue
+            for cl in ("ANDROID_VR", "WEB", "TV", "IOS"):
+                for use_pot in (False, True) if cl in ("WEB", "TV") else (False,):
+                    try:
+                        yt = YouTube(url, client=cl, use_po_token=use_pot) if use_pot else YouTube(url, client=cl)
+                        st = yt.streams.filter(progressive=True, file_extension="mp4").order_by("resolution").desc().first()
+                        if st:
+                            st.download(output_path=str(out_mp4.parent), filename=out_mp4.name)
+                            if out_mp4.exists() and out_mp4.stat().st_size > 20_000:
+                                return out_mp4
+                        # Adaptive fallback (1080p/720p video + m4a audio merged via ffmpeg)
+                        vst = yt.streams.filter(adaptive=True, only_video=True, file_extension="mp4").order_by("resolution").desc().first()
+                        ast = yt.streams.filter(only_audio=True).order_by("abr").desc().first()
+                        if vst and ast:
+                            v_tmp = out_mp4.with_suffix(".vtmp.mp4")
+                            a_tmp = out_mp4.with_suffix(".atmp.m4a")
+                            vst.download(output_path=str(out_mp4.parent), filename=v_tmp.name)
+                            ast.download(output_path=str(out_mp4.parent), filename=a_tmp.name)
+                            subprocess.run(
+                                ["ffmpeg", "-y", "-i", str(v_tmp), "-i", str(a_tmp), "-c", "copy", str(out_mp4)],
+                                capture_output=True, timeout=60,
+                            )
+                            v_tmp.unlink(missing_ok=True)
+                            a_tmp.unlink(missing_ok=True)
+                            if out_mp4.exists() and out_mp4.stat().st_size > 20_000:
+                                return out_mp4
+                    except Exception:
+                        continue
         except ImportError:
             pass
 
