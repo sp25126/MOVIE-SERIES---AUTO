@@ -35,12 +35,25 @@ def _find_cookies_file() -> Optional[Path]:
 
 
 def _download_stream(url: str, out_mp4: Path, headers: dict | None = None, timeout: int = 35) -> bool:
+    try:
+        from curl_cffi import requests as c_req
+        # Do NOT force a conflicting User-Agent with impersonate="chrome" (causes TLS/UA 400 blocks)
+        c_hdrs = {k: v for k, v in (headers or {}).items() if k.lower() != "user-agent"}
+        r = c_req.get(url, headers=c_hdrs, impersonate="chrome", timeout=timeout)
+        ctype = (r.headers.get("content-type") or "").lower()
+        data = r.content
+        if r.status_code == 200 and len(data) > 20_000 and "image/" not in ctype and "javascript" not in ctype and b"<html" not in data[:200].lower():
+            out_mp4.write_bytes(data)
+            return True
+    except Exception:
+        pass
     hdrs = {"User-Agent": UA, **(headers or {})}
     try:
         req = urllib.request.Request(url, headers=hdrs)
         with urllib.request.urlopen(req, timeout=timeout) as resp:
+            ctype = (resp.headers.get("Content-Type") or "").lower()
             data = resp.read()
-        if len(data) > 20_000 and data[:4] != b"<!DO" and b"<html" not in data[:200].lower():
+        if len(data) > 20_000 and "image/" not in ctype and "javascript" not in ctype and data[:4] != b"<!DO" and b"<html" not in data[:200].lower():
             out_mp4.write_bytes(data)
             return True
     except Exception:
@@ -139,23 +152,26 @@ def _download_tiktok_direct_html(url: str, out_mp4: Path) -> bool:
 
 
 def _download_instagram_direct(url: str, out_mp4: Path, cookies_file: Optional[Path] = None) -> bool:
-    """Direct Instagram Reel extractor: Embed endpoint -> GraphQL ?__a=1 -> webpage video_url/og:video."""
+    """Direct Instagram Reel extractor via curl_cffi (Chrome TLS) + GraphQL query_hash + embed/webpage fallback."""
     m = re.search(r"instagram\.com/(?:[A-Za-z0-9_.]+/)?(?:reel|p|tv)/([A-Za-z0-9_-]+)", url)
     if not m:
         return False
     code = m.group(1)
 
+    ig_cookies: dict[str, str] = {}
     opener_handlers = []
     if cookies_file and cookies_file.exists():
         try:
             cj = http.cookiejar.MozillaCookieJar(str(cookies_file))
             cj.load(ignore_discard=True, ignore_expires=True)
             opener_handlers.append(urllib.request.HTTPCookieProcessor(cj))
+            ig_cookies = {c.name: c.value for c in cj if "instagram.com" in c.domain}
         except Exception:
             pass
     opener = urllib.request.build_opener(*opener_handlers)
 
     endpoints = [
+        f"https://www.instagram.com/graphql/query?query_hash=b3055c01b4b222b8a47dc12b090e4e64&variables=%7B%22shortcode%22%3A%22{code}%22%7D",
         f"https://www.instagram.com/reel/{code}/embed/captioned/",
         f"https://www.instagram.com/reel/{code}/embed/",
         f"https://www.instagram.com/p/{code}/?__a=1&__d=dis",
@@ -166,23 +182,52 @@ def _download_instagram_direct(url: str, out_mp4: Path, cookies_file: Optional[P
         "Accept": "text/html,application/xhtml+xml,application/json,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.9",
         "X-IG-App-ID": "936619743392459",
+        "X-Requested-With": "XMLHttpRequest",
     }
+    patterns = (
+        r'"video_url"\s*:\s*"([^"]+)"',
+        r'"url"\s*:\s*"(https?:\\?/\\?/[^"]*?\.mp4[^"]*?)"',
+        r'"contentUrl"\s*:\s*"([^"]+)"',
+        r'<meta[^>]+property=["\']og:video["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<video[^>]+src=["\']([^"\']+)["\']',
+    )
+
+    def _try_extract_and_save(body: str) -> bool:
+        for pat in patterns:
+            for vm in re.findall(pat, body):
+                vid_u = vm.replace("\\u0026", "&").replace("\\/", "/").replace("&amp;", "&")
+                if vid_u.startswith("http") and not re.search(r"\.(?:jpg|jpeg|png|webp|js|css)(?:\?|$)", vid_u, re.I):
+                    if _download_stream(vid_u, out_mp4, headers={"Referer": "https://www.instagram.com/"}):
+                        return True
+        return False
+
+    # 1. Prefer curl_cffi Chrome TLS impersonation (never override User-Agent so Chrome TLS & UA match)
+    try:
+        from curl_cffi import requests as c_req
+        c_headers = {
+            "Accept": "text/html,application/xhtml+xml,application/json,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9",
+            "X-IG-App-ID": "936619743392459",
+            "X-Requested-With": "XMLHttpRequest",
+        }
+        for ep in endpoints:
+            try:
+                r = c_req.get(ep, cookies=ig_cookies, headers=c_headers, impersonate="chrome", timeout=12)
+                if r.status_code == 200 and _try_extract_and_save(r.text):
+                    return True
+            except Exception:
+                continue
+    except ImportError:
+        pass
+
+    # 2. urllib fallback
     for ep in endpoints:
         try:
             req = urllib.request.Request(ep, headers=headers)
             with opener.open(req, timeout=10) as resp:
                 body = resp.read().decode("utf-8", errors="ignore")
-            for pat in (
-                r'"video_url"\s*:\s*"([^"]+)"',
-                r'"contentUrl"\s*:\s*"([^"]+)"',
-                r'<meta[^>]+property=["\']og:video["\'][^>]+content=["\']([^"\']+)["\']',
-                r'<video[^>]+src=["\']([^"\']+)["\']',
-            ):
-                vm = re.search(pat, body)
-                if vm:
-                    vid_u = vm.group(1).replace("\\u0026", "&").replace("\\/", "/").replace("&amp;", "&")
-                    if vid_u.startswith("http") and _download_stream(vid_u, out_mp4, headers={"Referer": "https://www.instagram.com/"}):
-                        return True
+            if _try_extract_and_save(body):
+                return True
         except Exception:
             continue
     return False
@@ -207,8 +252,9 @@ def download_video(url: str, out_mp4: Path, browser_cookies: str = "") -> Option
     cookie_args = ["--cookies", str(cookies_file)] if cookies_file else (["--cookies-from-browser", browser_cookies] if browser_cookies else [])
     base_cmd = [
         sys.executable, "-m", "yt_dlp",
-        "-f", "best[height<=1080][ext=mp4]/bestvideo[height<=1080]+bestaudio/best[height<=1080]/best",
+        "-f", "bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/bestvideo[height<=1080]+bestaudio/best[height<=1080]/best",
         "--merge-output-format", "mp4",
+        "--remux-video", "mp4",
         "--no-warnings", "--retries", "2", "--socket-timeout", "15",
         "-o", str(out_mp4.with_suffix(".%(ext)s")),
     ]
@@ -219,16 +265,16 @@ def download_video(url: str, out_mp4: Path, browser_cookies: str = "") -> Option
 
     # 1. YOUTUBE
     if is_yt:
-        # 1a. yt-dlp clients (mweb/cookies, ios, android_vr, tv_embedded)
+        # 1a. yt-dlp clients: default + android_vr + tv_embedded first (mweb/ios often require PO tokens in 2026)
         attempts = [
-            ["--extractor-args", "youtube:player_client=ios", "--no-cookies"],
             ["--extractor-args", "youtube:player_client=android_vr", "--no-cookies"],
-            ["--extractor-args", "youtube:player_client=mweb", "--no-cookies"],
+            ["--no-cookies"],
             ["--extractor-args", "youtube:player_client=tv_embedded", "--no-cookies"],
+            ["--extractor-args", "youtube:player_client=ios", "--no-cookies"],
         ]
         if cookie_args:
-            attempts.insert(0, ["--extractor-args", "youtube:player_client=mweb"] + cookie_args)
-            attempts.append(["--extractor-args", "youtube:player_client=web"] + cookie_args)
+            attempts.insert(0, list(cookie_args))
+            attempts.insert(2, ["--extractor-args", "youtube:player_client=web"] + cookie_args)
 
         for extra in attempts:
             try:
