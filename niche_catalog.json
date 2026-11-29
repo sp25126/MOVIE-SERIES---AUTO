@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-11-28T14:43:18Z",
+  "last_3day_sync_utc": "2026-11-29T11:44:39Z",
   "recent_topics": [
     "Mr Darcy",
     "Drive to Survive",
@@ -28,95 +28,95 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2076.5,
-      "top_topic": "Change",
-      "count": 113
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 1108.6,
-      "top_topic": "Taarak Mehta Ka Ooltah",
-      "count": 31
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 660.0,
-      "top_topic": "Back",
-      "count": 33
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 560.6,
-      "top_topic": "Teach You a Lesson",
-      "count": 32
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 532.7,
-      "top_topic": "Breaking Bad",
-      "count": 18
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 529.2,
-      "top_topic": "Mumbai Mafia",
-      "count": 14
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 416.7,
-      "top_topic": "Cinematic",
-      "count": 18
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 409.9,
-      "top_topic": "Weight",
-      "count": 12
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 101.3,
-      "top_topic": "Crystal Lake and Welcome to Derry",
-      "count": 6
+      "total_score": 1944.6,
+      "top_topic": "Hunger Games",
+      "count": 118
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 75.0,
-      "top_topic": "Filmmakers Behind Lebanon",
-      "count": 5
+      "total_score": 658.4,
+      "top_topic": "Lines",
+      "count": 17
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 516.2,
+      "top_topic": "Kung Fu Panda",
+      "count": 17
+    },
+    {
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 492.9,
+      "top_topic": "Deeply Disappointed",
+      "count": 31
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 487.8,
+      "top_topic": "VAATHI RAID",
+      "count": 19
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 422.9,
+      "top_topic": "Time",
+      "count": 11
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 360.8,
+      "top_topic": "Ex-Mob",
+      "count": 11
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 334.5,
+      "top_topic": "Arrested Development",
+      "count": 13
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 308.5,
+      "top_topic": "True Myth",
+      "count": 20
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 149.4,
+      "top_topic": "Destination",
+      "count": 10
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 45.0,
+      "top_topic": "Call Me by Your Name",
+      "count": 3
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 3.0,
+      "top_topic": "Soldier",
+      "count": 1
     }
   ],
   "live_3day_top_topics": [
     {
-      "topic": "Taarak Mehta Ka Ooltah",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 79.09,
+      "score": 80.87,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -124,11 +124,11 @@
       ]
     },
     {
-      "topic": "Chashmah",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 79.09,
+      "score": 80.87,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -136,11 +136,11 @@
       ]
     },
     {
-      "topic": "jethalalcomedy",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 77.87,
+      "score": 80.87,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -148,11 +148,11 @@
       ]
     },
     {
-      "topic": "Jethalal",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 77.87,
+      "score": 80.87,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -160,18 +160,7 @@
       ]
     },
     {
-      "topic": "Cinematic",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Jethalal Funniest Dance Steps",
+      "topic": "Arrested Development",
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
@@ -182,7 +171,7 @@
       ]
     },
     {
-      "topic": "Aaryan Kelvin",
+      "topic": "Chosen",
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
@@ -193,94 +182,96 @@
       ]
     },
     {
-      "topic": "Like",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Ex-Mob",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 69.0,
       "sources": [
-        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Editing",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Course",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Back",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 67.32,
-      "sources": [
-        "IndieWire",
-        "Reddit-30d(r/DC_Cinematic)",
-        "Reddit-7d(r/DC_Cinematic)",
-        "Reddit-7d(r/marvelmemes)"
-      ]
-    },
-    {
-      "topic": "Books",
-      "genre": "fantasy_mythology",
-      "subcategory": "fantasy_scene_breakdown",
-      "format": "scene_commentary",
-      "score": 66.92,
-      "sources": [
-        "Collider",
-        "Reddit-30d(r/Fantasy)",
-        "Reddit-7d(r/Fantasy)"
-      ]
-    },
-    {
-      "topic": "Teach You a Lesson",
+      "topic": "VAATHI RAID",
       "genre": "world_indian_cinema",
       "subcategory": "indian_cinema_mass_edits",
       "format": "edit_ranking",
-      "score": 65.43,
+      "score": 64.94,
       "sources": [
         "YT-Week"
       ]
     },
     {
-      "topic": "Change",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "format": "scene_commentary",
-      "score": 49.21,
-      "sources": [
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)",
-        "THR"
-      ]
-    },
-    {
-      "topic": "Weight",
+      "topic": "Time",
       "genre": "sports_underdog",
       "subcategory": "sports_comeback_ranking",
       "format": "edit_ranking",
-      "score": 46.33,
+      "score": 53.19,
       "sources": [
-        "Time Magazine",
+        "Reddit-30d(r/Fantasy)",
         "YT-Week"
+      ]
+    },
+    {
+      "topic": "I Am the Danger",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Am the Danger",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Breaking Bad",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Cornered",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Hunger Games",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 40.0,
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "topic": "Hunger Games: Sunrise",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 40.0,
+      "sources": [
+        "THR",
+        "Variety"
       ]
     }
   ],

@@ -1,72 +1,26 @@
 {
-  "scan_time_utc": "2026-11-28T14:43:18Z",
+  "scan_time_utc": "2026-11-29T11:44:39Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Taarak Mehta Ka Ooltah",
-      "lead_genre": "comedy_sitcom",
-      "lead_score": 79.09,
+      "lead_winner": "Lines",
+      "lead_genre": "drama_prestige",
+      "lead_score": 80.87,
       "top_candidates": [
         {
-          "topic": "Taarak Mehta Ka Ooltah",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "Lines",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 79.09,
+          "query_suffix": "coldest edit shorts",
+          "score": 80.87,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 45.5,
+            "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 2598656,
-          "yt_hits": 5,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Chashmah",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 79.09,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 45.5,
-            "1y": 0.0
-          },
-          "yt_views": 2598656,
-          "yt_hits": 5,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "jethalalcomedy",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 77.87,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 95.9,
-            "30d": 45.5,
-            "1y": 0.0
-          },
-          "yt_views": 150906,
+          "yt_views": 1257585,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -77,19 +31,19 @@
           "headlines": []
         },
         {
-          "topic": "Jethalal",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "Deadliest",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 77.87,
+          "query_suffix": "coldest edit shorts",
+          "score": 80.87,
           "horizons": {
             "3d": 100.0,
-            "7d": 95.9,
-            "30d": 45.5,
+            "7d": 100.0,
+            "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 150906,
+          "yt_views": 1257585,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -100,29 +54,53 @@
           "headlines": []
         },
         {
-          "topic": "Cinematic",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
+          "topic": "Comebacks",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
+          "query_suffix": "coldest edit shorts",
+          "score": 80.87,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 0.0,
+            "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1756508,
-          "yt_hits": 2,
+          "yt_views": 1257585,
+          "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
+            "YT-Month",
             "YT-Today",
             "YT-Week"
           ],
           "headlines": []
         },
         {
-          "topic": "Jethalal Funniest Dance Steps",
+          "topic": "Justified",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 80.87,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 1257585,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Arrested Development",
           "genre": "comedy_sitcom",
           "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
@@ -134,7 +112,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 2447750,
+          "yt_views": 2218740,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -144,7 +122,7 @@
           "headlines": []
         },
         {
-          "topic": "Aaryan Kelvin",
+          "topic": "Chosen",
           "genre": "comedy_sitcom",
           "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
@@ -156,7 +134,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 854622,
+          "yt_views": 286526,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -166,68 +144,87 @@
           "headlines": []
         },
         {
-          "topic": "Like",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "Ex-Mob",
+          "genre": "crime_mafia",
+          "subcategory": "crime_coldest_boss_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 70.0,
+          "query_suffix": "coldest edit shorts",
+          "score": 69.0,
           "horizons": {
-            "3d": 100.0,
+            "3d": 97.5,
             "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 854622,
+          "yt_views": 25732929,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
-            "YT-Today",
             "YT-Week"
           ],
           "headlines": []
         },
         {
-          "topic": "Editing",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "VAATHI RAID",
+          "genre": "world_indian_cinema",
+          "subcategory": "indian_cinema_mass_edits",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 70.0,
+          "query_suffix": "mass edit shorts",
+          "score": 64.94,
           "horizons": {
-            "3d": 100.0,
+            "3d": 87.3,
             "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 854622,
+          "yt_views": 456339,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
-            "YT-Today",
             "YT-Week"
           ],
           "headlines": []
         },
         {
-          "topic": "Course",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "Time",
+          "genre": "sports_underdog",
+          "subcategory": "sports_comeback_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 70.0,
+          "query_suffix": "comeback edit shorts",
+          "score": 53.19,
           "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
+            "3d": 48.8,
+            "7d": 65.0,
+            "30d": 20.9,
+            "1y": 0.0
+          },
+          "yt_views": 5187553,
+          "yt_hits": 1,
+          "reddit_hits": 1,
+          "sources": [
+            "Reddit-30d(r/Fantasy)",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "I Am the Danger",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 45.75,
+          "horizons": {
+            "3d": 75.0,
+            "7d": 52.5,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 854622,
-          "yt_hits": 2,
+          "yt_views": 1843452,
+          "yt_hits": 1,
           "reddit_hits": 0,
           "sources": [
-            "YT-Today",
-            "YT-Week"
+            "YT-Today"
           ],
           "headlines": []
         }
@@ -239,19 +236,9 @@
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5691090,
+          "views": 5691580,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
-        },
-        {
-          "id": "bmlvF4uAiiU",
-          "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "Varaha avatar movie trailer | Epic AI-Generated Teaser Trailer | ghantee media",
-          "channel": "Ghantee Media",
-          "views": 3846476,
-          "duration": 93.0,
-          "url": "https://www.youtube.com/watch?v=bmlvF4uAiiU"
         },
         {
           "id": "L7wCy1IOwOw",
@@ -259,19 +246,19 @@
           "genre_hint": "comedy_sitcom",
           "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 3391913,
+          "views": 3393763,
           "duration": 588.0,
           "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
         },
         {
-          "id": "sY5dFGjGkSk",
+          "id": "zAjJYkUnTEs",
           "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
-          "channel": "Tales Reforged",
-          "views": 1733625,
-          "duration": 192.0,
-          "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
+          "genre_hint": "drama_prestige",
+          "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
+          "channel": "Breaking Bad & Beyond",
+          "views": 1843452,
+          "duration": 132.0,
+          "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
         },
         {
           "id": "FpD9YReYJZQ",
@@ -279,211 +266,278 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1516316,
+          "views": 1520482,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
+        },
+        {
+          "id": "ZFdbh7oeQrU",
+          "window": "today",
+          "genre_hint": "comedy_sitcom",
+          "title": "Arrested Development being the funniest sitcom ever (best clips compilation)",
+          "channel": "edward bluth",
+          "views": 1109370,
+          "duration": 794.0,
+          "url": "https://www.youtube.com/watch?v=ZFdbh7oeQrU"
         }
       ],
       "top_yt_week": [
+        {
+          "id": "nCqDdsZY7RA",
+          "window": "week",
+          "genre_hint": "action_thriller",
+          "title": "Battleship | The Final Battle in 4K HDR",
+          "channel": "Universal Pictures",
+          "views": 111277742,
+          "duration": 620.0,
+          "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
+        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28624372,
+          "views": 28627086,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
         {
-          "id": "_YYmfM2TfUA",
+          "id": "HK6_l3xjPBg",
           "window": "week",
-          "genre_hint": "sports_underdog",
-          "title": "Rocky (8/10) Movie CLIP - Training Montage (1976) HD",
-          "channel": "Movieclips",
-          "views": 8459496,
-          "duration": 194.0,
-          "url": "https://www.youtube.com/watch?v=_YYmfM2TfUA"
+          "genre_hint": "action_thriller",
+          "title": "SONIC Vs ROBOTNIK Best Action Scenes 4K ᴴᴰ",
+          "channel": " Boxoffice ANIMATION ☆ Movie Scenes ",
+          "views": 24098929,
+          "duration": 605.0,
+          "url": "https://www.youtube.com/watch?v=HK6_l3xjPBg"
         },
         {
-          "id": "3jqt7MxifiU",
+          "id": "ju0DMF4Vhfc",
           "window": "week",
-          "genre_hint": "animated_cinema",
-          "title": "[4K] Breaking Bad「Edit」- (Money Trees)",
-          "channel": "Jemartob",
-          "views": 6152164,
-          "duration": 35.0,
-          "url": "https://www.youtube.com/watch?v=3jqt7MxifiU"
+          "genre_hint": "action_thriller",
+          "title": "All the Best Scenes from The Super Mario Bros. Movie 🌀 4K",
+          "channel": "Boxoffice Movie Scenes",
+          "views": 21347228,
+          "duration": 608.0,
+          "url": "https://www.youtube.com/watch?v=ju0DMF4Vhfc"
         },
         {
-          "id": "7Kf2ozcdk3o",
+          "id": "_HZbkdEggHI",
           "window": "week",
-          "genre_hint": "sports_underdog",
-          "title": "RED",
-          "channel": "Ritzy Animation",
-          "views": 6020754,
-          "duration": 170.0,
-          "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
-        },
-        {
-          "id": "hIbcd_Fncvw",
-          "window": "week",
-          "genre_hint": "comedy_sitcom",
-          "title": "the office try not to laugh challenge | Comedy Bites",
-          "channel": "Comedy Bites",
-          "views": 5691090,
-          "duration": 501.0,
-          "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+          "genre_hint": "crime_mafia",
+          "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
+          "channel": "Insider",
+          "views": 16258287,
+          "duration": 503.0,
+          "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         }
       ],
       "top_yt_month": [
-        {
-          "id": "y7dKQSYfokU",
-          "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
-          "channel": "PAW YTP",
-          "views": 6331365,
-          "duration": 848.0,
-          "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
-        },
         {
           "id": "FpD9YReYJZQ",
           "window": "month",
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1516317,
+          "views": 1520539,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
         {
-          "id": "K_HHTppZzrc",
+          "id": "_O0FmrKHXWg",
           "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "Pakistani Drama Funny Scenes 😂 | Pakistani Drama Comedy 🤣 | Most Funny Moments #funnyvideo",
-          "channel": "Mazak Writes",
-          "views": 825314,
-          "duration": 517.0,
-          "url": "https://www.youtube.com/watch?v=K_HHTppZzrc"
+          "genre_hint": "drama_prestige",
+          "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
+          "channel": "FX Networks",
+          "views": 419195,
+          "duration": 239.0,
+          "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         },
         {
-          "id": "1MfLWuKmmnI",
+          "id": "yZcLZQrB_hI",
           "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "Bloopers & Outtakes | Minimum Wage",
-          "channel": "American High",
-          "views": 671259,
-          "duration": 521.0,
-          "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
+          "genre_hint": "horror_mystery",
+          "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
+          "channel": "AB Toon Tv",
+          "views": 262383,
+          "duration": 491.0,
+          "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
         },
         {
-          "id": "i7GOzuZD9Tc",
+          "id": "smpgG3ABGaY",
           "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "Aidan Offers to Be Julia’s First Kiss | Minimum Wage | Netflix Philippines",
-          "channel": "Netflix Philippines",
-          "views": 519221,
-          "duration": 110.0,
-          "url": "https://www.youtube.com/watch?v=i7GOzuZD9Tc"
+          "genre_hint": "drama_prestige",
+          "title": "Snowfall S04E08 Betrayal Franklin - Let Me Get Us Out of This Scene",
+          "channel": "Ctrice",
+          "views": 134713,
+          "duration": 83.0,
+          "url": "https://www.youtube.com/watch?v=smpgG3ABGaY"
         }
       ],
       "genre_leaderboard": [
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 2076.5,
-          "top_topic": "Change",
-          "count": 113
-        },
-        {
-          "genre": "comedy_sitcom",
-          "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 1108.6,
-          "top_topic": "Taarak Mehta Ka Ooltah",
-          "count": 31
-        },
-        {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 660.0,
-          "top_topic": "Back",
-          "count": 33
-        },
-        {
-          "genre": "world_indian_cinema",
-          "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 560.6,
-          "top_topic": "Teach You a Lesson",
-          "count": 32
-        },
-        {
-          "genre": "animated_cinema",
-          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 532.7,
-          "top_topic": "Breaking Bad",
-          "count": 18
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 529.2,
-          "top_topic": "Mumbai Mafia",
-          "count": 14
-        },
-        {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 416.7,
-          "top_topic": "Cinematic",
-          "count": 18
-        },
-        {
-          "genre": "sports_underdog",
-          "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 409.9,
-          "top_topic": "Weight",
-          "count": 12
-        },
-        {
-          "genre": "horror_mystery",
-          "label": "Horror & Psychological Mystery",
-          "total_score": 101.3,
-          "top_topic": "Crystal Lake and Welcome to Derry",
-          "count": 6
+          "total_score": 1944.6,
+          "top_topic": "Hunger Games",
+          "count": 118
         },
         {
           "genre": "drama_prestige",
           "label": "Prestige Drama & Biopics",
-          "total_score": 75.0,
-          "top_topic": "Filmmakers Behind Lebanon",
-          "count": 5
+          "total_score": 658.4,
+          "top_topic": "Lines",
+          "count": 17
+        },
+        {
+          "genre": "animated_cinema",
+          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+          "total_score": 516.2,
+          "top_topic": "Kung Fu Panda",
+          "count": 17
+        },
+        {
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 492.9,
+          "top_topic": "Deeply Disappointed",
+          "count": 31
+        },
+        {
+          "genre": "world_indian_cinema",
+          "label": "Indian Cinema, K-Drama & Global Hits",
+          "total_score": 487.8,
+          "top_topic": "VAATHI RAID",
+          "count": 19
+        },
+        {
+          "genre": "sports_underdog",
+          "label": "Sports Movies, Boxing, Racing & Comebacks",
+          "total_score": 422.9,
+          "top_topic": "Time",
+          "count": 11
+        },
+        {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 360.8,
+          "top_topic": "Ex-Mob",
+          "count": 11
+        },
+        {
+          "genre": "comedy_sitcom",
+          "label": "Comedy, Sitcoms & Cast Memes",
+          "total_score": 334.5,
+          "top_topic": "Arrested Development",
+          "count": 13
+        },
+        {
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 308.5,
+          "top_topic": "True Myth",
+          "count": 20
+        },
+        {
+          "genre": "horror_mystery",
+          "label": "Horror & Psychological Mystery",
+          "total_score": 149.4,
+          "top_topic": "Destination",
+          "count": 10
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 0.0,
-          "top_topic": "",
-          "count": 0
+          "total_score": 45.0,
+          "top_topic": "Call Me by Your Name",
+          "count": 3
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 0.0,
-          "top_topic": "",
-          "count": 0
+          "total_score": 3.0,
+          "top_topic": "Soldier",
+          "count": 1
         }
       ]
     },
     "tv_series": {
-      "status": "error",
-      "error": "name 'urllib' is not defined"
+      "status": "success",
+      "lead_winner": "My Demon Ep 6",
+      "lead_views": 12492561,
+      "top_candidates": [
+        {
+          "series_name": "My Demon Ep 6",
+          "total_views": 12492561,
+          "clip_count": 1,
+          "top_clip_title": "A demon catches her right when she's about to fall off a building | My Demon Ep 6 | Netflix [ENG]",
+          "top_clip_url": "https://www.youtube.com/watch?v=b9sxqeGXDHA",
+          "max_views": 12492561
+        },
+        {
+          "series_name": "Suits",
+          "total_views": 7943683,
+          "clip_count": 2,
+          "top_clip_title": "Mike Ross' Badass Moments | Suits",
+          "top_clip_url": "https://www.youtube.com/watch?v=ayF0xMAdkOw",
+          "max_views": 4227434
+        },
+        {
+          "series_name": "Breaking BadEdit- (Money Trees",
+          "total_views": 6148979,
+          "clip_count": 1,
+          "top_clip_title": "[4K] Breaking Bad「Edit」- (Money Trees)",
+          "top_clip_url": "https://www.youtube.com/watch?v=3jqt7MxifiU",
+          "max_views": 6148979
+        },
+        {
+          "series_name": "niccolò (baby",
+          "total_views": 6115770,
+          "clip_count": 1,
+          "top_clip_title": "niccolò (baby) | swim",
+          "top_clip_url": "https://www.youtube.com/watch?v=s72LV_J_OiE",
+          "max_views": 6115770
+        },
+        {
+          "series_name": "swim",
+          "total_views": 6115770,
+          "clip_count": 1,
+          "top_clip_title": "niccolò (baby) | swim",
+          "top_clip_url": "https://www.youtube.com/watch?v=s72LV_J_OiE",
+          "max_views": 6115770
+        },
+        {
+          "series_name": "Timeless",
+          "total_views": 1905244,
+          "clip_count": 1,
+          "top_clip_title": "Timeless | Squid Game Season 2 [Edit] 4K",
+          "top_clip_url": "https://www.youtube.com/watch?v=2rsf0_hmfGU",
+          "max_views": 1905244
+        },
+        {
+          "series_name": "Squid Game",
+          "total_views": 1905244,
+          "clip_count": 1,
+          "top_clip_title": "Timeless | Squid Game Season 2 [Edit] 4K",
+          "top_clip_url": "https://www.youtube.com/watch?v=2rsf0_hmfGU",
+          "max_views": 1905244
+        },
+        {
+          "series_name": "Cornered",
+          "total_views": 1837560,
+          "clip_count": 1,
+          "top_clip_title": "\"I Am the Danger\" | Cornered | Breaking Bad",
+          "top_clip_url": "https://www.youtube.com/watch?v=zAjJYkUnTEs",
+          "max_views": 1837560
+        }
+      ]
     },
     "mentalist_pillar": {
       "status": "success",
-      "current_episode": 8,
+      "current_episode": 10,
       "max_episodes": 40,
-      "next_theme": "Kimball Cho savage comeback edit #shorts",
+      "next_theme": "Patrick Jane sigma edit #shorts",
       "pillar_locked": true
     },
     "song_trends": {
@@ -678,9 +732,9 @@
     }
   },
   "summary": {
-    "cinema_leader": "Taarak Mehta Ka Ooltah",
-    "tv_series_leader": "N/A",
-    "mentalist_episode": 8,
+    "cinema_leader": "Lines",
+    "tv_series_leader": "My Demon Ep 6",
+    "mentalist_episode": 10,
     "song_trend_leader": "Breathe"
   },
   "llm_brain": {
