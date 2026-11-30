@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-11-30T13:18:12Z",
+  "last_3day_sync_utc": "2026-11-30T15:45:01Z",
   "recent_topics": [
     "Drive to Survive",
     "Succession Finale",
@@ -28,23 +28,16 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2222.5,
-      "top_topic": "Hexed",
-      "count": 123
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 881.2,
-      "top_topic": "Lines",
-      "count": 23
+      "total_score": 1824.2,
+      "top_topic": "Adventures of Cliff Booth",
+      "count": 113
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 837.8,
+      "total_score": 843.4,
       "top_topic": "Arrested Development",
-      "count": 32
+      "count": 29
     },
     {
       "genre": "animated_cinema",
@@ -54,53 +47,60 @@
       "count": 22
     },
     {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 575.3,
+      "top_topic": "Lines",
+      "count": 19
+    },
+    {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 532.4,
+      "total_score": 523.9,
       "top_topic": "Supernova",
-      "count": 28
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 488.6,
-      "top_topic": "Insider",
-      "count": 13
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 429.4,
-      "top_topic": "Ramayana",
-      "count": 20
+      "count": 31
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 364.7,
-      "top_topic": "Kdrama",
-      "count": 13
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 244.1,
-      "top_topic": "Hungry",
-      "count": 13
+      "total_score": 444.5,
+      "top_topic": "Teach You a Lesson",
+      "count": 27
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 210.0,
-      "top_topic": "YOU CAN",
-      "count": 6
+      "total_score": 409.0,
+      "top_topic": "Weight",
+      "count": 11
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 389.4,
+      "top_topic": "Changing",
+      "count": 18
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 378.9,
+      "top_topic": "Mob Boss Rates",
+      "count": 11
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 297.1,
+      "top_topic": "Kingdom",
+      "count": 22
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 15.0,
-      "top_topic": "Beach Boys",
-      "count": 1
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
     },
     {
       "genre": "war_historical",
@@ -160,75 +160,6 @@
       ]
     },
     {
-      "topic": "Ramayana",
-      "genre": "fantasy_mythology",
-      "subcategory": "epic_theatrical_hype",
-      "format": "release_hype",
-      "score": 75.33,
-      "sources": [
-        "NDTV",
-        "Reddit-7d(r/boxoffice)",
-        "The Week"
-      ]
-    },
-    {
-      "topic": "Hexed",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 75.04,
-      "sources": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "Disney Plus",
-        "Reddit-7d(r/boxoffice)",
-        "WSJ"
-      ]
-    },
-    {
-      "topic": "I Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Breaking Bad",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Cornered",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
       "topic": "Arrested Development",
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
@@ -240,13 +171,14 @@
       ]
     },
     {
-      "topic": "Insider",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
+      "topic": "Games",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
-      "score": 69.0,
+      "score": 66.67,
       "sources": [
-        "YT-Week"
+        "ABC News - Breaking News, Latest News and Videos",
+        "YT-Today"
       ]
     },
     {
@@ -258,6 +190,29 @@
       "sources": [
         "Reddit-7d(r/scifi)",
         "Reddit-7d(r/television)"
+      ]
+    },
+    {
+      "topic": "Weight",
+      "genre": "sports_underdog",
+      "subcategory": "sports_comeback_ranking",
+      "format": "edit_ranking",
+      "score": 57.33,
+      "sources": [
+        "Deadline",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Adventures of Cliff Booth",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 54.0,
+      "sources": [
+        "Netflix",
+        "THR",
+        "The Seattle Times"
       ]
     },
     {
@@ -280,6 +235,47 @@
       "sources": [
         "Reddit-7d(r/scifi)",
         "Reddit-7d(r/television)"
+      ]
+    },
+    {
+      "topic": "Awaited Big",
+      "genre": "comedy_sitcom",
+      "subcategory": "sitcom_viral_scene",
+      "format": "scene_commentary",
+      "score": 47.92,
+      "sources": [
+        "Reddit-7d(r/scifi)",
+        "Reddit-7d(r/television)"
+      ]
+    },
+    {
+      "topic": "Changing",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Room",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Hungry",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
       ]
     }
   ],

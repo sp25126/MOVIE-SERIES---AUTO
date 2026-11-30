@@ -1,5 +1,5 @@
 {
-  "scan_time_utc": "2026-11-30T13:18:12Z",
+  "scan_time_utc": "2026-11-30T15:45:01Z",
   "categories": {
     "cinema": {
       "status": "success",
@@ -20,7 +20,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1258464,
+          "yt_views": 1258494,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -43,7 +43,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1258464,
+          "yt_views": 1258494,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -66,7 +66,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1258464,
+          "yt_views": 1258494,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -89,7 +89,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1258464,
+          "yt_views": 1258494,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -100,147 +100,149 @@
           "headlines": []
         },
         {
-          "topic": "Ramayana",
-          "genre": "fantasy_mythology",
-          "subcategory": "epic_theatrical_hype",
-          "recommended_format": "release_hype",
-          "query_suffix": "teaser trailer shorts",
-          "score": 75.33,
+          "topic": "Arrested Development",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "funny moments edit shorts",
+          "score": 70.0,
           "horizons": {
-            "3d": 80.7,
-            "7d": 76.9,
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 2221666,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Games",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "funny moments edit shorts",
+          "score": 66.67,
+          "horizons": {
+            "3d": 92.3,
+            "7d": 65.8,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 130353,
+          "yt_hits": 1,
+          "reddit_hits": 0,
+          "sources": [
+            "ABC News - Breaking News, Latest News and Videos",
+            "YT-Today"
+          ],
+          "headlines": [
+            "‘The Hunger Games’ dominates Thanksgiving box office while Disney's ‘Hexed’ starts slow - ABC News"
+          ]
+        },
+        {
+          "topic": "Blade Runner",
+          "genre": "comedy_sitcom",
+          "subcategory": "sitcom_viral_scene",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "funny scene edit shorts",
+          "score": 63.82,
+          "horizons": {
+            "3d": 84.6,
+            "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
           "yt_views": 0,
           "yt_hits": 0,
-          "reddit_hits": 1,
+          "reddit_hits": 3,
           "sources": [
-            "NDTV",
-            "Reddit-7d(r/boxoffice)",
-            "The Week"
+            "Reddit-7d(r/scifi)",
+            "Reddit-7d(r/television)"
           ],
           "headlines": [
-            "Ramayana: Rise Of A Legend has crossed $200 million worldwide",
-            "Ramayana Box Office Collection Day 24: Ranbir Kapoor's Film Eyes Rs 2,000 Crore Worldwide",
-            "3 box office milestones for 'Ramayana' on Day 24: ₹1,200 crore India gross + ₹600 crore overseas = ₹1,800 crore worldwide"
+            "'Blade Runner' Producers Tease Long-Awaited Big-Screen Return as New Amazon Series Is Called a \"Pit Stop\"",
+            "Amazon's Blade Runner 2099 - How NOT to Do Science Fiction"
           ]
         },
         {
-          "topic": "Hexed",
+          "topic": "Weight",
+          "genre": "sports_underdog",
+          "subcategory": "sports_comeback_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "comeback edit shorts",
+          "score": 57.33,
+          "horizons": {
+            "3d": 64.4,
+            "7d": 71.9,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 75099,
+          "yt_hits": 1,
+          "reddit_hits": 0,
+          "sources": [
+            "Deadline",
+            "YT-Week"
+          ],
+          "headlines": [
+            "‘Star Wars: Visions’ Director LeAndre Thomas Explores The Weight Of Black Student Struggles In Short Film ‘This Is Private’"
+          ]
+        },
+        {
+          "topic": "Adventures of Cliff Booth",
           "genre": "action_thriller",
           "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
           "query_suffix": "fight scene edit shorts",
-          "score": 75.04,
+          "score": 54.0,
           "horizons": {
-            "3d": 75.1,
-            "7d": 69.9,
+            "3d": 48.0,
+            "7d": 36.0,
             "30d": 20.0,
             "1y": 0.0
           },
           "yt_views": 0,
           "yt_hits": 0,
-          "reddit_hits": 1,
+          "reddit_hits": 0,
           "sources": [
-            "ABC News - Breaking News, Latest News and Videos",
-            "Disney Plus",
-            "Reddit-7d(r/boxoffice)",
-            "WSJ"
+            "Netflix",
+            "THR",
+            "The Seattle Times"
           ],
           "headlines": [
-            "As Original Theatrical Animation Continues Struggle, Studios Considering Lowering Box Office Bar To Merit Sequels By Incorporating Streaming Performance Metrics. They're Also Looking For Ways To Cut Costs To Increase Films' Profitability Chances & Disney's $200M “Hexed” Got A $16.6M CA Tax Credit.",
-            "Disney’s Hexed Movie: Trailer, Release Date, Cast & More | Explore Disney+",
-            "‘The Hunger Games’ dominates Thanksgiving box office while Disney's ‘Hexed’ starts slow - ABC News"
+            "‘The Further Mis-Adventures of Cliff Booth’ may be too much of a good thing | Review",
+            "David Fincher Says ‘The Further Mis-Adventures of Cliff Booth’ Could Be His Last Movie"
           ]
         },
         {
-          "topic": "I Am the Danger",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 70.0,
+          "topic": "Pit Stop",
+          "genre": "comedy_sitcom",
+          "subcategory": "sitcom_viral_scene",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "funny scene edit shorts",
+          "score": 47.92,
           "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
+            "3d": 61.8,
+            "7d": 77.3,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3690716,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
           "sources": [
-            "YT-Today",
-            "YT-Week"
+            "Reddit-7d(r/scifi)",
+            "Reddit-7d(r/television)"
           ],
-          "headlines": []
-        },
-        {
-          "topic": "Am the Danger",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3690716,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Breaking Bad",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3690716,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Cornered",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3690716,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
+          "headlines": [
+            "'Blade Runner' Producers Tease Long-Awaited Big-Screen Return as New Amazon Series Is Called a \"Pit Stop\""
+          ]
         }
       ],
       "top_yt_today": [
@@ -250,7 +252,7 @@
           "genre_hint": "horror_mystery",
           "title": "Ignore It - Short Horror Film ( Award Winning )",
           "channel": "Grimoire Horror",
-          "views": 13808302,
+          "views": 13809668,
           "duration": 394.0,
           "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
         },
@@ -260,9 +262,19 @@
           "genre_hint": "horror_mystery",
           "title": "Elf recut as a Thriller - Trailer Mix",
           "channel": "CineFix",
-          "views": 9530970,
+          "views": 9530996,
           "duration": 135.0,
           "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
+        },
+        {
+          "id": "SdS15vKWsHo",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "The Changing Room - Short Horror Film",
+          "channel": "Grimoire Horror",
+          "views": 5739153,
+          "duration": 266.0,
+          "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
         },
         {
           "id": "hIbcd_Fncvw",
@@ -270,7 +282,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5692154,
+          "views": 5692148,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
         },
@@ -280,71 +292,61 @@
           "genre_hint": "horror_mystery",
           "title": "Hungry | Short Horror Film",
           "channel": "ACMofficial",
-          "views": 4215217,
+          "views": 4215667,
           "duration": 275.0,
           "url": "https://www.youtube.com/watch?v=Jxq13WJxLDY"
-        },
-        {
-          "id": "L7wCy1IOwOw",
-          "window": "today",
-          "genre_hint": "comedy_sitcom",
-          "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
-          "channel": "Comedy Bites",
-          "views": 3395968,
-          "duration": 588.0,
-          "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
         }
       ],
       "top_yt_week": [
-        {
-          "id": "nCqDdsZY7RA",
-          "window": "week",
-          "genre_hint": "action_thriller",
-          "title": "Battleship | The Final Battle in 4K HDR",
-          "channel": "Universal Pictures",
-          "views": 111302554,
-          "duration": 620.0,
-          "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
-        },
-        {
-          "id": "BKorP55Aqvg",
-          "window": "week",
-          "genre_hint": "comedy_sitcom",
-          "title": "The Expert (Short Comedy Sketch)",
-          "channel": "Lauris Beinerts",
-          "views": 33083031,
-          "duration": 455.0,
-          "url": "https://www.youtube.com/watch?v=BKorP55Aqvg"
-        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28630106,
+          "views": 28630638,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
         {
-          "id": "HK6_l3xjPBg",
+          "id": "_HZbkdEggHI",
           "window": "week",
-          "genre_hint": "action_thriller",
-          "title": "SONIC Vs ROBOTNIK Best Action Scenes 4K ᴴᴰ",
-          "channel": " Boxoffice ANIMATION ☆ Movie Scenes ",
-          "views": 24139506,
-          "duration": 605.0,
-          "url": "https://www.youtube.com/watch?v=HK6_l3xjPBg"
+          "genre_hint": "crime_mafia",
+          "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
+          "channel": "Insider",
+          "views": 16259535,
+          "duration": 503.0,
+          "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         },
         {
-          "id": "ju0DMF4Vhfc",
+          "id": "hIbcd_Fncvw",
           "window": "week",
-          "genre_hint": "action_thriller",
-          "title": "All the Best Scenes from The Super Mario Bros. Movie 🌀 4K",
-          "channel": "Boxoffice Movie Scenes",
-          "views": 21358409,
-          "duration": 608.0,
-          "url": "https://www.youtube.com/watch?v=ju0DMF4Vhfc"
+          "genre_hint": "comedy_sitcom",
+          "title": "the office try not to laugh challenge | Comedy Bites",
+          "channel": "Comedy Bites",
+          "views": 5692148,
+          "duration": 501.0,
+          "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+        },
+        {
+          "id": "dcPR56NlpJw",
+          "window": "week",
+          "genre_hint": "crime_mafia",
+          "title": "2025 🥶 COLDEST MOMENTS TROLLFACE TIKTOKS 🔥🥵 PHONK TROLL EDITS2025 | BEST MOMENTS OF ALL TIME #01",
+          "channel": "Sigma20 and sigma 20",
+          "views": 5629690,
+          "duration": 599.0,
+          "url": "https://www.youtube.com/watch?v=dcPR56NlpJw"
+        },
+        {
+          "id": "7fmW9faGDDI",
+          "window": "week",
+          "genre_hint": "animated_cinema",
+          "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
+          "channel": "Jemartob",
+          "views": 5571515,
+          "duration": 21.0,
+          "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
         }
       ],
       "top_yt_month": [
@@ -354,7 +356,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
           "channel": "PAW YTP",
-          "views": 6592442,
+          "views": 6597282,
           "duration": 848.0,
           "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
         },
@@ -364,7 +366,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1527369,
+          "views": 1528028,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -374,7 +376,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "Bloopers & Outtakes | Minimum Wage",
           "channel": "American High",
-          "views": 684754,
+          "views": 685160,
           "duration": 521.0,
           "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
         },
@@ -384,7 +386,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 419488,
+          "views": 419498,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         },
@@ -394,7 +396,7 @@
           "genre_hint": "horror_mystery",
           "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
           "channel": "AB Toon Tv",
-          "views": 267814,
+          "views": 268667,
           "duration": 491.0,
           "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
         }
@@ -403,23 +405,16 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 2222.5,
-          "top_topic": "Hexed",
-          "count": 123
-        },
-        {
-          "genre": "drama_prestige",
-          "label": "Prestige Drama & Biopics",
-          "total_score": 881.2,
-          "top_topic": "Lines",
-          "count": 23
+          "total_score": 1824.2,
+          "top_topic": "Adventures of Cliff Booth",
+          "count": 113
         },
         {
           "genre": "comedy_sitcom",
           "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 837.8,
+          "total_score": 843.4,
           "top_topic": "Arrested Development",
-          "count": 32
+          "count": 29
         },
         {
           "genre": "animated_cinema",
@@ -429,53 +424,60 @@
           "count": 22
         },
         {
+          "genre": "drama_prestige",
+          "label": "Prestige Drama & Biopics",
+          "total_score": 575.3,
+          "top_topic": "Lines",
+          "count": 19
+        },
+        {
           "genre": "superhero_scifi",
           "label": "Superhero & Sci-Fi",
-          "total_score": 532.4,
+          "total_score": 523.9,
           "top_topic": "Supernova",
-          "count": 28
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 488.6,
-          "top_topic": "Insider",
-          "count": 13
-        },
-        {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 429.4,
-          "top_topic": "Ramayana",
-          "count": 20
+          "count": 31
         },
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 364.7,
-          "top_topic": "Kdrama",
-          "count": 13
-        },
-        {
-          "genre": "horror_mystery",
-          "label": "Horror & Psychological Mystery",
-          "total_score": 244.1,
-          "top_topic": "Hungry",
-          "count": 13
+          "total_score": 444.5,
+          "top_topic": "Teach You a Lesson",
+          "count": 27
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 210.0,
-          "top_topic": "YOU CAN",
-          "count": 6
+          "total_score": 409.0,
+          "top_topic": "Weight",
+          "count": 11
+        },
+        {
+          "genre": "horror_mystery",
+          "label": "Horror & Psychological Mystery",
+          "total_score": 389.4,
+          "top_topic": "Changing",
+          "count": 18
+        },
+        {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 378.9,
+          "top_topic": "Mob Boss Rates",
+          "count": 11
+        },
+        {
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 297.1,
+          "top_topic": "Kingdom",
+          "count": 22
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 15.0,
-          "top_topic": "Beach Boys",
-          "count": 1
+          "total_score": 0.0,
+          "top_topic": "",
+          "count": 0
         },
         {
           "genre": "war_historical",

@@ -2,14 +2,8 @@
   "current_day_index": 1,
   "song_subcat_index": 2,
   "cycle_count": 7,
-  "last_run_utc": "2026-11-29T13:34:59Z",
+  "last_run_utc": "2026-11-30T15:46:21Z",
   "history": [
-    {
-      "timestamp_utc": "2026-11-19T11:17:16Z",
-      "day": 1,
-      "name": "Cinema Group",
-      "result": "success"
-    },
     {
       "timestamp_utc": "2026-11-19T11:52:17Z",
       "day": 3,
@@ -204,6 +198,13 @@
     },
     {
       "timestamp_utc": "2026-11-29T13:34:59Z",
+      "day": 1,
+      "name": "Cinema Group",
+      "result": "failed",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', 'run_pipeline.py', '--format', 'edit_ranking', '--topic', 'Avengers: Doomsday', '--genre', 'superhero_scifi', '--preempt', '--upload']' returned non-zero exit status 1."
+    },
+    {
+      "timestamp_utc": "2026-11-30T15:46:21Z",
       "day": 1,
       "name": "Cinema Group",
       "result": "failed",
