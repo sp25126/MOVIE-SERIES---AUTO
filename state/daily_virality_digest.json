@@ -1,118 +1,26 @@
 {
-  "scan_time_utc": "2026-11-29T13:33:51Z",
+  "scan_time_utc": "2026-11-30T13:18:12Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "I Am the Danger",
+      "lead_winner": "Lines",
       "lead_genre": "drama_prestige",
-      "lead_score": 82.0,
+      "lead_score": 80.88,
       "top_candidates": [
-        {
-          "topic": "I Am the Danger",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 82.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 60.0,
-            "1y": 0.0
-          },
-          "yt_views": 5530749,
-          "yt_hits": 3,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Am the Danger",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 82.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 60.0,
-            "1y": 0.0
-          },
-          "yt_views": 5530749,
-          "yt_hits": 3,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Breaking Bad",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 82.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 60.0,
-            "1y": 0.0
-          },
-          "yt_views": 5530749,
-          "yt_hits": 3,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Cornered",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 82.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 60.0,
-            "1y": 0.0
-          },
-          "yt_views": 5530749,
-          "yt_hits": 3,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
         {
           "topic": "Lines",
           "genre": "drama_prestige",
           "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "coldest edit shorts",
-          "score": 80.87,
+          "score": 80.88,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1257585,
+          "yt_views": 1258464,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -128,14 +36,14 @@
           "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "coldest edit shorts",
-          "score": 80.87,
+          "score": 80.88,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1257585,
+          "yt_views": 1258464,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -151,14 +59,14 @@
           "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "coldest edit shorts",
-          "score": 80.87,
+          "score": 80.88,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1257585,
+          "yt_views": 1258464,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -174,14 +82,14 @@
           "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "coldest edit shorts",
-          "score": 80.87,
+          "score": 80.88,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1257585,
+          "yt_views": 1258464,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -192,11 +100,66 @@
           "headlines": []
         },
         {
-          "topic": "Arrested Development",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "Ramayana",
+          "genre": "fantasy_mythology",
+          "subcategory": "epic_theatrical_hype",
+          "recommended_format": "release_hype",
+          "query_suffix": "teaser trailer shorts",
+          "score": 75.33,
+          "horizons": {
+            "3d": 80.7,
+            "7d": 76.9,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 1,
+          "sources": [
+            "NDTV",
+            "Reddit-7d(r/boxoffice)",
+            "The Week"
+          ],
+          "headlines": [
+            "Ramayana: Rise Of A Legend has crossed $200 million worldwide",
+            "Ramayana Box Office Collection Day 24: Ranbir Kapoor's Film Eyes Rs 2,000 Crore Worldwide",
+            "3 box office milestones for 'Ramayana' on Day 24: ₹1,200 crore India gross + ₹600 crore overseas = ₹1,800 crore worldwide"
+          ]
+        },
+        {
+          "topic": "Hexed",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
+          "query_suffix": "fight scene edit shorts",
+          "score": 75.04,
+          "horizons": {
+            "3d": 75.1,
+            "7d": 69.9,
+            "30d": 20.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 1,
+          "sources": [
+            "ABC News - Breaking News, Latest News and Videos",
+            "Disney Plus",
+            "Reddit-7d(r/boxoffice)",
+            "WSJ"
+          ],
+          "headlines": [
+            "As Original Theatrical Animation Continues Struggle, Studios Considering Lowering Box Office Bar To Merit Sequels By Incorporating Streaming Performance Metrics. They're Also Looking For Ways To Cut Costs To Increase Films' Profitability Chances & Disney's $200M “Hexed” Got A $16.6M CA Tax Credit.",
+            "Disney’s Hexed Movie: Trailer, Release Date, Cast & More | Explore Disney+",
+            "‘The Hunger Games’ dominates Thanksgiving box office while Disney's ‘Hexed’ starts slow - ABC News"
+          ]
+        },
+        {
+          "topic": "I Am the Danger",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -204,7 +167,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 2218856,
+          "yt_views": 3690716,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -214,40 +177,92 @@
           "headlines": []
         },
         {
-          "topic": "John Wick",
-          "genre": "action_thriller",
-          "subcategory": "action_fight_ranking",
+          "topic": "Am the Danger",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
-          "query_suffix": "fight scene edit shorts",
-          "score": 64.0,
+          "query_suffix": "coldest edit shorts",
+          "score": 70.0,
           "horizons": {
-            "3d": 72.8,
-            "7d": 83.0,
+            "3d": 100.0,
+            "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 11726411,
-          "yt_hits": 1,
+          "yt_views": 3690716,
+          "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
-            "Collider",
+            "YT-Today",
             "YT-Week"
           ],
-          "headlines": [
-            "Keanu Reeves’ Original ‘John Wick’ Movie Is Officially Streaming for Free"
-          ]
+          "headlines": []
+        },
+        {
+          "topic": "Breaking Bad",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 70.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 3690716,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Cornered",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 70.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 3690716,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
         }
       ],
       "top_yt_today": [
         {
-          "id": "BKorP55Aqvg",
+          "id": "hs3paMLb9Qg",
           "window": "today",
-          "genre_hint": "comedy_sitcom",
-          "title": "The Expert (Short Comedy Sketch)",
-          "channel": "Lauris Beinerts",
-          "views": 33082066,
-          "duration": 455.0,
-          "url": "https://www.youtube.com/watch?v=BKorP55Aqvg"
+          "genre_hint": "horror_mystery",
+          "title": "Ignore It - Short Horror Film ( Award Winning )",
+          "channel": "Grimoire Horror",
+          "views": 13808302,
+          "duration": 394.0,
+          "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
+        },
+        {
+          "id": "EkwdYSn3Uws",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "Elf recut as a Thriller - Trailer Mix",
+          "channel": "CineFix",
+          "views": 9530970,
+          "duration": 135.0,
+          "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
         },
         {
           "id": "hIbcd_Fncvw",
@@ -255,9 +270,19 @@
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5691648,
+          "views": 5692154,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+        },
+        {
+          "id": "Jxq13WJxLDY",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "Hungry | Short Horror Film",
+          "channel": "ACMofficial",
+          "views": 4215217,
+          "duration": 275.0,
+          "url": "https://www.youtube.com/watch?v=Jxq13WJxLDY"
         },
         {
           "id": "L7wCy1IOwOw",
@@ -265,29 +290,9 @@
           "genre_hint": "comedy_sitcom",
           "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 3393777,
+          "views": 3395968,
           "duration": 588.0,
           "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
-        },
-        {
-          "id": "zAjJYkUnTEs",
-          "window": "today",
-          "genre_hint": "drama_prestige",
-          "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-          "channel": "Breaking Bad & Beyond",
-          "views": 1843583,
-          "duration": 132.0,
-          "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
-        },
-        {
-          "id": "FpD9YReYJZQ",
-          "window": "today",
-          "genre_hint": "drama_prestige",
-          "title": "The Coldest Advice ever given to MAN 👨 ",
-          "channel": "King Ben",
-          "views": 1520715,
-          "duration": 75.0,
-          "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         }
       ],
       "top_yt_week": [
@@ -297,81 +302,61 @@
           "genre_hint": "action_thriller",
           "title": "Battleship | The Final Battle in 4K HDR",
           "channel": "Universal Pictures",
-          "views": 111279707,
+          "views": 111302554,
           "duration": 620.0,
           "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
         },
         {
-          "id": "_HZbkdEggHI",
-          "window": "week",
-          "genre_hint": "crime_mafia",
-          "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
-          "channel": "Insider",
-          "views": 16258338,
-          "duration": 503.0,
-          "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
-        },
-        {
-          "id": "9YNoIdwrFWQ",
-          "window": "week",
-          "genre_hint": "action_thriller",
-          "title": "7 Scenes that made John Wick's LORE Legendary ⚡ 4K",
-          "channel": "Boxoffice ACTION",
-          "views": 11726411,
-          "duration": 1411.0,
-          "url": "https://www.youtube.com/watch?v=9YNoIdwrFWQ"
-        },
-        {
-          "id": "hIbcd_Fncvw",
+          "id": "BKorP55Aqvg",
           "window": "week",
           "genre_hint": "comedy_sitcom",
-          "title": "the office try not to laugh challenge | Comedy Bites",
-          "channel": "Comedy Bites",
-          "views": 5691648,
-          "duration": 501.0,
-          "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+          "title": "The Expert (Short Comedy Sketch)",
+          "channel": "Lauris Beinerts",
+          "views": 33083031,
+          "duration": 455.0,
+          "url": "https://www.youtube.com/watch?v=BKorP55Aqvg"
         },
         {
-          "id": "sLzgkUT7thU",
+          "id": "nTbA7qrEsP0",
           "window": "week",
-          "genre_hint": "world_indian_cinema",
-          "title": "That's my girl | Multifemale",
-          "channel": "Sofia 소피아",
-          "views": 4337149,
-          "duration": 205.0,
-          "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
+          "genre_hint": "animated_cinema",
+          "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
+          "channel": "Ash Edits",
+          "views": 28630106,
+          "duration": 13.0,
+          "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
+        },
+        {
+          "id": "HK6_l3xjPBg",
+          "window": "week",
+          "genre_hint": "action_thriller",
+          "title": "SONIC Vs ROBOTNIK Best Action Scenes 4K ᴴᴰ",
+          "channel": " Boxoffice ANIMATION ☆ Movie Scenes ",
+          "views": 24139506,
+          "duration": 605.0,
+          "url": "https://www.youtube.com/watch?v=HK6_l3xjPBg"
+        },
+        {
+          "id": "ju0DMF4Vhfc",
+          "window": "week",
+          "genre_hint": "action_thriller",
+          "title": "All the Best Scenes from The Super Mario Bros. Movie 🌀 4K",
+          "channel": "Boxoffice Movie Scenes",
+          "views": 21358409,
+          "duration": 608.0,
+          "url": "https://www.youtube.com/watch?v=ju0DMF4Vhfc"
         }
       ],
       "top_yt_month": [
-        {
-          "id": "WKqhYq8oETo",
-          "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "The Coldest Mf To Ever Exist!",
-          "channel": "Balding802",
-          "views": 15667089,
-          "duration": 50.0,
-          "url": "https://www.youtube.com/watch?v=WKqhYq8oETo"
-        },
         {
           "id": "y7dKQSYfokU",
           "window": "month",
           "genre_hint": "comedy_sitcom",
           "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
           "channel": "PAW YTP",
-          "views": 6491885,
+          "views": 6592442,
           "duration": 848.0,
           "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
-        },
-        {
-          "id": "zAjJYkUnTEs",
-          "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-          "channel": "Breaking Bad & Beyond",
-          "views": 1843583,
-          "duration": 132.0,
-          "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
         },
         {
           "id": "FpD9YReYJZQ",
@@ -379,7 +364,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1520715,
+          "views": 1527369,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -389,95 +374,115 @@
           "genre_hint": "comedy_sitcom",
           "title": "Bloopers & Outtakes | Minimum Wage",
           "channel": "American High",
-          "views": 677498,
+          "views": 684754,
           "duration": 521.0,
           "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
+        },
+        {
+          "id": "_O0FmrKHXWg",
+          "window": "month",
+          "genre_hint": "drama_prestige",
+          "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
+          "channel": "FX Networks",
+          "views": 419488,
+          "duration": 239.0,
+          "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
+        },
+        {
+          "id": "yZcLZQrB_hI",
+          "window": "month",
+          "genre_hint": "horror_mystery",
+          "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
+          "channel": "AB Toon Tv",
+          "views": 267814,
+          "duration": 491.0,
+          "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
         }
       ],
       "genre_leaderboard": [
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 2016.9,
-          "top_topic": "John Wick",
-          "count": 121
+          "total_score": 2222.5,
+          "top_topic": "Hexed",
+          "count": 123
         },
         {
           "genre": "drama_prestige",
           "label": "Prestige Drama & Biopics",
-          "total_score": 855.7,
-          "top_topic": "I Am the Danger",
-          "count": 17
-        },
-        {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 565.7,
-          "top_topic": "Deeply Disappointed",
-          "count": 38
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 444.6,
-          "top_topic": "Mob Boss Rates",
-          "count": 15
+          "total_score": 881.2,
+          "top_topic": "Lines",
+          "count": 23
         },
         {
           "genre": "comedy_sitcom",
           "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 427.0,
+          "total_score": 837.8,
           "top_topic": "Arrested Development",
+          "count": 32
+        },
+        {
+          "genre": "animated_cinema",
+          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+          "total_score": 627.7,
+          "top_topic": "Kung Fu Panda",
+          "count": 22
+        },
+        {
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 532.4,
+          "top_topic": "Supernova",
+          "count": 28
+        },
+        {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 488.6,
+          "top_topic": "Insider",
+          "count": 13
+        },
+        {
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 429.4,
+          "top_topic": "Ramayana",
           "count": 20
         },
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 393.1,
+          "total_score": 364.7,
           "top_topic": "Kdrama",
-          "count": 18
-        },
-        {
-          "genre": "sports_underdog",
-          "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 342.6,
-          "top_topic": "Greatest",
-          "count": 9
-        },
-        {
-          "genre": "animated_cinema",
-          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 249.3,
-          "top_topic": "In Deadpool",
-          "count": 9
-        },
-        {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 125.1,
-          "top_topic": "Time",
-          "count": 10
+          "count": 13
         },
         {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 78.2,
-          "top_topic": "Need",
+          "total_score": 244.1,
+          "top_topic": "Hungry",
+          "count": 13
+        },
+        {
+          "genre": "sports_underdog",
+          "label": "Sports Movies, Boxing, Racing & Comebacks",
+          "total_score": 210.0,
+          "top_topic": "YOU CAN",
           "count": 6
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 45.0,
-          "top_topic": "Call Me by Your Name",
-          "count": 3
+          "total_score": 15.0,
+          "top_topic": "Beach Boys",
+          "count": 1
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 3.0,
-          "top_topic": "Soldier",
-          "count": 1
+          "total_score": 0.0,
+          "top_topic": "",
+          "count": 0
         }
       ]
     },
@@ -751,7 +756,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "I Am the Danger",
+    "cinema_leader": "Lines",
     "tv_series_leader": "My Demon Ep 6",
     "mentalist_episode": 10,
     "song_trend_leader": "Breathe"
