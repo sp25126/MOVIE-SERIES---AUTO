@@ -28,6 +28,14 @@ TEMP_DIR.mkdir(parents=True, exist_ok=True)
 FFMPEG = "ffmpeg"
 
 
+def _get_video_encoder_flags() -> list[str]:
+    try:
+        from dsp_renderer import _get_video_encoder_flags as g_flags
+        return g_flags()
+    except Exception:
+        return ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19"]
+
+
 def _get_font(size: int, bold: bool = True) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
     font_paths = [
         str(ROOT / "assets" / "fonts" / "Anton-Regular.ttf"),
@@ -228,7 +236,7 @@ def render_song_edit_ranking(
                 "-filter_complex", f"{vf};{af_cmd}",
                 "-map", "[vout]", "-map", "[aout]",
                 "-t", f"{out_dur:.3f}",
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
+                *_get_video_encoder_flags(), "-r", "30",
                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
                 str(seg_mp4),
             ]
@@ -241,7 +249,7 @@ def render_song_edit_ranking(
                 "-filter_complex", vf,
                 "-map", "[vout]", "-map", "2:a",
                 "-t", f"{out_dur:.3f}",
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
+                *_get_video_encoder_flags(), "-r", "30",
                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
                 str(seg_mp4),
             ]

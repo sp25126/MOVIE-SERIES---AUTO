@@ -300,6 +300,19 @@ def _is_vertical_clip(video_path: Path) -> bool:
         return False
 
 
+def _get_video_encoder_flags() -> list[str]:
+    """Returns GPU-accelerated NVENC flags if available, else high-quality libx264."""
+    use_gpu = os.environ.get("USE_GPU_NVENC", "0") in ("1", "true", "True")
+    if use_gpu:
+        try:
+            res = subprocess.run([FFMPEG, "-hide_banner", "-encoders"], capture_output=True, text=True, timeout=5)
+            if "h264_nvenc" in res.stdout:
+                return ["-c:v", "h264_nvenc", "-preset", "p4", "-rc", "vbr", "-b:v", "12M", "-maxrate", "16M", "-bufsize", "24M"]
+        except Exception:
+            pass
+    return ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19"]
+
+
 def _safe_start_offset(video_path: Path, src_dur: float, target_dur: float) -> float:
     """Skips dark fade-in intros (>0.2s black frames at start) so renders pass 0-black-frame QA."""
     if src_dur <= target_dur + 2.5:
@@ -427,7 +440,7 @@ def render_edit_ranking(
             "-filter_complex", f"{vf};{aud_chain}",
             "-map", "[vout]", "-map", "[aout]",
             "-t", f"{dur/1.04:.3f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
+            *_get_video_encoder_flags(), "-r", "30",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
             str(seg),
         ]
@@ -575,7 +588,7 @@ def render_movie_trivia_or_commentary(
             [
                 FFMPEG, "-y", "-ss", f"{ss:.2f}", "-i", str(src), "-i", str(ov), "-stream_loop", "-1", "-i", str(bgm),
                 "-filter_complex", f"{vf};{aud}", "-map", "[vout]", "-map", "[aout]",
-                "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
+                "-t", f"{dur:.3f}", *_get_video_encoder_flags(), "-r", "30",
                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", str(seg),
             ],
             capture_output=True, check=True, timeout=120,

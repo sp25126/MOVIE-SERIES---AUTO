@@ -1,0 +1,608 @@
+"""
+Otaku Studio 4-Category Master Orchestrator
+Automates all 4 pillars with zero-repeat memory, vision/white-canvas QA, view-ranked sorting, and schedule queueing.
+"""
+
+import json
+import logging
+import os
+import pathlib
+import subprocess
+import time
+from typing import Dict, List, Optional, Tuple
+
+import cv2
+from PIL import Image
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
+logger = logging.getLogger("BatchStudio")
+
+ROOT_DIR = pathlib.Path(__file__).resolve().parent
+STATE_DIR = ROOT_DIR / "state"
+OUTPUT_DIR = ROOT_DIR / "output"
+INPUT_DIR = ROOT_DIR / "input"
+TEMP_DIR = ROOT_DIR / "temp"
+
+for d in (STATE_DIR, OUTPUT_DIR, INPUT_DIR, TEMP_DIR):
+    d.mkdir(parents=True, exist_ok=True)
+
+HISTORY_FILE = STATE_DIR / "used_history.json"
+
+
+def load_history() -> dict:
+    if HISTORY_FILE.exists():
+        try:
+            with open(HISTORY_FILE, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return {
+        "used_clip_ids": [],
+        "used_titles": [],
+        "recent_creators_by_cat": {
+            "cinema": [],
+            "tv_series": [],
+            "mentalist": [],
+            "song_trends": []
+        }
+    }
+
+
+def save_history(history: dict) -> None:
+    try:
+        with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+            json.dump(history, f, indent=2)
+        # Also sync to Colab Google Drive if mounted
+        drive_root = pathlib.Path(os.environ.get("OTAKU_DRIVE_DIR", "/content/drive/MyDrive/OtakuStudio"))
+        drive_history = drive_root / "state" / "used_history.json"
+        if drive_history.parent.exists():
+            with open(drive_history, "w", encoding="utf-8") as f:
+                json.dump(history, f, indent=2)
+    except Exception as e:
+        logger.warning(f"Failed to persist history: {e}")
+
+
+def is_clip_used(vid: str, history: dict) -> bool:
+    used = set(history.get("used_clip_ids", []))
+    return vid in used or f"yt_{vid}" in used
+
+
+def is_creator_recent(creator: str, cat: str, history: dict) -> bool:
+    recent = [c.lower() for c in history.get("recent_creators_by_cat", {}).get(cat, [])]
+    return any(r in creator.lower() for r in recent[-3:]) if recent else False
+
+
+def scout_youtube_candidates(
+    queries: List[str],
+    category: str,
+    min_views: int = 25000,
+    min_dur: float = 18.0,
+    max_dur: float = 58.0,
+    banned_terms: Optional[List[str]] = None,
+    required_terms: Optional[List[str]] = None
+) -> List[dict]:
+    history = load_history()
+    seen = set()
+    results = []
+
+    banned = [
+        "scenepack", "scene pack", "meme", "bts", "rehearsal",
+        "dance practice", "interview", "bloopers", "behind the scenes",
+        "concept", "fan-made", "ai generated"
+    ]
+    if banned_terms:
+        banned.extend([b.lower() for b in banned_terms])
+
+    for q in queries:
+        cmd = ["yt-dlp", "--flat-playlist", "--dump-json", "--no-warnings", f"ytsearch25:{q}"]
+        try:
+            proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=40)
+            for line in proc.stdout.splitlines():
+                if not line.strip():
+                    continue
+                try:
+                    d = json.loads(line)
+                    vid = d.get("id")
+                    if not vid or vid in seen or is_clip_used(vid, history):
+                        continue
+                    dur = float(d.get("duration") or 0)
+                    views = int(d.get("view_count") or 0)
+                    title = d.get("title") or ""
+                    channel = d.get("channel") or d.get("uploader") or ""
+
+                    if not (min_dur <= dur <= max_dur) or views < min_views:
+                        continue
+
+                    tl = title.lower()
+                    if any(b in tl for b in banned):
+                        continue
+
+                    if required_terms and not any(r.lower() in tl for r in required_terms):
+                        continue
+
+                    if is_creator_recent(channel, category, history):
+                        continue
+
+                    seen.add(vid)
+                    results.append({
+                        "id": vid,
+                        "title": title,
+                        "duration": dur,
+                        "views": views,
+                        "creator": channel,
+                        "url": f"https://www.youtube.com/watch?v={vid}"
+                    })
+                except Exception:
+                    pass
+        except Exception as e:
+            logger.warning(f"Error executing scout query '{q}': {e}")
+
+    # Sort descending by view count
+    results.sort(key=lambda x: x["views"], reverse=True)
+    return results
+
+
+def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
+    cat_dir = INPUT_DIR / category
+    cat_dir.mkdir(parents=True, exist_ok=True)
+    out_path = cat_dir / f"{vid}.mp4"
+
+    if not out_path.exists() or out_path.stat().st_size < 500_000:
+        cmd = [
+            "yt-dlp",
+            "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best",
+            "--merge-output-format", "mp4",
+            "-o", str(out_path),
+            f"https://www.youtube.com/watch?v={vid}"
+        ]
+        try:
+            subprocess.run(cmd, check=True, timeout=90)
+        except Exception as e:
+            logger.warning(f"Failed to download {vid}: {e}")
+            return None
+
+    # Vision QA: Check dimensions, fps, duration, and white pixel density
+    try:
+        cap = cv2.VideoCapture(str(out_path))
+        fps = cap.get(cv2.CAP_PROP_FPS)
+        w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+        h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+        count = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+        dur = count / fps if fps > 0 else 0
+
+        if dur < 10.0 or w < 480 or h < 480:
+            cap.release()
+            return None
+
+        # Sample 5 frame fractions
+        white_fractions = []
+        for p in [0.2, 0.4, 0.5, 0.6, 0.8]:
+            cap.set(cv2.CAP_PROP_POS_FRAMES, int(count * p))
+            ret, frame = cap.read()
+            if ret:
+                # White pixel test
+                white = ((frame[:, :, 0] > 215) & (frame[:, :, 1] > 215) & (frame[:, :, 2] > 215)).mean()
+                white_fractions.append(float(white))
+        cap.release()
+
+        avg_white = sum(white_fractions) / len(white_fractions) if white_fractions else 0.0
+        # If average white > 25%, it's almost certainly a meme template or white card
+        if avg_white > 0.25:
+            logger.warning(f"Rejecting {vid}: High average white fraction ({avg_white:.1%})")
+            return None
+
+        return {
+            "local_path": str(out_path),
+            "width": w,
+            "height": h,
+            "fps": fps,
+            "duration": dur,
+            "avg_white": avg_white
+        }
+    except Exception as e:
+        logger.warning(f"Error during vision QA for {vid}: {e}")
+        return None
+
+
+def generate_proof_sheet(video_path: pathlib.Path, out_proof: pathlib.Path) -> pathlib.Path:
+    cap = cv2.VideoCapture(str(video_path))
+    total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+    fps = cap.get(cv2.CAP_PROP_FPS)
+    cols, rows = 4, 3
+    w_thumb, h_thumb = 270, 480
+    sheet = Image.new("RGB", (cols * w_thumb, rows * h_thumb))
+
+    indices = [int(total * (i + 0.5) / 12) for i in range(12)]
+    for idx, frame_idx in enumerate(indices):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, frame_idx)
+        ret, frame = cap.read()
+        if ret:
+            frame_rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+            thumb = Image.fromarray(frame_rgb).resize((w_thumb, h_thumb), Image.Resampling.LANCZOS)
+            sheet.paste(thumb, ((idx % cols) * w_thumb, (idx // cols) * h_thumb))
+    cap.release()
+    out_proof.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(str(out_proof), quality=92)
+    return out_proof
+
+
+def book_schedule_and_metadata(
+    category: str,
+    video_path: pathlib.Path,
+    title: str,
+    description: str,
+    tags: List[str]
+) -> dict:
+    import queue_manager
+    slot_utc, slot_human = queue_manager.get_next_available_slot_utc()
+    meta = {
+        "video_path": str(video_path),
+        "title": title,
+        "description": description,
+        "tags": tags,
+        "category_id": "1",
+        "scheduled_time": slot_utc,
+        "scheduled_human": slot_human,
+        "category": category
+    }
+    meta_path = OUTPUT_DIR / f"{video_path.stem}_metadata.json"
+    with open(meta_path, "w", encoding="utf-8") as f:
+        json.dump(meta, f, indent=2)
+    logger.info(f"Booked schedule slot {slot_utc} ({slot_human}) -> {meta_path.name}")
+    return meta
+
+
+def _pick_fresh_topic(category: str, default_topic: str) -> str:
+    """Dynamically discovers a fresh trending topic/song not yet rendered in output/ or used_titles."""
+    history = load_history()
+    used_titles = {t.lower() for t in history.get("used_titles", [])}
+    existing_stems = {p.stem.lower() for p in OUTPUT_DIR.glob("*_master_short.mp4")} | {
+        p.stem.lower() for p in OUTPUT_DIR.glob("*_auto_short.mp4")
+    }
+
+    def _is_used(cand: str) -> bool:
+        cl = cand.strip().lower()
+        slug = cl.replace(" ", "_").replace(":", "")
+        return cl in used_titles or any(slug in s for s in existing_stems)
+
+    candidates: List[str] = []
+    try:
+        if category == "song_trends":
+            from song_trend_radar import discover_trending_song_edit_topics
+            for item in discover_trending_song_edit_topics(limit=8) or []:
+                s = item.get("song") or item.get("topic")
+                if s:
+                    candidates.append(s)
+        else:
+            cat_file = ROOT_DIR / "niche_catalog.json"
+            if cat_file.exists():
+                with open(cat_file, "r", encoding="utf-8") as f:
+                    cat_data = json.load(f)
+                for item in cat_data.get("live_3day_top_topics", []):
+                    t = item.get("topic")
+                    if t and len(t) > 2:
+                        candidates.append(t)
+    except Exception as e:
+        logger.warning(f"Dynamic topic discovery note for {category}: {e}")
+
+    for cand in candidates:
+        if not _is_used(cand):
+            return cand
+    return default_topic
+
+
+def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 18.0) -> Optional[pathlib.Path]:
+    logger.info("🎬 === PRODUCING CATEGORY 1: CINEMA SHORT ===")
+    history = load_history()
+    topic = movie_title or _pick_fresh_topic("cinema", "The Dark Knight")
+    queries = [
+        f"{topic} 4k edit #shorts",
+        f"{topic} badass edit #shorts",
+        f"{topic} sigma edit #shorts"
+    ]
+    candidates = scout_youtube_candidates(queries, category="cinema", min_views=30000)
+    logger.info(f"Found {len(candidates)} candidate cinema edits for '{topic}'")
+    
+    verified_clips = []
+    for c in candidates:
+        if len(verified_clips) >= 3:
+            break
+        vinfo = download_and_verify_clip(c["id"], "cinema")
+        if vinfo:
+            vinfo["views"] = c["views"]
+            vinfo["creator"] = c["creator"]
+            vinfo["id"] = c["id"]
+            vinfo["title"] = c["title"]
+            verified_clips.append(vinfo)
+            logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
+
+    if len(verified_clips) < 3:
+        logger.error(f"Insufficient verified clips for cinema ({len(verified_clips)}/3)")
+        return None
+
+    # Sort descending by views so Rank 1 (highest views) is index 0
+    verified_clips.sort(key=lambda x: x["views"], reverse=True)
+    labels = ["CLIMAX 4K", "VIRAL EDIT", "TOP TIER"]
+    for i, cl in enumerate(verified_clips):
+        cl["short_label"] = labels[i] if i < len(labels) else f"EDIT #{i+1}"
+
+    slug = topic.lower().replace(" ", "_").replace(":", "")
+    out_mp4 = OUTPUT_DIR / f"cinema_{slug}_master_short.mp4"
+
+    from dsp_renderer import render_edit_ranking
+    res = render_edit_ranking(
+        topic=topic,
+        clips=verified_clips,
+        output_mp4=out_mp4,
+        clip_dur=float(clip_dur),
+        genre="action_thriller"
+    )
+
+    proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
+    logger.info(f"Generated proof sheet: {proof.name}")
+
+    # Update history
+    for cl in verified_clips:
+        nid = f"yt_{cl['id']}"
+        if nid not in history["used_clip_ids"]:
+            history["used_clip_ids"].append(nid)
+    history["recent_creators_by_cat"].setdefault("cinema", [])
+    for cl in verified_clips:
+        cr = cl["creator"]
+        if cr not in history["recent_creators_by_cat"]["cinema"]:
+            history["recent_creators_by_cat"]["cinema"].append(cr)
+    save_history(history)
+
+    # Book schedule & metadata
+    desc = f"Which {topic} edit gave you chills? Rank 3 to Rank 1!\nOriginal Edit Credits:\n" + "\n".join([f"- Rank {3-i}: {cl['creator']}" for i, cl in enumerate(verified_clips[::-1])]) + f"\n\n#{slug} #movieedits #shorts #viral #otakusnapster"
+    book_schedule_and_metadata(
+        category="cinema",
+        video_path=res,
+        title=f"Ranking Best {topic} Edits 🔥 (4K) #shorts",
+        description=desc,
+        tags=[slug, topic.lower(), "movie edits", "4k edit", "shorts", "otakusnapster"]
+    )
+    return res
+
+
+def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float = 18.0) -> Optional[pathlib.Path]:
+    logger.info("📺 === PRODUCING CATEGORY 2: TV SERIES SHORT ===")
+    history = load_history()
+    topic = series_title or _pick_fresh_topic("tv_series", "Breaking Bad")
+    queries = [
+        f"{topic} 4k edit #shorts",
+        f"{topic} badass edit #shorts",
+        f"{topic} Thomas Shelby 4k edit #shorts"
+    ]
+    candidates = scout_youtube_candidates(queries, category="tv_series", min_views=30000)
+    logger.info(f"Found {len(candidates)} candidate TV edits for '{topic}'")
+
+    verified_clips = []
+    for c in candidates:
+        if len(verified_clips) >= 3:
+            break
+        vinfo = download_and_verify_clip(c["id"], "tv_series")
+        if vinfo:
+            vinfo["views"] = c["views"]
+            vinfo["creator"] = c["creator"]
+            vinfo["id"] = c["id"]
+            vinfo["title"] = c["title"]
+            verified_clips.append(vinfo)
+            logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
+
+    if len(verified_clips) < 3:
+        logger.error(f"Insufficient verified clips for TV series ({len(verified_clips)}/3)")
+        return None
+
+    verified_clips.sort(key=lambda x: x["views"], reverse=True)
+    labels = ["BADASS PEAK", "METAMORPHOSIS", "COLD MOMENT"]
+    for i, cl in enumerate(verified_clips):
+        cl["short_label"] = labels[i] if i < len(labels) else f"EDIT #{i+1}"
+
+    slug = topic.lower().replace(" ", "_").replace(":", "")
+    out_mp4 = OUTPUT_DIR / f"tv_{slug}_master_short.mp4"
+
+    from dsp_renderer import render_edit_ranking
+    res = render_edit_ranking(
+        topic=topic,
+        clips=verified_clips,
+        output_mp4=out_mp4,
+        clip_dur=float(clip_dur),
+        genre="crime_drama"
+    )
+
+    proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
+    logger.info(f"Generated proof sheet: {proof.name}")
+
+    for cl in verified_clips:
+        nid = f"yt_{cl['id']}"
+        if nid not in history["used_clip_ids"]:
+            history["used_clip_ids"].append(nid)
+    history["recent_creators_by_cat"].setdefault("tv_series", [])
+    for cl in verified_clips:
+        cr = cl["creator"]
+        if cr not in history["recent_creators_by_cat"]["tv_series"]:
+            history["recent_creators_by_cat"]["tv_series"].append(cr)
+    save_history(history)
+
+    desc = f"Which {topic} edit hit the hardest? Rank 3 to Rank 1!\nOriginal Edit Credits:\n" + "\n".join([f"- Rank {3-i}: {cl['creator']}" for i, cl in enumerate(verified_clips[::-1])]) + f"\n\n#{slug} #seriesedits #shorts #viral #otakusnapster"
+    book_schedule_and_metadata(
+        category="tv_series",
+        video_path=res,
+        title=f"Ranking Best {topic} Edits 🔥 (Series) #shorts",
+        description=desc,
+        tags=[slug, topic.lower(), "series edits", "sigma edit", "shorts", "otakusnapster"]
+    )
+    return res
+
+
+def produce_mentalist_short(clip_dur: float = 18.0) -> Optional[pathlib.Path]:
+    logger.info("☕ === PRODUCING CATEGORY 3: THE MENTALIST SHORT ===")
+    history = load_history()
+    topic = "The Mentalist"
+    queries = [
+        "Patrick Jane 4k edit #shorts",
+        "The Mentalist Patrick Jane edit #shorts",
+        "Patrick Jane mind games edit #shorts"
+    ]
+    candidates = scout_youtube_candidates(
+        queries,
+        category="mentalist",
+        min_views=15000,
+        banned_terms=["cynex", "yuki", "vertix"]
+    )
+    logger.info(f"Found {len(candidates)} candidate Mentalist edits")
+
+    verified_clips = []
+    for c in candidates:
+        if len(verified_clips) >= 3:
+            break
+        vinfo = download_and_verify_clip(c["id"], "mentalist")
+        if vinfo:
+            vinfo["views"] = c["views"]
+            vinfo["creator"] = c["creator"]
+            vinfo["id"] = c["id"]
+            vinfo["title"] = c["title"]
+            verified_clips.append(vinfo)
+            logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
+
+    if len(verified_clips) < 3:
+        logger.error(f"Insufficient verified clips for Mentalist ({len(verified_clips)}/3)")
+        return None
+
+    verified_clips.sort(key=lambda x: x["views"], reverse=True)
+    labels = ["EARLY MINDGAME", "HES SMARTER", "LAST JANE"]
+    for i, cl in enumerate(verified_clips):
+        cl["short_label"] = labels[i] if i < len(labels) else f"EDIT #{i+1}"
+
+    out_mp4 = OUTPUT_DIR / "mentalist_patrick_jane_auto_short.mp4"
+
+    from dsp_renderer import render_edit_ranking
+    res = render_edit_ranking(
+        topic=topic,
+        clips=verified_clips,
+        output_mp4=out_mp4,
+        clip_dur=float(clip_dur),
+        genre="mystery_detective"
+    )
+
+    proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
+    logger.info(f"Generated proof sheet: {proof.name}")
+
+    for cl in verified_clips:
+        nid = f"yt_{cl['id']}"
+        if nid not in history["used_clip_ids"]:
+            history["used_clip_ids"].append(nid)
+    history["recent_creators_by_cat"].setdefault("mentalist", [])
+    for cl in verified_clips:
+        cr = cl["creator"]
+        if cr not in history["recent_creators_by_cat"]["mentalist"]:
+            history["recent_creators_by_cat"]["mentalist"].append(cr)
+    save_history(history)
+
+    desc = f"Which Patrick Jane moment was peak genius? Rank 3 to Rank 1!\nOriginal Edit Credits:\n" + "\n".join([f"- Rank {3-i}: {cl['creator']}" for i, cl in enumerate(verified_clips[::-1])]) + "\n\n#thementalist #patrickjane #simonbaker #mindgames #shorts #viral #otakusnapster"
+    book_schedule_and_metadata(
+        category="mentalist",
+        video_path=res,
+        title="Ranking Best Patrick Jane Edits 🔥 (The Mentalist) #shorts",
+        description=desc,
+        tags=["the mentalist", "patrick jane", "simon baker", "red john", "mind games", "shorts", "otakusnapster"]
+    )
+    return res
+
+
+def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float = 16.0) -> Optional[pathlib.Path]:
+    logger.info("🎵 === PRODUCING CATEGORY 4: SONG TREND SHORT ===")
+    history = load_history()
+    song = song_title or _pick_fresh_topic("song_trends", "Memory Reboot")
+    queries = [
+        f"{song} edit 4k #shorts",
+        f"{song} cinema edit #shorts"
+    ]
+    candidates = scout_youtube_candidates(queries, category="song_trends", min_views=40000)
+    logger.info(f"Found {len(candidates)} candidate song edits for '{song}'")
+
+    verified_clips = []
+    for c in candidates:
+        if len(verified_clips) >= 3:
+            break
+        vinfo = download_and_verify_clip(c["id"], "song_trends")
+        if vinfo:
+            vinfo["views"] = c["views"]
+            vinfo["creator"] = c["creator"]
+            vinfo["id"] = c["id"]
+            vinfo["title"] = c["title"]
+            verified_clips.append(vinfo)
+            logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
+
+    if len(verified_clips) < 3:
+        logger.error(f"Insufficient verified clips for song trends ({len(verified_clips)}/3)")
+        return None
+
+    verified_clips.sort(key=lambda x: x["views"], reverse=True)
+    slug = song.lower().replace(" ", "_")
+    out_mp4 = OUTPUT_DIR / f"song_{slug}_auto_short.mp4"
+
+    from song_ranking_renderer import render_song_edit_ranking
+    res = render_song_edit_ranking(
+        banner_title=f"RANKING THE BEST {song.upper()} EDITS",
+        clips=verified_clips,
+        output_mp4=out_mp4,
+        clip_dur=float(clip_dur)
+    )
+
+    proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
+    logger.info(f"Generated proof sheet: {proof.name}")
+
+    for cl in verified_clips:
+        nid = f"yt_{cl['id']}"
+        if nid not in history["used_clip_ids"]:
+            history["used_clip_ids"].append(nid)
+    history["recent_creators_by_cat"].setdefault("song_trends", [])
+    for cl in verified_clips:
+        cr = cl["creator"]
+        if cr not in history["recent_creators_by_cat"]["song_trends"]:
+            history["recent_creators_by_cat"]["song_trends"].append(cr)
+    save_history(history)
+
+    desc = f"Which '{song}' edit gave you chills? Rank 3 to Rank 1!\nSong: {song}\nOriginal Edit Credits:\n" + "\n".join([f"- Rank {3-i}: {cl['creator']}" for i, cl in enumerate(verified_clips[::-1])]) + f"\n\n#{slug} #phonk #cinemaedits #shorts #viral #otakusnapster"
+    book_schedule_and_metadata(
+        category="song_trends",
+        video_path=res,
+        title=f"Ranking Best '{song}' Edits 🔥 (4K) #shorts",
+        description=desc,
+        tags=[slug, song.lower(), "phonk edit", "cinema edits", "shorts", "otakusnapster"]
+    )
+    return res
+
+
+def produce_all_daily_shorts(clip_dur: float = 18.0) -> dict:
+    logger.info("🚀 STARTING ALL-4-CATEGORY DAILY BATCH PRODUCTION")
+    results = {}
+    results["cinema"] = str(produce_cinema_short(clip_dur=clip_dur))
+    results["tv_series"] = str(produce_tv_series_short(clip_dur=clip_dur))
+    results["mentalist"] = str(produce_mentalist_short(clip_dur=clip_dur))
+    results["song_trends"] = str(produce_song_trend_short(clip_dur=min(clip_dur, 16.0)))
+    logger.info("✨ COMPLETED DAILY BATCH PRODUCTION:")
+    for cat, p in results.items():
+        logger.info(f"  {cat}: {p}")
+    return results
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--category", choices=["all", "cinema", "tv_series", "mentalist", "song_trends"], default="all")
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+
+    if args.category == "all":
+        produce_all_daily_shorts()
+    elif args.category == "cinema":
+        produce_cinema_short()
+    elif args.category == "tv_series":
+        produce_tv_series_short()
+    elif args.category == "mentalist":
+        produce_mentalist_short()
+    elif args.category == "song_trends":
+        produce_song_trend_short()
