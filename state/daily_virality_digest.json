@@ -1,67 +1,12 @@
 {
-  "scan_time_utc": "2026-12-01T20:46:17Z",
+  "scan_time_utc": "2026-12-01T22:52:40Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Dies",
-      "lead_genre": "comedy_sitcom",
-      "lead_score": 79.76,
+      "lead_winner": "Michael Caine",
+      "lead_genre": "drama_prestige",
+      "lead_score": 70.33,
       "top_candidates": [
-        {
-          "topic": "Dies",
-          "genre": "comedy_sitcom",
-          "subcategory": "cast_fandom_memes",
-          "recommended_format": "release_hype",
-          "query_suffix": "cast funny meme shorts",
-          "score": 79.76,
-          "horizons": {
-            "3d": 86.4,
-            "7d": 84.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 1,
-          "sources": [
-            "JoBlo",
-            "Reddit-7d(r/television)",
-            "THR"
-          ],
-          "headlines": [
-            "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.",
-            "Michael Caine, British Star in a Class All His Own, Dies at 93",
-            "Michael Caine Dies: The Oscar-Winning Star of The Muppet Christmas Carol and The Dark Knight Trilogy Has Passed Away at 93"
-          ]
-        },
-        {
-          "topic": "Poster",
-          "genre": "world_indian_cinema",
-          "subcategory": "indian_cinema_mass_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "mass edit shorts",
-          "score": 73.68,
-          "horizons": {
-            "3d": 72.0,
-            "7d": 66.0,
-            "30d": 25.4,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 2,
-          "sources": [
-            "JoBlo",
-            "Reddit-30d(r/KDRAMA)",
-            "Reddit-7d(r/KDRAMA)",
-            "StarWars.com"
-          ],
-          "headlines": [
-            "MBC 'On Your Ground' Teaser Poster [Premieres December 25]",
-            "Star Wars: Starfighter Teaser Trailer and Poster Art",
-            "The New Poster for Luca Guadagnino’s Artificial is a Play on Faulty AI Image Generation While a Final Trailer is Released"
-          ]
-        },
         {
           "topic": "Michael Caine",
           "genre": "drama_prestige",
@@ -81,20 +26,20 @@
           "sources": [
             "Reddit-7d(r/TrueFilm)",
             "THR",
-            "Variety"
+            "The Guardian"
           ],
           "headlines": [
             "Michael Caine, 1933-2026",
-            "Michael Caine, British Star in a Class All His Own, Dies at 93",
-            "Sandra Bullock, Mike Myers, the Muppets and More Pay Tribute to Michael Caine: ‘One of the Finest Actors of Any Generation’"
+            "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
+            "Christopher Nolan Pens Tribute to Michael Caine, His “Lucky Charm”: “Not Once in 20 Years Did He Ever Ask for a Second Take”"
           ]
         },
         {
-          "topic": "Dumb and Dumber",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
+          "topic": "VAATHI RAID",
+          "genre": "world_indian_cinema",
+          "subcategory": "indian_cinema_mass_edits",
           "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
+          "query_suffix": "mass edit shorts",
           "score": 70.0,
           "horizons": {
             "3d": 100.0,
@@ -102,55 +47,10 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 2386232,
-          "yt_hits": 2,
+          "yt_views": 632488,
+          "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Callbacks",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 2386232,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Arrested Development",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 2225207,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
             "YT-Week"
           ],
           "headlines": []
@@ -168,7 +68,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 138597701,
+          "yt_views": 138600023,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -177,52 +77,30 @@
           "headlines": []
         },
         {
-          "topic": "Voltron",
-          "genre": "comedy_sitcom",
-          "subcategory": "cast_fandom_memes",
-          "recommended_format": "release_hype",
-          "query_suffix": "cast funny meme shorts",
-          "score": 68.68,
-          "horizons": {
-            "3d": 72.1,
-            "7d": 66.1,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 1,
-          "sources": [
-            "Reddit-7d(r/television)",
-            "THR",
-            "Variety"
-          ],
-          "headlines": [
-            "Voltron - Official Teaser Trailer",
-            "‘Voltron’ Trailer: Henry Cavill Stars in Live-Action Movie About ’80s Animated Mech Series",
-            "‘Voltron’ Trailer: First Look at Live-Action Reboot of 1980s Series Starring Henry Cavill"
-          ]
-        },
-        {
-          "topic": "VAATHI RAID",
+          "topic": "Poster",
           "genre": "world_indian_cinema",
           "subcategory": "indian_cinema_mass_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "mass edit shorts",
-          "score": 65.8,
+          "score": 63.68,
           "horizons": {
-            "3d": 89.5,
-            "7d": 100.0,
-            "30d": 0.0,
+            "3d": 72.0,
+            "7d": 66.0,
+            "30d": 25.4,
             "1y": 0.0
           },
-          "yt_views": 536755,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
           "sources": [
-            "YT-Week"
+            "Reddit-30d(r/KDRAMA)",
+            "Reddit-7d(r/KDRAMA)",
+            "StarWars.com"
           ],
-          "headlines": []
+          "headlines": [
+            "MBC 'On Your Ground' Teaser Poster [Premieres December 25]",
+            "Star Wars: Starfighter Teaser Trailer and Poster Art"
+          ]
         },
         {
           "topic": "Lines",
@@ -237,7 +115,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 839764,
+          "yt_views": 839766,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -245,46 +123,132 @@
             "YT-Today"
           ],
           "headlines": []
+        },
+        {
+          "topic": "Deadliest",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 56.63,
+          "horizons": {
+            "3d": 75.0,
+            "7d": 52.5,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 839766,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Comebacks",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 56.63,
+          "horizons": {
+            "3d": 75.0,
+            "7d": 52.5,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 839766,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Justified",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 56.63,
+          "horizons": {
+            "3d": 75.0,
+            "7d": 52.5,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 839766,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Dies",
+          "genre": "comedy_sitcom",
+          "subcategory": "cast_fandom_memes",
+          "recommended_format": "release_hype",
+          "query_suffix": "cast funny meme shorts",
+          "score": 54.76,
+          "horizons": {
+            "3d": 62.4,
+            "7d": 66.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 1,
+          "sources": [
+            "Reddit-7d(r/television)",
+            "THR"
+          ],
+          "headlines": [
+            "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.",
+            "Michael Caine, British Star in a Class All His Own, Dies at 93"
+          ]
+        },
+        {
+          "topic": "Denis Villeneuve",
+          "genre": "superhero_scifi",
+          "subcategory": "scifi_release_hype",
+          "recommended_format": "release_hype",
+          "query_suffix": "trailer edit shorts",
+          "score": 48.17,
+          "horizons": {
+            "3d": 53.9,
+            "7d": 55.4,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 1,
+          "sources": [
+            "JoBlo",
+            "Reddit-7d(r/scifi)"
+          ],
+          "headlines": [
+            "Update on Rendezvous with Rama adaptation by Denis Villeneuve \"It is something we are excited to bring to the big screen sooner than later\"",
+            "Denis Villeneuve says he won’t “change the DNA of James Bond”"
+          ]
         }
       ],
       "top_yt_today": [
-        {
-          "id": "Mzw2ttJD2qQ",
-          "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "The Odyssey | Official Trailer",
-          "channel": "Universal Pictures",
-          "views": 64016695,
-          "duration": 114.0,
-          "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ"
-        },
-        {
-          "id": "FY00zwMZsqM",
-          "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
-          "channel": "Movieclips",
-          "views": 41993203,
-          "duration": 198.0,
-          "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
-        },
-        {
-          "id": "a8RHqN93qfo",
-          "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "FORGOTTEN ISLAND | Official Trailer",
-          "channel": "Universal Pictures",
-          "views": 20654008,
-          "duration": 144.0,
-          "url": "https://www.youtube.com/watch?v=a8RHqN93qfo"
-        },
         {
           "id": "hs3paMLb9Qg",
           "window": "today",
           "genre_hint": "horror_mystery",
           "title": "Ignore It - Short Horror Film ( Award Winning )",
           "channel": "Grimoire Horror",
-          "views": 13825941,
+          "views": 13827096,
           "duration": 394.0,
           "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
         },
@@ -294,9 +258,39 @@
           "genre_hint": "horror_mystery",
           "title": "Elf recut as a Thriller - Trailer Mix",
           "channel": "CineFix",
-          "views": 9531620,
+          "views": 9531670,
           "duration": 135.0,
           "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
+        },
+        {
+          "id": "SdS15vKWsHo",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "The Changing Room - Short Horror Film",
+          "channel": "Grimoire Horror",
+          "views": 5741051,
+          "duration": 266.0,
+          "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
+        },
+        {
+          "id": "hIbcd_Fncvw",
+          "window": "today",
+          "genre_hint": "comedy_sitcom",
+          "title": "the office try not to laugh challenge | Comedy Bites",
+          "channel": "Comedy Bites",
+          "views": 5692756,
+          "duration": 501.0,
+          "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+        },
+        {
+          "id": "L7wCy1IOwOw",
+          "window": "today",
+          "genre_hint": "comedy_sitcom",
+          "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
+          "channel": "Comedy Bites",
+          "views": 3399561,
+          "duration": 588.0,
+          "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
         }
       ],
       "top_yt_week": [
@@ -306,7 +300,7 @@
           "genre_hint": "war_historical",
           "title": "Battleship | The Final Battle in 4K HDR",
           "channel": "Universal Pictures",
-          "views": 111335465,
+          "views": 111337634,
           "duration": 620.0,
           "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
         },
@@ -316,7 +310,7 @@
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28633930,
+          "views": 28634095,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
@@ -326,29 +320,29 @@
           "genre_hint": "war_historical",
           "title": "The Art Of War (Final Battle) | Battleship | All Action",
           "channel": "All Action",
-          "views": 27262236,
+          "views": 27262389,
           "duration": 309.0,
           "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
         },
         {
-          "id": "Jz7ZWKumqfQ",
+          "id": "_HZbkdEggHI",
           "window": "week",
-          "genre_hint": "war_historical",
-          "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
-          "channel": "Movieclips",
-          "views": 6792950,
-          "duration": 163.0,
-          "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
+          "genre_hint": "crime_mafia",
+          "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
+          "channel": "Insider",
+          "views": 16261103,
+          "duration": 503.0,
+          "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         },
         {
-          "id": "7Kf2ozcdk3o",
+          "id": "f1yWSePMqsk",
           "window": "week",
           "genre_hint": "sports_underdog",
-          "title": "RED",
-          "channel": "Ritzy Animation",
-          "views": 6035303,
-          "duration": 170.0,
-          "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
+          "title": "Al Pacino best speech - Any Given Sunday - 1080p HD",
+          "channel": "Fight Back",
+          "views": 7315036,
+          "duration": 271.0,
+          "url": "https://www.youtube.com/watch?v=f1yWSePMqsk"
         }
       ],
       "top_yt_month": [
@@ -358,7 +352,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
           "channel": "PAW YTP",
-          "views": 6666690,
+          "views": 6671284,
           "duration": 848.0,
           "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
         },
@@ -368,7 +362,7 @@
           "genre_hint": "drama_prestige",
           "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
           "channel": "Breaking Bad & Beyond",
-          "views": 1847952,
+          "views": 1848180,
           "duration": 132.0,
           "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
         },
@@ -378,7 +372,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1541183,
+          "views": 1542930,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -388,7 +382,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "Bloopers & Outtakes | Minimum Wage",
           "channel": "American High",
-          "views": 693631,
+          "views": 694403,
           "duration": 521.0,
           "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
         },
@@ -407,58 +401,72 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1261.7,
-          "top_topic": "Digger",
-          "count": 94
+          "total_score": 1804.3,
+          "top_topic": "Extraction",
+          "count": 110
+        },
+        {
+          "genre": "drama_prestige",
+          "label": "Prestige Drama & Biopics",
+          "total_score": 820.4,
+          "top_topic": "Michael Caine",
+          "count": 28
+        },
+        {
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 799.9,
+          "top_topic": "Denis Villeneuve",
+          "count": 40
         },
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 785.6,
-          "top_topic": "Poster",
+          "total_score": 796.3,
+          "top_topic": "VAATHI RAID",
           "count": 35
         },
         {
           "genre": "comedy_sitcom",
           "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 724.4,
+          "total_score": 554.9,
           "top_topic": "Dies",
           "count": 24
         },
         {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 490.2,
+          "top_topic": "Mob Boss Rates",
+          "count": 13
+        },
+        {
           "genre": "fantasy_mythology",
           "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 596.4,
-          "top_topic": "Odyssey",
-          "count": 19
-        },
-        {
-          "genre": "drama_prestige",
-          "label": "Prestige Drama & Biopics",
-          "total_score": 523.5,
-          "top_topic": "Michael Caine",
-          "count": 19
-        },
-        {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 522.4,
-          "top_topic": "Body",
-          "count": 26
+          "total_score": 369.3,
+          "top_topic": "Kingdom",
+          "count": 16
         },
         {
           "genre": "animated_cinema",
           "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 392.4,
+          "total_score": 362.6,
           "top_topic": "Kung Fu Panda",
-          "count": 12
+          "count": 11
         },
         {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 304.3,
+          "total_score": 344.0,
           "top_topic": "Changing",
           "count": 13
+        },
+        {
+          "genre": "sports_underdog",
+          "label": "Sports Movies, Boxing, Racing & Comebacks",
+          "total_score": 338.0,
+          "top_topic": "Al Pacino",
+          "count": 10
         },
         {
           "genre": "war_historical",
@@ -468,25 +476,11 @@
           "count": 5
         },
         {
-          "genre": "sports_underdog",
-          "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 195.0,
-          "top_topic": "YOU CAN",
-          "count": 5
-        },
-        {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 90.0,
+          "total_score": 120.0,
           "top_topic": "Tender Loving Care",
-          "count": 6
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 54.0,
-          "top_topic": "Corleone",
-          "count": 2
+          "count": 8
         }
       ]
     },
@@ -760,7 +754,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Dies",
+    "cinema_leader": "Michael Caine",
     "tv_series_leader": "My Demon Ep 6",
     "mentalist_episode": 10,
     "song_trend_leader": "Breathe"
