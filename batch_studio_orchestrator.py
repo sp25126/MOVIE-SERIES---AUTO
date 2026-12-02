@@ -275,12 +275,13 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
                 if s:
                     candidates.append(s)
         elif category == "tv_series":
+            generic_noise = {"lines", "like", "generated", "hexed", "shorts", "edit", "edits", "series", "movie"}
             try:
                 from tv_series_radar import scan_dynamic_tv_virality
                 rep = scan_dynamic_tv_virality() or {}
                 for item in rep.get("ranked_shows", []):
-                    t = item.get("show") or item.get("topic") or item.get("title")
-                    if t:
+                    t = (item.get("show") or item.get("topic") or item.get("title") or "").strip()
+                    if t and t.lower() not in generic_noise and len(t) >= 4:
                         candidates.append(t)
             except Exception:
                 pass
@@ -487,12 +488,14 @@ def produce_mentalist_short(clip_dur: float = 18.0) -> Optional[pathlib.Path]:
         "Patrick Jane Red John edit #shorts",
         "Simon Baker Patrick Jane edit #shorts",
         "Patrick Jane sigma edit #shorts",
-        "The Mentalist Patrick Jane badass edit"
+        "The Mentalist Patrick Jane badass edit",
+        "Patrick Jane smart moments #shorts",
+        "The Mentalist Patrick Jane scenes #shorts"
     ]
     candidates = scout_youtube_candidates(
         queries,
         category="mentalist",
-        min_views=2000,
+        min_views=500,
         banned_terms=["cynex", "yuki", "vertix", "dance", "gangnam", "funny", "reaction"],
         required_terms=["patrick", "jane", "mentalist", "red john"]
     )
