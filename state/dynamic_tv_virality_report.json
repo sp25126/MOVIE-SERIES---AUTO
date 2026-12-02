@@ -1,133 +1,149 @@
 {
-  "timestamp_utc": "2026-11-26T12:54:35Z",
+  "timestamp_utc": "2026-11-30T08:42:52Z",
   "winner": {
-    "series_name": "My Demon Ep 6",
-    "total_views": 12492561,
-    "clip_count": 1,
-    "top_clip_title": "A demon catches her right when she's about to fall off a building | My Demon Ep 6 | Netflix [ENG]",
-    "top_clip_url": "https://www.youtube.com/watch?v=b9sxqeGXDHA",
-    "max_views": 12492561
+    "series_name": "Suits",
+    "total_views": 8102409,
+    "clip_count": 3,
+    "top_clip_title": "Mike Ross' Badass Moments | Suits",
+    "top_clip_url": "https://www.youtube.com/watch?v=ayF0xMAdkOw",
+    "max_views": 4229511,
+    "virality_score": 87.09
   },
   "ranked_shows": [
     {
-      "series_name": "My Demon Ep 6",
-      "total_views": 12492561,
-      "clip_count": 1,
-      "top_clip_title": "A demon catches her right when she's about to fall off a building | My Demon Ep 6 | Netflix [ENG]",
-      "top_clip_url": "https://www.youtube.com/watch?v=b9sxqeGXDHA",
-      "max_views": 12492561
-    },
-    {
       "series_name": "Suits",
-      "total_views": 7943683,
-      "clip_count": 2,
+      "total_views": 8102409,
+      "clip_count": 3,
       "top_clip_title": "Mike Ross' Badass Moments | Suits",
       "top_clip_url": "https://www.youtube.com/watch?v=ayF0xMAdkOw",
-      "max_views": 4227434
+      "max_views": 4229511,
+      "virality_score": 87.09
+    },
+    {
+      "series_name": "Rockstar",
+      "total_views": 16214060,
+      "clip_count": 2,
+      "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+      "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+      "max_views": 8107030,
+      "virality_score": 84.1
+    },
+    {
+      "series_name": "Boys attitude",
+      "total_views": 8107030,
+      "clip_count": 1,
+      "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+      "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+      "max_views": 8107030,
+      "virality_score": 75.09
+    },
+    {
+      "series_name": "Skam Norway",
+      "total_views": 8107030,
+      "clip_count": 1,
+      "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+      "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+      "max_views": 8107030,
+      "virality_score": 75.09
+    },
+    {
+      "series_name": "Chris",
+      "total_views": 8107030,
+      "clip_count": 1,
+      "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+      "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+      "max_views": 8107030,
+      "virality_score": 75.09
+    },
+    {
+      "series_name": "William",
+      "total_views": 8107030,
+      "clip_count": 1,
+      "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+      "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+      "max_views": 8107030,
+      "virality_score": 75.09
+    },
+    {
+      "series_name": "Yousef",
+      "total_views": 8107030,
+      "clip_count": 1,
+      "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+      "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+      "max_views": 8107030,
+      "virality_score": 75.09
+    },
+    {
+      "series_name": "Jonas",
+      "total_views": 8107030,
+      "clip_count": 1,
+      "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+      "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+      "max_views": 8107030,
+      "virality_score": 75.09
     },
     {
       "series_name": "Breaking BadEdit- (Money Trees",
-      "total_views": 6148979,
+      "total_views": 6154607,
       "clip_count": 1,
       "top_clip_title": "[4K] Breaking Bad「Edit」- (Money Trees)",
       "top_clip_url": "https://www.youtube.com/watch?v=3jqt7MxifiU",
-      "max_views": 6148979
+      "max_views": 6154607,
+      "virality_score": 73.89
     },
     {
-      "series_name": "niccolò (baby",
-      "total_views": 6115770,
+      "series_name": "Prime Video",
+      "total_views": 5454016,
       "clip_count": 1,
-      "top_clip_title": "niccolò (baby) | swim",
-      "top_clip_url": "https://www.youtube.com/watch?v=s72LV_J_OiE",
-      "max_views": 6115770
+      "top_clip_title": "Reacher Being a Bada** for 8 Minutes Straight | REACHER | Prime Video",
+      "top_clip_url": "https://www.youtube.com/watch?v=ElrodbyQPis",
+      "max_views": 5454016,
+      "virality_score": 73.37
     },
     {
-      "series_name": "swim",
-      "total_views": 6115770,
+      "series_name": "True Beauty",
+      "total_views": 4276318,
       "clip_count": 1,
-      "top_clip_title": "niccolò (baby) | swim",
-      "top_clip_url": "https://www.youtube.com/watch?v=s72LV_J_OiE",
-      "max_views": 6115770
+      "top_clip_title": "True Beauty - EP6 | Hwang In Yeop Dancing To \"Okey Dokey\" | Korean Drama",
+      "top_clip_url": "https://www.youtube.com/watch?v=e_vX5L1wV9E",
+      "max_views": 4276318,
+      "virality_score": 72.31
+    },
+    {
+      "series_name": "Korean Drama",
+      "total_views": 4276318,
+      "clip_count": 1,
+      "top_clip_title": "True Beauty - EP6 | Hwang In Yeop Dancing To \"Okey Dokey\" | Korean Drama",
+      "top_clip_url": "https://www.youtube.com/watch?v=e_vX5L1wV9E",
+      "max_views": 4276318,
+      "virality_score": 72.31
     },
     {
       "series_name": "Timeless",
-      "total_views": 1905244,
+      "total_views": 1908888,
       "clip_count": 1,
       "top_clip_title": "Timeless | Squid Game Season 2 [Edit] 4K",
       "top_clip_url": "https://www.youtube.com/watch?v=2rsf0_hmfGU",
-      "max_views": 1905244
+      "max_views": 1908888,
+      "virality_score": 68.81
     },
     {
       "series_name": "Squid Game",
-      "total_views": 1905244,
+      "total_views": 1908888,
       "clip_count": 1,
       "top_clip_title": "Timeless | Squid Game Season 2 [Edit] 4K",
       "top_clip_url": "https://www.youtube.com/watch?v=2rsf0_hmfGU",
-      "max_views": 1905244
-    },
-    {
-      "series_name": "Cornered",
-      "total_views": 1837560,
-      "clip_count": 1,
-      "top_clip_title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-      "top_clip_url": "https://www.youtube.com/watch?v=zAjJYkUnTEs",
-      "max_views": 1837560
-    },
-    {
-      "series_name": "Breaking Bad",
-      "total_views": 1837560,
-      "clip_count": 1,
-      "top_clip_title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-      "top_clip_url": "https://www.youtube.com/watch?v=zAjJYkUnTEs",
-      "max_views": 1837560
+      "max_views": 1908888,
+      "virality_score": 68.81
     },
     {
       "series_name": "Love Death & Robots",
-      "total_views": 1234480,
+      "total_views": 1242154,
       "clip_count": 1,
       "top_clip_title": "The Deadly Scream Of Siren | Love Death & Robots | Netflix India",
       "top_clip_url": "https://www.youtube.com/watch?v=fpnfIoal4kA",
-      "max_views": 1234480
-    },
-    {
-      "series_name": "India",
-      "total_views": 1234480,
-      "clip_count": 1,
-      "top_clip_title": "The Deadly Scream Of Siren | Love Death & Robots | Netflix India",
-      "top_clip_url": "https://www.youtube.com/watch?v=fpnfIoal4kA",
-      "max_views": 1234480
-    },
-    {
-      "series_name": "Blue",
-      "total_views": 761382,
-      "clip_count": 1,
-      "top_clip_title": "When I fly towards you MV | Blue - Yung Kai [4k] ",
-      "top_clip_url": "https://www.youtube.com/watch?v=MS3S7SaPJN0",
-      "max_views": 761382
-    },
-    {
-      "series_name": "Yung Kai",
-      "total_views": 761382,
-      "clip_count": 1,
-      "top_clip_title": "When I fly towards you MV | Blue - Yung Kai [4k] ",
-      "top_clip_url": "https://www.youtube.com/watch?v=MS3S7SaPJN0",
-      "max_views": 761382
-    },
-    {
-      "series_name": "Replay",
-      "total_views": 575214,
-      "clip_count": 1,
-      "top_clip_title": "Industry: Harper Bites Her Tongue | HBO Replay",
-      "top_clip_url": "https://www.youtube.com/watch?v=bF_CiD7igik",
-      "max_views": 575214
-    },
-    {
-      "series_name": "Let It Happen (slowed",
-      "total_views": 156284,
-      "clip_count": 1,
-      "top_clip_title": "The Best TV Shows Of All Time Edit (Part 1) - Let It Happen (slowed)",
-      "top_clip_url": "https://www.youtube.com/watch?v=IZAVVNzSJ20",
-      "max_views": 156284
+      "max_views": 1242154,
+      "virality_score": 66.94
     }
   ]
 }

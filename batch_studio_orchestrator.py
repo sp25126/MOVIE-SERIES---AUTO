@@ -88,7 +88,7 @@ def scout_youtube_candidates(
     banned = [
         "scenepack", "scene pack", "meme", "bts", "rehearsal",
         "dance practice", "interview", "bloopers", "behind the scenes",
-        "concept", "fan-made", "ai generated"
+        "concept", "fan-made", "ai generated", "whatsapp status", "lyrics edit", "black screen"
     ]
     if banned_terms:
         banned.extend([b.lower() for b in banned_terms])
@@ -252,8 +252,8 @@ def book_schedule_and_metadata(
     return meta
 
 
-def _pick_fresh_topic(category: str, default_topic: str) -> str:
-    """Dynamically discovers a fresh trending topic/song not yet rendered in output/ or used_titles."""
+def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
+    """Dynamically discovers ordered fresh trending topics/songs not yet rendered in output/ or used_titles."""
     history = load_history()
     used_titles = {t.lower() for t in history.get("used_titles", [])}
     existing_stems = {p.stem.lower() for p in OUTPUT_DIR.glob("*_master_short.mp4")} | {
@@ -268,11 +268,33 @@ def _pick_fresh_topic(category: str, default_topic: str) -> str:
     candidates: List[str] = []
     try:
         if category == "song_trends":
-            from song_trend_radar import discover_trending_song_edit_topics
-            for item in discover_trending_song_edit_topics(limit=8) or []:
-                s = item.get("song") or item.get("topic")
+            from song_trend_radar import scan_dynamic_song_virality
+            rep = scan_dynamic_song_virality() or {}
+            for item in rep.get("ranked_songs", []):
+                s = item.get("song") or item.get("name")
                 if s:
                     candidates.append(s)
+        elif category == "tv_series":
+            try:
+                from tv_series_radar import scan_dynamic_tv_virality
+                rep = scan_dynamic_tv_virality() or {}
+                for item in rep.get("ranked_shows", []):
+                    t = item.get("show") or item.get("topic") or item.get("title")
+                    if t:
+                        candidates.append(t)
+            except Exception:
+                pass
+            cat_file = ROOT_DIR / "niche_catalog.json"
+            if cat_file.exists():
+                with open(cat_file, "r", encoding="utf-8") as f:
+                    cat_data = json.load(f)
+                for item in cat_data.get("live_3day_top_topics", []):
+                    sub = (item.get("subcategory") or "").lower()
+                    srcs = " ".join(item.get("sources") or []).lower()
+                    if "television" in srcs or "tv" in sub or "series" in sub or "drama" in (item.get("genre") or "").lower():
+                        t = item.get("topic")
+                        if t and len(t) > 2:
+                            candidates.append(t)
         else:
             cat_file = ROOT_DIR / "niche_catalog.json"
             if cat_file.exists():
@@ -285,36 +307,47 @@ def _pick_fresh_topic(category: str, default_topic: str) -> str:
     except Exception as e:
         logger.warning(f"Dynamic topic discovery note for {category}: {e}")
 
-    for cand in candidates:
-        if not _is_used(cand):
-            return cand
-    return default_topic
+    ordered: List[str] = []
+    seen = set()
+    for cand in candidates + fallbacks:
+        cl = cand.strip().lower()
+        if cl and cl not in seen and not _is_used(cand):
+            seen.add(cl)
+            ordered.append(cand)
+    return ordered or fallbacks
 
 
 def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 18.0) -> Optional[pathlib.Path]:
     logger.info("🎬 === PRODUCING CATEGORY 1: CINEMA SHORT ===")
     history = load_history()
-    topic = movie_title or _pick_fresh_topic("cinema", "The Dark Knight")
-    queries = [
-        f"{topic} 4k edit #shorts",
-        f"{topic} badass edit #shorts",
-        f"{topic} sigma edit #shorts"
-    ]
-    candidates = scout_youtube_candidates(queries, category="cinema", min_views=30000)
-    logger.info(f"Found {len(candidates)} candidate cinema edits for '{topic}'")
-    
+    topic_pool = [movie_title] if movie_title else _pick_fresh_topics(
+        "cinema", ["The Dark Knight", "Fight Club", "Interstellar", "Oppenheimer", "Blade Runner 2049"]
+    )
+    topic = topic_pool[0]
     verified_clips = []
-    for c in candidates:
+    for cand_topic in topic_pool[:4]:
+        queries = [
+            f"{cand_topic} 4k edit #shorts",
+            f"{cand_topic} badass edit #shorts",
+            f"{cand_topic} sigma edit #shorts"
+        ]
+        candidates = scout_youtube_candidates(queries, category="cinema", min_views=30000)
+        logger.info(f"Found {len(candidates)} candidate cinema edits for '{cand_topic}'")
+        verified_clips = []
+        for c in candidates:
+            if len(verified_clips) >= 3:
+                break
+            vinfo = download_and_verify_clip(c["id"], "cinema")
+            if vinfo:
+                vinfo["views"] = c["views"]
+                vinfo["creator"] = c["creator"]
+                vinfo["id"] = c["id"]
+                vinfo["title"] = c["title"]
+                verified_clips.append(vinfo)
+                logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
         if len(verified_clips) >= 3:
+            topic = cand_topic
             break
-        vinfo = download_and_verify_clip(c["id"], "cinema")
-        if vinfo:
-            vinfo["views"] = c["views"]
-            vinfo["creator"] = c["creator"]
-            vinfo["id"] = c["id"]
-            vinfo["title"] = c["title"]
-            verified_clips.append(vinfo)
-            logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
 
     if len(verified_clips) < 3:
         logger.error(f"Insufficient verified clips for cinema ({len(verified_clips)}/3)")
@@ -368,27 +401,35 @@ def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 18
 def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float = 18.0) -> Optional[pathlib.Path]:
     logger.info("📺 === PRODUCING CATEGORY 2: TV SERIES SHORT ===")
     history = load_history()
-    topic = series_title or _pick_fresh_topic("tv_series", "Breaking Bad")
-    queries = [
-        f"{topic} 4k edit #shorts",
-        f"{topic} badass edit #shorts",
-        f"{topic} Thomas Shelby 4k edit #shorts"
-    ]
-    candidates = scout_youtube_candidates(queries, category="tv_series", min_views=30000)
-    logger.info(f"Found {len(candidates)} candidate TV edits for '{topic}'")
-
+    topic_pool = [series_title] if series_title else _pick_fresh_topics(
+        "tv_series", ["Breaking Bad", "Better Call Saul", "Peaky Blinders", "The Boys", "Dexter"]
+    )
+    topic = topic_pool[0]
     verified_clips = []
-    for c in candidates:
+    for cand_topic in topic_pool[:4]:
+        queries = [
+            f"{cand_topic} 4k edit #shorts",
+            f"{cand_topic} badass edit #shorts",
+            f"{cand_topic} sigma edit #shorts"
+        ]
+        candidates = scout_youtube_candidates(queries, category="tv_series", min_views=30000)
+        logger.info(f"Found {len(candidates)} candidate TV edits for '{cand_topic}'")
+
+        verified_clips = []
+        for c in candidates:
+            if len(verified_clips) >= 3:
+                break
+            vinfo = download_and_verify_clip(c["id"], "tv_series")
+            if vinfo:
+                vinfo["views"] = c["views"]
+                vinfo["creator"] = c["creator"]
+                vinfo["id"] = c["id"]
+                vinfo["title"] = c["title"]
+                verified_clips.append(vinfo)
+                logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
         if len(verified_clips) >= 3:
+            topic = cand_topic
             break
-        vinfo = download_and_verify_clip(c["id"], "tv_series")
-        if vinfo:
-            vinfo["views"] = c["views"]
-            vinfo["creator"] = c["creator"]
-            vinfo["id"] = c["id"]
-            vinfo["title"] = c["title"]
-            verified_clips.append(vinfo)
-            logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
 
     if len(verified_clips) < 3:
         logger.error(f"Insufficient verified clips for TV series ({len(verified_clips)}/3)")
@@ -441,15 +482,19 @@ def produce_mentalist_short(clip_dur: float = 18.0) -> Optional[pathlib.Path]:
     history = load_history()
     topic = "The Mentalist"
     queries = [
-        "Patrick Jane 4k edit #shorts",
-        "The Mentalist Patrick Jane edit #shorts",
-        "Patrick Jane mind games edit #shorts"
+        "Patrick Jane edit #shorts",
+        "The Mentalist edit #shorts",
+        "Patrick Jane Red John edit #shorts",
+        "Simon Baker Patrick Jane edit #shorts",
+        "Patrick Jane sigma edit #shorts",
+        "The Mentalist Patrick Jane badass edit"
     ]
     candidates = scout_youtube_candidates(
         queries,
         category="mentalist",
-        min_views=15000,
-        banned_terms=["cynex", "yuki", "vertix"]
+        min_views=2000,
+        banned_terms=["cynex", "yuki", "vertix", "dance", "gangnam", "funny", "reaction"],
+        required_terms=["patrick", "jane", "mentalist", "red john"]
     )
     logger.info(f"Found {len(candidates)} candidate Mentalist edits")
 
@@ -514,26 +559,34 @@ def produce_mentalist_short(clip_dur: float = 18.0) -> Optional[pathlib.Path]:
 def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float = 16.0) -> Optional[pathlib.Path]:
     logger.info("🎵 === PRODUCING CATEGORY 4: SONG TREND SHORT ===")
     history = load_history()
-    song = song_title or _pick_fresh_topic("song_trends", "Memory Reboot")
-    queries = [
-        f"{song} edit 4k #shorts",
-        f"{song} cinema edit #shorts"
-    ]
-    candidates = scout_youtube_candidates(queries, category="song_trends", min_views=40000)
-    logger.info(f"Found {len(candidates)} candidate song edits for '{song}'")
-
+    song_pool = [song_title] if song_title else _pick_fresh_topics(
+        "song_trends", ["Memory Reboot", "After Dark", "Metamorphosis", "Resonance"]
+    )
+    song = song_pool[0]
     verified_clips = []
-    for c in candidates:
+    for cand_song in song_pool[:4]:
+        queries = [
+            f"{cand_song} edit 4k #shorts",
+            f"{cand_song} cinema edit #shorts"
+        ]
+        candidates = scout_youtube_candidates(queries, category="song_trends", min_views=40000)
+        logger.info(f"Found {len(candidates)} candidate song edits for '{cand_song}'")
+
+        verified_clips = []
+        for c in candidates:
+            if len(verified_clips) >= 3:
+                break
+            vinfo = download_and_verify_clip(c["id"], "song_trends")
+            if vinfo:
+                vinfo["views"] = c["views"]
+                vinfo["creator"] = c["creator"]
+                vinfo["id"] = c["id"]
+                vinfo["title"] = c["title"]
+                verified_clips.append(vinfo)
+                logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
         if len(verified_clips) >= 3:
+            song = cand_song
             break
-        vinfo = download_and_verify_clip(c["id"], "song_trends")
-        if vinfo:
-            vinfo["views"] = c["views"]
-            vinfo["creator"] = c["creator"]
-            vinfo["id"] = c["id"]
-            vinfo["title"] = c["title"]
-            verified_clips.append(vinfo)
-            logger.info(f"  ✅ Verified #{len(verified_clips)}: {c['creator']} - {c['title']} ({c['views']:,} views)")
 
     if len(verified_clips) < 3:
         logger.error(f"Insufficient verified clips for song trends ({len(verified_clips)}/3)")
