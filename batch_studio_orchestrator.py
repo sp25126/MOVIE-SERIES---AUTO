@@ -475,8 +475,8 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
                     sub = (item.get("subcategory") or "").lower()
                     srcs = " ".join(item.get("sources") or []).lower()
                     if "television" in srcs or "tv" in sub or "series" in sub or "drama" in (item.get("genre") or "").lower():
-                        t = item.get("topic")
-                        if t and len(t) > 2:
+                        t = (item.get("topic") or "").strip()
+                        if t and t.lower() not in generic_noise and len(t) >= 4:
                             candidates.append(t)
         else:
             cat_file = ROOT_DIR / "niche_catalog.json"
@@ -596,7 +596,12 @@ def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float 
             f"{cand_topic} badass edit #shorts",
             f"{cand_topic} sigma edit #shorts"
         ]
-        candidates = scout_youtube_candidates(queries, category="tv_series", min_views=30000)
+        candidates = scout_youtube_candidates(
+            queries,
+            category="tv_series",
+            min_views=30000,
+            banned_terms=["amv", "anime", "car edit", "bmw", "football", "cricket"]
+        )
         logger.info(f"Found {len(candidates)} candidate TV edits for '{cand_topic}'")
 
         verified_clips = []
