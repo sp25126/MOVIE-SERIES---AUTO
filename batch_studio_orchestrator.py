@@ -72,6 +72,17 @@ def is_creator_recent(creator: str, cat: str, history: dict) -> bool:
     return any(r in creator.lower() for r in recent[-3:]) if recent else False
 
 
+def _get_yt_cookies_args() -> List[str]:
+    """Returns ['--cookies', path] if config/cookies.txt exists or YT_COOKIES_TXT env var is set."""
+    cookies_file = ROOT_DIR / "config" / "cookies.txt"
+    if not cookies_file.exists() and os.environ.get("YT_COOKIES_TXT"):
+        cookies_file.parent.mkdir(parents=True, exist_ok=True)
+        cookies_file.write_text(os.environ["YT_COOKIES_TXT"], encoding="utf-8")
+    if cookies_file.exists() and cookies_file.stat().st_size > 100:
+        return ["--cookies", str(cookies_file)]
+    return []
+
+
 def scout_youtube_candidates(
     queries: List[str],
     category: str,
@@ -94,7 +105,7 @@ def scout_youtube_candidates(
         banned.extend([b.lower() for b in banned_terms])
 
     for q in queries:
-        cmd = ["yt-dlp", "--flat-playlist", "--dump-json", "--no-warnings", f"ytsearch25:{q}"]
+        cmd = ["yt-dlp", *_get_yt_cookies_args(), "--flat-playlist", "--dump-json", "--no-warnings", f"ytsearch25:{q}"]
         try:
             proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=40)
             for line in proc.stdout.splitlines():
@@ -150,6 +161,7 @@ def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
     if not out_path.exists() or out_path.stat().st_size < 500_000:
         cmd = [
             "yt-dlp",
+            *_get_yt_cookies_args(),
             "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best",
             "--merge-output-format", "mp4",
             "-o", str(out_path),

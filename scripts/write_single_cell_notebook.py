@@ -15,6 +15,7 @@ DRIVE_STUDIO_DIR = "/content/drive/MyDrive/OtakuStudio" #@param {type:"string"}
 ENABLE_IDE_BRIDGE = True #@param {type:"boolean"}
 AUTO_DISCONNECT_AFTER_BATCH = False #@param {type:"boolean"}
 YT_TOKEN_JSON = "" #@param {type:"string"}
+YT_COOKIES_TXT = "" #@param {type:"string"}
 GEMINI_API_KEY = "" #@param {type:"string"}
 
 # ==============================================================================
@@ -34,6 +35,8 @@ if GEMINI_API_KEY and GEMINI_API_KEY.strip():
     os.environ["GEMINI_API_KEY"] = GEMINI_API_KEY.strip()
 if YT_TOKEN_JSON and YT_TOKEN_JSON.strip():
     os.environ["YT_TOKEN_JSON"] = YT_TOKEN_JSON.strip()
+if YT_COOKIES_TXT and YT_COOKIES_TXT.strip():
+    os.environ["YT_COOKIES_TXT"] = YT_COOKIES_TXT.strip()
 
 # 1a. GPU & NVENC Check
 gpu_ok = False
@@ -80,7 +83,7 @@ else:
     print("   ⚙️  Software CPU Encoder ACTIVE (libx264 veryfast).")
     os.environ["USE_GPU_NVENC"] = "0"
 
-# 1f. Load YouTube token from Kaggle/Colab Secrets if not pasted in form
+# 1f. Load YouTube token & cookies.txt from Kaggle/Colab Secrets or Drive if not pasted in form
 if not os.environ.get("YT_TOKEN_JSON") and not pathlib.Path("config/youtube_token.json").exists():
     try:
         from kaggle_secrets import UserSecretsClient
@@ -98,6 +101,23 @@ if not os.environ.get("YT_TOKEN_JSON") and not pathlib.Path("config/youtube_toke
             print("   🔑 Loaded YT_TOKEN_JSON from Colab Secrets.")
     except Exception:
         pass
+
+if not os.environ.get("YT_COOKIES_TXT") and not pathlib.Path("config/cookies.txt").exists():
+    for _sec_fn in (
+        lambda: __import__("kaggle_secrets").UserSecretsClient().get_secret("YT_COOKIES_TXT"),
+        lambda: __import__("google.colab.userdata", fromlist=["userdata"]).get("YT_COOKIES_TXT"),
+    ):
+        try:
+            ck = _sec_fn()
+            if ck:
+                os.environ["YT_COOKIES_TXT"] = ck
+                print("   🍪 Loaded YT_COOKIES_TXT from Secrets.")
+                break
+        except Exception:
+            pass
+    if os.environ.get("YT_COOKIES_TXT"):
+        pathlib.Path("config").mkdir(parents=True, exist_ok=True)
+        pathlib.Path("config/cookies.txt").write_text(os.environ["YT_COOKIES_TXT"], encoding="utf-8")
 
 # ==============================================================================
 # PHASE 2: PERSISTENT MEMORY & STATE MERGE
@@ -137,6 +157,11 @@ if MOUNT_GOOGLE_DRIVE and os.path.exists("/content"):
         if drive_hist.exists():
             drive_h = _load_json_safe(drive_hist)
             print(f"   📂 Loaded persistent used_history.json from Google Drive ({drive_hist.stat().st_size} bytes)")
+        drive_cookies = drive_studio / "config" / "cookies.txt"
+        if drive_cookies.exists() and not pathlib.Path("config/cookies.txt").exists():
+            pathlib.Path("config").mkdir(parents=True, exist_ok=True)
+            shutil.copy(drive_cookies, "config/cookies.txt")
+            print(f"   🍪 Synced YouTube cookies.txt from Google Drive ({drive_cookies.stat().st_size} bytes)")
     except Exception as e:
         print(f"   ⚠️  Drive mount skipped ({e}). Using local session storage.")
 
