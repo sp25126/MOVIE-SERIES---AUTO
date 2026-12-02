@@ -226,12 +226,192 @@ def generate_proof_sheet(video_path: pathlib.Path, out_proof: pathlib.Path) -> p
     return out_proof
 
 
+def generate_viral_metadata(
+    topic: str,
+    category: str,
+    clips: List[dict],
+    song: Optional[str] = None
+) -> Tuple[str, str, List[str]]:
+    """
+    Generates high-CTR Title, Description, and 3-tier Hashtags:
+      1. Related (topic, franchise, category)
+      2. Unrelated / broad viral discovery (#fyp, #viral, #explore, etc.)
+      3. Popular & currently trending hashtags (via hashtag_harvester)
+    """
+    slug = topic.lower().replace(" ", "").replace(":", "").replace("'", "")
+    slug_under = topic.lower().replace(" ", "_").replace(":", "").replace("'", "")
+
+    # 1. Related hashtags
+    if category == "cinema":
+        related_tags = [f"#{slug}", "#movieedits", "#cinemaedits", "#4kedit", "#film", "#scene", "#bestmoments"]
+        title = f"Ranking Best {topic} Edits 🔥 (4K) #shorts"
+        hook = f"Which {topic} edit gave you chills? Rank 3 to Rank 1!"
+    elif category == "tv_series":
+        related_tags = [f"#{slug}", "#seriesedits", "#tvedits", "#tvseries", "#4kedit", "#bestscenes"]
+        title = f"Ranking Best {topic} Edits 🔥 (Series) #shorts"
+        hook = f"Which {topic} edit hit the hardest? Rank 3 to Rank 1!"
+    elif category == "mentalist":
+        related_tags = ["#thementalist", "#patrickjane", "#simonbaker", "#redjohn", "#mindgames", "#cbi", "#seriesedits"]
+        title = "Ranking Best Patrick Jane Edits 🔥 (The Mentalist) #shorts"
+        hook = "Which Patrick Jane moment was peak genius? Rank 3 to Rank 1!"
+    else:
+        s_name = song or topic
+        s_slug = s_name.lower().replace(" ", "").replace("'", "")
+        related_tags = [f"#{s_slug}", "#phonk", "#phonkedit", "#cinemaedits", "#musicedit", "#4kedit", "#velocity"]
+        title = f"Ranking Best '{s_name}' Edits 🔥 (4K) #shorts"
+        hook = f"Which '{s_name}' edit gave you the biggest goosebumps? Rank 3 to Rank 1!"
+
+    # 2. Unrelated / broad viral discovery hashtags
+    unrelated_tags = ["#fyp", "#foryou", "#viral", "#trending", "#explore", "#youtubeshorts", "#sigma", "#aesthetic", "#reels"]
+
+    # 3. Popular & currently trending hashtags from live harvester
+    trending_tags: List[str] = []
+    try:
+        from hashtag_harvester import harvest_trending_hashtags
+        trending_tags = harvest_trending_hashtags()[:8]
+    except Exception:
+        trending_tags = ["#naofloppa", "#shortsfeed", "#viralshorts", "#edits"]
+
+    # Deduplicate preserving order
+    all_hashtags: List[str] = []
+    for t in related_tags + unrelated_tags + trending_tags + ["#shorts", "#otakusnapster"]:
+        tl = t.lower() if t.startswith("#") else f"#{t.lower()}"
+        if tl not in all_hashtags:
+            all_hashtags.append(tl)
+
+    credits_lines = "\n".join([f"- Rank {3 - i}: {cl['creator']}" for i, cl in enumerate(clips[::-1])])
+    song_line = f"\nSong: {song}" if song else ""
+    description = (
+        f"{hook}{song_line}\n"
+        f"Original Edit Credits:\n{credits_lines}\n\n"
+        f"Related: {' '.join(related_tags)}\n"
+        f"Trending: {' '.join(trending_tags)}\n"
+        f"Discover: {' '.join(unrelated_tags)} #shorts #otakusnapster"
+    )
+    tags = [h.lstrip("#") for h in all_hashtags[:15]]
+    return title[:100], description[:5000], tags
+
+
+def _load_yt_credentials():
+    from google.oauth2.credentials import Credentials
+    from google.auth.transport.requests import Request
+    scopes = [
+        "https://www.googleapis.com/auth/youtube.upload",
+        "https://www.googleapis.com/auth/youtube"
+    ]
+    tok_path = ROOT_DIR / "config" / "youtube_token.json"
+    if not tok_path.exists() and os.environ.get("YT_TOKEN_JSON"):
+        tok_path.parent.mkdir(parents=True, exist_ok=True)
+        tok_path.write_text(os.environ["YT_TOKEN_JSON"], encoding="utf-8")
+    if not tok_path.exists():
+        raise FileNotFoundError("Missing config/youtube_token.json (or YT_TOKEN_JSON env var)")
+    creds = Credentials.from_authorized_user_file(str(tok_path), scopes)
+    if creds.expired and creds.refresh_token:
+        creds.refresh(Request())
+        tok_path.write_text(creds.to_json(), encoding="utf-8")
+    return creds
+
+
+def upload_short_to_youtube(meta_path: pathlib.Path) -> Optional[str]:
+    """Uploads and schedules a rendered Short directly to YouTube using config/youtube_token.json."""
+    try:
+        from googleapiclient.discovery import build
+        from googleapiclient.http import MediaFileUpload
+        with open(meta_path, "r", encoding="utf-8") as f:
+            meta = json.load(f)
+        if meta.get("youtube_video_id"):
+            return meta.get("youtube_url")
+        creds = _load_yt_credentials()
+        youtube = build("youtube", "v3", credentials=creds)
+        body = {
+            "snippet": {
+                "title": meta["title"][:100],
+                "description": meta["description"][:5000],
+                "tags": meta.get("tags", [])[:15],
+                "categoryId": str(meta.get("category_id", "1")),
+            },
+            "status": {
+                "privacyStatus": "private",
+                "publishAt": meta["scheduled_time"],
+                "selfDeclaredMadeForKids": False,
+            },
+        }
+        media = MediaFileUpload(meta["video_path"], chunksize=4 * 1024 * 1024, resumable=True, mimetype="video/mp4")
+        req = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
+        resp = None
+        while resp is None:
+            _, resp = req.next_chunk()
+        vid = resp["id"]
+        url = f"https://youtube.com/shorts/{vid}"
+        meta["youtube_video_id"] = vid
+        meta["youtube_url"] = url
+        with open(meta_path, "w", encoding="utf-8") as f:
+            json.dump(meta, f, indent=2)
+        logger.info(f"🚀 UPLOADED & SCHEDULED: {url} -> {meta['scheduled_time']}")
+        return url
+    except Exception as e:
+        logger.warning(f"YouTube upload skipped/failed for {meta_path.name}: {e}")
+        return None
+
+
+def check_blocked_channel_videos(max_videos: int = 200) -> dict:
+    """Scans the YouTube channel for globally blocked, rejected, or region-restricted videos."""
+    try:
+        from googleapiclient.discovery import build
+        creds = _load_yt_credentials()
+        yt = build("youtube", "v3", credentials=creds)
+        ch = yt.channels().list(mine=True, part="contentDetails,snippet").execute()
+        uploads_id = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        vids = []
+        next_page = None
+        while len(vids) < max_videos:
+            pl = yt.playlistItems().list(
+                playlistId=uploads_id, part="contentDetails", maxResults=50, pageToken=next_page
+            ).execute()
+            vids.extend([i["contentDetails"]["videoId"] for i in pl.get("items", [])])
+            next_page = pl.get("nextPageToken")
+            if not next_page:
+                break
+
+        global_blocks = []
+        partial_blocks = []
+        for i in range(0, len(vids), 50):
+            resp = yt.videos().list(id=",".join(vids[i:i + 50]), part="snippet,status,contentDetails").execute()
+            for v in resp.get("items", []):
+                st = v.get("status", {})
+                cd = v.get("contentDetails", {})
+                sn = v.get("snippet", {})
+                up_st = st.get("uploadStatus", "")
+                rej = st.get("rejectionReason", "")
+                blocked_regions = cd.get("regionRestriction", {}).get("blocked", [])
+                vid_id = v["id"]
+                if up_st in ("rejected", "failed") or rej or blocked_regions:
+                    entry = {
+                        "id": vid_id,
+                        "title": sn.get("title"),
+                        "uploadStatus": up_st,
+                        "rejectionReason": rej,
+                        "privacyStatus": st.get("privacyStatus"),
+                        "blockedRegionsCount": len(blocked_regions),
+                        "url": f"https://youtube.com/shorts/{vid_id}",
+                    }
+                    if len(blocked_regions) >= 100 or up_st in ("rejected", "failed") or rej:
+                        global_blocks.append(entry)
+                    else:
+                        partial_blocks.append(entry)
+        return {"scanned": len(vids), "global_blocks": global_blocks, "partial_blocks": partial_blocks}
+    except Exception as e:
+        logger.warning(f"Channel block scan skipped: {e}")
+        return {"scanned": 0, "global_blocks": [], "partial_blocks": [], "error": str(e)}
+
+
 def book_schedule_and_metadata(
     category: str,
     video_path: pathlib.Path,
     title: str,
     description: str,
-    tags: List[str]
+    tags: List[str],
+    auto_upload: bool = False
 ) -> dict:
     import queue_manager
     slot_utc, slot_human = queue_manager.get_next_available_slot_utc()
@@ -249,6 +429,8 @@ def book_schedule_and_metadata(
     with open(meta_path, "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2)
     logger.info(f"Booked schedule slot {slot_utc} ({slot_human}) -> {meta_path.name}")
+    if auto_upload:
+        upload_short_to_youtube(meta_path)
     return meta
 
 
@@ -318,8 +500,8 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
     return ordered or fallbacks
 
 
-def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 18.0) -> Optional[pathlib.Path]:
-    logger.info("🎬 === PRODUCING CATEGORY 1: CINEMA SHORT ===")
+def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 0.0, full_uncut: bool = True, auto_upload: bool = False) -> Optional[pathlib.Path]:
+    logger.info("🎬 === PRODUCING CATEGORY 1: CINEMA SHORT (FULL UNCUT) ===")
     history = load_history()
     topic_pool = [movie_title] if movie_title else _pick_fresh_topics(
         "cinema", ["The Dark Knight", "Fight Club", "Interstellar", "Oppenheimer", "Blade Runner 2049"]
@@ -368,8 +550,9 @@ def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 18
         topic=topic,
         clips=verified_clips,
         output_mp4=out_mp4,
-        clip_dur=float(clip_dur),
-        genre="action_thriller"
+        clip_dur=0.0 if full_uncut else float(clip_dur),
+        genre="action_thriller",
+        full_uncut=full_uncut
     )
 
     proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
@@ -387,20 +570,20 @@ def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 18
             history["recent_creators_by_cat"]["cinema"].append(cr)
     save_history(history)
 
-    # Book schedule & metadata
-    desc = f"Which {topic} edit gave you chills? Rank 3 to Rank 1!\nOriginal Edit Credits:\n" + "\n".join([f"- Rank {3-i}: {cl['creator']}" for i, cl in enumerate(verified_clips[::-1])]) + f"\n\n#{slug} #movieedits #shorts #viral #otakusnapster"
+    title, desc, tags = generate_viral_metadata(topic, "cinema", verified_clips)
     book_schedule_and_metadata(
         category="cinema",
         video_path=res,
-        title=f"Ranking Best {topic} Edits 🔥 (4K) #shorts",
+        title=title,
         description=desc,
-        tags=[slug, topic.lower(), "movie edits", "4k edit", "shorts", "otakusnapster"]
+        tags=tags,
+        auto_upload=auto_upload
     )
     return res
 
 
-def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float = 18.0) -> Optional[pathlib.Path]:
-    logger.info("📺 === PRODUCING CATEGORY 2: TV SERIES SHORT ===")
+def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float = 0.0, full_uncut: bool = True, auto_upload: bool = False) -> Optional[pathlib.Path]:
+    logger.info("📺 === PRODUCING CATEGORY 2: TV SERIES SHORT (FULL UNCUT) ===")
     history = load_history()
     topic_pool = [series_title] if series_title else _pick_fresh_topics(
         "tv_series", ["Breaking Bad", "Better Call Saul", "Peaky Blinders", "The Boys", "Dexter"]
@@ -449,8 +632,9 @@ def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float 
         topic=topic,
         clips=verified_clips,
         output_mp4=out_mp4,
-        clip_dur=float(clip_dur),
-        genre="crime_drama"
+        clip_dur=0.0 if full_uncut else float(clip_dur),
+        genre="crime_drama",
+        full_uncut=full_uncut
     )
 
     proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
@@ -467,19 +651,20 @@ def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float 
             history["recent_creators_by_cat"]["tv_series"].append(cr)
     save_history(history)
 
-    desc = f"Which {topic} edit hit the hardest? Rank 3 to Rank 1!\nOriginal Edit Credits:\n" + "\n".join([f"- Rank {3-i}: {cl['creator']}" for i, cl in enumerate(verified_clips[::-1])]) + f"\n\n#{slug} #seriesedits #shorts #viral #otakusnapster"
+    title, desc, tags = generate_viral_metadata(topic, "tv_series", verified_clips)
     book_schedule_and_metadata(
         category="tv_series",
         video_path=res,
-        title=f"Ranking Best {topic} Edits 🔥 (Series) #shorts",
+        title=title,
         description=desc,
-        tags=[slug, topic.lower(), "series edits", "sigma edit", "shorts", "otakusnapster"]
+        tags=tags,
+        auto_upload=auto_upload
     )
     return res
 
 
-def produce_mentalist_short(clip_dur: float = 18.0) -> Optional[pathlib.Path]:
-    logger.info("☕ === PRODUCING CATEGORY 3: THE MENTALIST SHORT ===")
+def produce_mentalist_short(clip_dur: float = 0.0, full_uncut: bool = True, auto_upload: bool = False) -> Optional[pathlib.Path]:
+    logger.info("☕ === PRODUCING CATEGORY 3: THE MENTALIST SHORT (FULL UNCUT) ===")
     history = load_history()
     topic = "The Mentalist"
     queries = [
@@ -530,8 +715,9 @@ def produce_mentalist_short(clip_dur: float = 18.0) -> Optional[pathlib.Path]:
         topic=topic,
         clips=verified_clips,
         output_mp4=out_mp4,
-        clip_dur=float(clip_dur),
-        genre="mystery_detective"
+        clip_dur=0.0 if full_uncut else float(clip_dur),
+        genre="mystery_detective",
+        full_uncut=full_uncut
     )
 
     proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
@@ -548,19 +734,20 @@ def produce_mentalist_short(clip_dur: float = 18.0) -> Optional[pathlib.Path]:
             history["recent_creators_by_cat"]["mentalist"].append(cr)
     save_history(history)
 
-    desc = f"Which Patrick Jane moment was peak genius? Rank 3 to Rank 1!\nOriginal Edit Credits:\n" + "\n".join([f"- Rank {3-i}: {cl['creator']}" for i, cl in enumerate(verified_clips[::-1])]) + "\n\n#thementalist #patrickjane #simonbaker #mindgames #shorts #viral #otakusnapster"
+    title, desc, tags = generate_viral_metadata(topic, "mentalist", verified_clips)
     book_schedule_and_metadata(
         category="mentalist",
         video_path=res,
-        title="Ranking Best Patrick Jane Edits 🔥 (The Mentalist) #shorts",
+        title=title,
         description=desc,
-        tags=["the mentalist", "patrick jane", "simon baker", "red john", "mind games", "shorts", "otakusnapster"]
+        tags=tags,
+        auto_upload=auto_upload
     )
     return res
 
 
-def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float = 16.0) -> Optional[pathlib.Path]:
-    logger.info("🎵 === PRODUCING CATEGORY 4: SONG TREND SHORT ===")
+def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float = 0.0, full_uncut: bool = True, auto_upload: bool = False) -> Optional[pathlib.Path]:
+    logger.info("🎵 === PRODUCING CATEGORY 4: SONG TREND SHORT (FULL UNCUT) ===")
     history = load_history()
     song_pool = [song_title] if song_title else _pick_fresh_topics(
         "song_trends", ["Memory Reboot", "After Dark", "Metamorphosis", "Resonance"]
@@ -604,7 +791,7 @@ def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float =
         banner_title=f"RANKING THE BEST {song.upper()} EDITS",
         clips=verified_clips,
         output_mp4=out_mp4,
-        clip_dur=float(clip_dur)
+        clip_dur=0.0 if full_uncut else float(clip_dur)
     )
 
     proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
@@ -621,24 +808,25 @@ def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float =
             history["recent_creators_by_cat"]["song_trends"].append(cr)
     save_history(history)
 
-    desc = f"Which '{song}' edit gave you chills? Rank 3 to Rank 1!\nSong: {song}\nOriginal Edit Credits:\n" + "\n".join([f"- Rank {3-i}: {cl['creator']}" for i, cl in enumerate(verified_clips[::-1])]) + f"\n\n#{slug} #phonk #cinemaedits #shorts #viral #otakusnapster"
+    title, desc, tags = generate_viral_metadata(song, "song_trends", verified_clips, song=song)
     book_schedule_and_metadata(
         category="song_trends",
         video_path=res,
-        title=f"Ranking Best '{song}' Edits 🔥 (4K) #shorts",
+        title=title,
         description=desc,
-        tags=[slug, song.lower(), "phonk edit", "cinema edits", "shorts", "otakusnapster"]
+        tags=tags,
+        auto_upload=auto_upload
     )
     return res
 
 
-def produce_all_daily_shorts(clip_dur: float = 18.0) -> dict:
-    logger.info("🚀 STARTING ALL-4-CATEGORY DAILY BATCH PRODUCTION")
+def produce_all_daily_shorts(clip_dur: float = 0.0, full_uncut: bool = True, auto_upload: bool = False) -> dict:
+    logger.info("🚀 STARTING ALL-4-CATEGORY DAILY BATCH PRODUCTION (FULL UNCUT)")
     results = {}
-    results["cinema"] = str(produce_cinema_short(clip_dur=clip_dur))
-    results["tv_series"] = str(produce_tv_series_short(clip_dur=clip_dur))
-    results["mentalist"] = str(produce_mentalist_short(clip_dur=clip_dur))
-    results["song_trends"] = str(produce_song_trend_short(clip_dur=min(clip_dur, 16.0)))
+    results["cinema"] = str(produce_cinema_short(clip_dur=clip_dur, full_uncut=full_uncut, auto_upload=auto_upload))
+    results["tv_series"] = str(produce_tv_series_short(clip_dur=clip_dur, full_uncut=full_uncut, auto_upload=auto_upload))
+    results["mentalist"] = str(produce_mentalist_short(clip_dur=clip_dur, full_uncut=full_uncut, auto_upload=auto_upload))
+    results["song_trends"] = str(produce_song_trend_short(clip_dur=clip_dur, full_uncut=full_uncut, auto_upload=auto_upload))
     logger.info("✨ COMPLETED DAILY BATCH PRODUCTION:")
     for cat, p in results.items():
         logger.info(f"  {cat}: {p}")
