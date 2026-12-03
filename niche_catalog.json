@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-01T22:52:40Z",
+  "last_3day_sync_utc": "2026-12-03T01:56:37Z",
   "recent_topics": [
     "Drive to Survive",
     "Succession Finale",
@@ -28,37 +28,37 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1804.3,
-      "top_topic": "Extraction",
-      "count": 110
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 820.4,
-      "top_topic": "Michael Caine",
-      "count": 28
+      "total_score": 1608.8,
+      "top_topic": "Evil Ryu Vs Akuma",
+      "count": 90
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 799.9,
-      "top_topic": "Denis Villeneuve",
-      "count": 40
+      "total_score": 983.3,
+      "top_topic": "Avengers Doomsday",
+      "count": 46
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 796.3,
+      "total_score": 697.4,
       "top_topic": "VAATHI RAID",
-      "count": 35
+      "count": 32
     },
     {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 554.9,
-      "top_topic": "Dies",
-      "count": 24
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 618.3,
+      "top_topic": "Lines",
+      "count": 20
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 588.6,
+      "top_topic": "Michael Caine",
+      "count": 18
     },
     {
       "genre": "crime_mafia",
@@ -68,69 +68,130 @@
       "count": 13
     },
     {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 369.3,
-      "top_topic": "Kingdom",
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 411.7,
+      "top_topic": "Anger",
       "count": 16
     },
     {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 362.6,
-      "top_topic": "Kung Fu Panda",
-      "count": 11
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 408.2,
+      "top_topic": "Cinematic",
+      "count": 15
     },
     {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 344.0,
-      "top_topic": "Changing",
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 375.6,
+      "top_topic": "Hawaii Five",
       "count": 13
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 338.0,
-      "top_topic": "Al Pacino",
-      "count": 10
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 223.0,
+      "total_score": 343.4,
       "top_topic": "Battleship",
-      "count": 5
+      "count": 9
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 322.7,
+      "top_topic": "Changing",
+      "count": 12
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 120.0,
-      "top_topic": "Tender Loving Care",
-      "count": 8
+      "total_score": 30.0,
+      "top_topic": "Frank Marshall Remembers Mike",
+      "count": 2
     }
   ],
   "live_3day_top_topics": [
     {
-      "topic": "Michael Caine",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.33,
+      "topic": "Hawaii Five",
+      "genre": "comedy_sitcom",
+      "subcategory": "sitcom_viral_scene",
+      "format": "scene_commentary",
+      "score": 90.0,
       "sources": [
-        "Reddit-7d(r/TrueFilm)",
-        "THR",
-        "The Guardian"
+        "JoBlo",
+        "Reddit-7d(r/television)",
+        "Variety"
       ]
     },
     {
-      "topic": "VAATHI RAID",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 80.88,
       "sources": [
+        "YT-Month",
+        "YT-Today",
         "YT-Week"
+      ]
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.88,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.88,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.88,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Hawaii Five-0",
+      "genre": "comedy_sitcom",
+      "subcategory": "sitcom_viral_scene",
+      "format": "scene_commentary",
+      "score": 74.62,
+      "sources": [
+        "Reddit-7d(r/television)",
+        "Variety"
+      ]
+    },
+    {
+      "topic": "Boston Public",
+      "genre": "comedy_sitcom",
+      "subcategory": "cast_fandom_memes",
+      "format": "release_hype",
+      "score": 69.86,
+      "sources": [
+        "JoBlo",
+        "Reddit-7d(r/television)",
+        "Variety"
       ]
     },
     {
@@ -144,11 +205,42 @@
       ]
     },
     {
+      "topic": "Cinematic",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 67.95,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "VAATHI RAID",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
+      "format": "edit_ranking",
+      "score": 65.81,
+      "sources": [
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Avengers Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "format": "release_hype",
+      "score": 60.14,
+      "sources": [
+        "Deadline",
+        "Reddit-7d(r/boxoffice)"
+      ]
+    },
+    {
       "topic": "Poster",
       "genre": "world_indian_cinema",
       "subcategory": "indian_cinema_mass_edits",
       "format": "edit_ranking",
-      "score": 63.68,
+      "score": 55.59,
       "sources": [
         "Reddit-30d(r/KDRAMA)",
         "Reddit-7d(r/KDRAMA)",
@@ -156,69 +248,14 @@
       ]
     },
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Michael Caine",
+      "genre": "animated_cinema",
+      "subcategory": "animated_peak_edit_ranking",
       "format": "edit_ranking",
-      "score": 56.63,
+      "score": 52.15,
       "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 56.63,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 56.63,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 56.63,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Dies",
-      "genre": "comedy_sitcom",
-      "subcategory": "cast_fandom_memes",
-      "format": "release_hype",
-      "score": 54.76,
-      "sources": [
-        "Reddit-7d(r/television)",
-        "THR"
-      ]
-    },
-    {
-      "topic": "Denis Villeneuve",
-      "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
-      "format": "release_hype",
-      "score": 48.17,
-      "sources": [
-        "JoBlo",
-        "Reddit-7d(r/scifi)"
+        "Reddit-7d(r/MovieDetails)",
+        "Reddit-7d(r/TrueFilm)"
       ]
     },
     {
@@ -235,36 +272,6 @@
       "topic": "Room",
       "genre": "horror_mystery",
       "subcategory": "horror_scariest_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Extraction",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Guard",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Gina",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [

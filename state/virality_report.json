@@ -1,67 +1,68 @@
 {
-  "scan_time_utc": "2026-12-01T22:52:40Z",
+  "scan_time_utc": "2026-12-03T01:56:37Z",
   "winner": {
-    "topic": "Michael Caine",
-    "genre": "drama_prestige",
-    "subcategory": "coldest_drama_edits",
-    "recommended_format": "edit_ranking",
-    "query_suffix": "coldest edit shorts",
-    "score": 70.33,
+    "topic": "Hawaii Five",
+    "genre": "comedy_sitcom",
+    "subcategory": "sitcom_viral_scene",
+    "recommended_format": "scene_commentary",
+    "query_suffix": "funny scene edit shorts",
+    "score": 90.0,
     "horizons": {
-      "3d": 74.2,
-      "7d": 68.8,
+      "3d": 100.0,
+      "7d": 100.0,
       "30d": 0.0,
       "1y": 0.0
     },
     "yt_views": 0,
     "yt_hits": 0,
-    "reddit_hits": 1,
+    "reddit_hits": 2,
     "sources": [
-      "Reddit-7d(r/TrueFilm)",
-      "THR",
-      "The Guardian"
+      "JoBlo",
+      "Reddit-7d(r/television)",
+      "Variety"
     ],
     "headlines": [
-      "Michael Caine, 1933-2026",
-      "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
-      "Christopher Nolan Pens Tribute to Michael Caine, His “Lucky Charm”: “Not Once in 20 Years Did He Ever Ask for a Second Take”"
+      "'Hawaii Five-0' Actor Chi McBride Dead at 65",
+      "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
+      "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+      "Chi McBride, the actor best known for Hawaii Five-0, Boston Public, & Pushing Daisies, has died at the age of 65"
     ]
   },
   "genre_leaderboard": [
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1804.3,
-      "top_topic": "Extraction",
-      "count": 110
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 820.4,
-      "top_topic": "Michael Caine",
-      "count": 28
+      "total_score": 1608.8,
+      "top_topic": "Evil Ryu Vs Akuma",
+      "count": 90
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 799.9,
-      "top_topic": "Denis Villeneuve",
-      "count": 40
+      "total_score": 983.3,
+      "top_topic": "Avengers Doomsday",
+      "count": 46
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 796.3,
+      "total_score": 697.4,
       "top_topic": "VAATHI RAID",
-      "count": 35
+      "count": 32
     },
     {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 554.9,
-      "top_topic": "Dies",
-      "count": 24
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 618.3,
+      "top_topic": "Lines",
+      "count": 20
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 588.6,
+      "top_topic": "Michael Caine",
+      "count": 18
     },
     {
       "genre": "crime_mafia",
@@ -71,59 +72,205 @@
       "count": 13
     },
     {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 369.3,
-      "top_topic": "Kingdom",
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 411.7,
+      "top_topic": "Anger",
       "count": 16
     },
     {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 362.6,
-      "top_topic": "Kung Fu Panda",
-      "count": 11
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 408.2,
+      "top_topic": "Cinematic",
+      "count": 15
     },
     {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 344.0,
-      "top_topic": "Changing",
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 375.6,
+      "top_topic": "Hawaii Five",
       "count": 13
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 338.0,
-      "top_topic": "Al Pacino",
-      "count": 10
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 223.0,
+      "total_score": 343.4,
       "top_topic": "Battleship",
-      "count": 5
+      "count": 9
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 322.7,
+      "top_topic": "Changing",
+      "count": 12
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 120.0,
-      "top_topic": "Tender Loving Care",
-      "count": 8
+      "total_score": 30.0,
+      "top_topic": "Frank Marshall Remembers Mike",
+      "count": 2
     }
   ],
   "top_topics": [
     {
-      "topic": "Michael Caine",
+      "topic": "Hawaii Five",
+      "genre": "comedy_sitcom",
+      "subcategory": "sitcom_viral_scene",
+      "recommended_format": "scene_commentary",
+      "query_suffix": "funny scene edit shorts",
+      "score": 90.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 2,
+      "sources": [
+        "JoBlo",
+        "Reddit-7d(r/television)",
+        "Variety"
+      ],
+      "headlines": [
+        "'Hawaii Five-0' Actor Chi McBride Dead at 65",
+        "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
+        "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+        "Chi McBride, the actor best known for Hawaii Five-0, Boston Public, & Pushing Daisies, has died at the age of 65"
+      ]
+    },
+    {
+      "topic": "Lines",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "recommended_format": "edit_ranking",
       "query_suffix": "coldest edit shorts",
-      "score": 70.33,
+      "score": 80.88,
       "horizons": {
-        "3d": 74.2,
-        "7d": 68.8,
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.4,
+        "1y": 0.0
+      },
+      "yt_views": 1260747,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.88,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.4,
+        "1y": 0.0
+      },
+      "yt_views": 1260747,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.88,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.4,
+        "1y": 0.0
+      },
+      "yt_views": 1260747,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.88,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.4,
+        "1y": 0.0
+      },
+      "yt_views": 1260747,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Hawaii Five-0",
+      "genre": "comedy_sitcom",
+      "subcategory": "sitcom_viral_scene",
+      "recommended_format": "scene_commentary",
+      "query_suffix": "funny scene edit shorts",
+      "score": 74.62,
+      "horizons": {
+        "3d": 88.0,
+        "7d": 98.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 2,
+      "sources": [
+        "Reddit-7d(r/television)",
+        "Variety"
+      ],
+      "headlines": [
+        "'Hawaii Five-0' Actor Chi McBride Dead at 65",
+        "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
+        "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65"
+      ]
+    },
+    {
+      "topic": "Boston Public",
+      "genre": "comedy_sitcom",
+      "subcategory": "cast_fandom_memes",
+      "recommended_format": "release_hype",
+      "query_suffix": "cast funny meme shorts",
+      "score": 69.86,
+      "horizons": {
+        "3d": 73.6,
+        "7d": 68.0,
         "30d": 0.0,
         "1y": 0.0
       },
@@ -131,36 +278,15 @@
       "yt_hits": 0,
       "reddit_hits": 1,
       "sources": [
-        "Reddit-7d(r/TrueFilm)",
-        "THR",
-        "The Guardian"
+        "JoBlo",
+        "Reddit-7d(r/television)",
+        "Variety"
       ],
       "headlines": [
-        "Michael Caine, 1933-2026",
-        "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
-        "Christopher Nolan Pens Tribute to Michael Caine, His “Lucky Charm”: “Not Once in 20 Years Did He Ever Ask for a Second Take”"
+        "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
+        "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+        "Chi McBride, the actor best known for Hawaii Five-0, Boston Public, & Pushing Daisies, has died at the age of 65"
       ]
-    },
-    {
-      "topic": "VAATHI RAID",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "mass edit shorts",
-      "score": 70.0,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 632488,
-      "yt_hits": 3,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Week"
-      ],
-      "headlines": []
     },
     {
       "topic": "Battleship",
@@ -175,7 +301,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 138600023,
+      "yt_views": 138628799,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -184,16 +310,84 @@
       "headlines": []
     },
     {
+      "topic": "Cinematic",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "epic edit shorts",
+      "score": 67.95,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 93.2,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 1768596,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "VAATHI RAID",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "mass edit shorts",
+      "score": 65.81,
+      "horizons": {
+        "3d": 89.5,
+        "7d": 100.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 539665,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Avengers Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "recommended_format": "release_hype",
+      "query_suffix": "trailer edit shorts",
+      "score": 60.14,
+      "horizons": {
+        "3d": 74.0,
+        "7d": 68.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "Deadline",
+        "Reddit-7d(r/boxoffice)"
+      ],
+      "headlines": [
+        "In the Philippines, Avengers Doomsday has sold an estimated 7 times more than Brand New Day at the same point in time(and more than BND’s final pre-sales)",
+        "Pedro Pascal On Mastering The Cello In ‘Behemoth!’, The Fantastic Secrets Of ‘Avengers: Doomsday’, And Replacing Joaquin Phoenix In The Provocative Todd Haynes Film ‘De Noche’ – The Actor’s Side",
+        "Owen Wilson Set To Reprise Mobius Role From ‘Loki’ In ‘Avengers: Doomsday’"
+      ]
+    },
+    {
       "topic": "Poster",
       "genre": "world_indian_cinema",
       "subcategory": "indian_cinema_mass_edits",
       "recommended_format": "edit_ranking",
       "query_suffix": "mass edit shorts",
-      "score": 63.68,
+      "score": 55.59,
       "horizons": {
-        "3d": 72.0,
-        "7d": 66.0,
-        "30d": 25.4,
+        "3d": 55.0,
+        "7d": 56.8,
+        "30d": 32.8,
         "1y": 0.0
       },
       "yt_views": 0,
@@ -205,146 +399,33 @@
         "StarWars.com"
       ],
       "headlines": [
-        "MBC 'On Your Ground' Teaser Poster [Premieres December 25]",
+        "Disney+ 'Portraits of Delusion' Teaser Poster 2 [Premieres January 6]",
         "Star Wars: Starfighter Teaser Trailer and Poster Art"
       ]
     },
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Michael Caine",
+      "genre": "animated_cinema",
+      "subcategory": "animated_peak_edit_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 56.63,
+      "query_suffix": "edit 4k shorts",
+      "score": 52.15,
       "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 54.4,
-        "1y": 0.0
-      },
-      "yt_views": 839766,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 56.63,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 54.4,
-        "1y": 0.0
-      },
-      "yt_views": 839766,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 56.63,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 54.4,
-        "1y": 0.0
-      },
-      "yt_views": 839766,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 56.63,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 54.4,
-        "1y": 0.0
-      },
-      "yt_views": 839766,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Dies",
-      "genre": "comedy_sitcom",
-      "subcategory": "cast_fandom_memes",
-      "recommended_format": "release_hype",
-      "query_suffix": "cast funny meme shorts",
-      "score": 54.76,
-      "horizons": {
-        "3d": 62.4,
-        "7d": 66.0,
+        "3d": 67.3,
+        "7d": 84.1,
         "30d": 0.0,
         "1y": 0.0
       },
       "yt_views": 0,
       "yt_hits": 0,
-      "reddit_hits": 1,
+      "reddit_hits": 2,
       "sources": [
-        "Reddit-7d(r/television)",
-        "THR"
+        "Reddit-7d(r/MovieDetails)",
+        "Reddit-7d(r/TrueFilm)"
       ],
       "headlines": [
-        "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.",
-        "Michael Caine, British Star in a Class All His Own, Dies at 93"
-      ]
-    },
-    {
-      "topic": "Denis Villeneuve",
-      "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
-      "recommended_format": "release_hype",
-      "query_suffix": "trailer edit shorts",
-      "score": 48.17,
-      "horizons": {
-        "3d": 53.9,
-        "7d": 55.4,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 1,
-      "sources": [
-        "JoBlo",
-        "Reddit-7d(r/scifi)"
-      ],
-      "headlines": [
-        "Update on Rendezvous with Rama adaptation by Denis Villeneuve \"It is something we are excited to bring to the big screen sooner than later\"",
-        "Denis Villeneuve says he won’t “change the DNA of James Bond”"
+        "In The Muppets Christmas Carol (1992), Ebenezer Scrooge walks past a shot called “Micklewhite’s”. This is Scrooge actor Michael Caine’s original surname",
+        "Michael Caine, 1933-2026"
       ]
     },
     {
@@ -360,7 +441,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5741051,
+      "yt_views": 5742719,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -381,7 +462,70 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5741051,
+      "yt_views": 5742719,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Hungry",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "scary scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 4223677,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Evil Ryu Vs Akuma",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 3224608,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Fighter",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 3224608,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -402,7 +546,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3212074,
+      "yt_views": 3212810,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -423,133 +567,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3212074,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Gina",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3212074,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Carano",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3212074,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Shagird",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 2688154,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Patekar",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 2688154,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Engine",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 2391421,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Suspense",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 1247721,
+      "yt_views": 3212810,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -565,7 +583,7 @@
       "genre_hint": "horror_mystery",
       "title": "Ignore It - Short Horror Film ( Award Winning )",
       "channel": "Grimoire Horror",
-      "views": 13827096,
+      "views": 13841799,
       "duration": 394.0,
       "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
     },
@@ -575,7 +593,7 @@
       "genre_hint": "horror_mystery",
       "title": "Elf recut as a Thriller - Trailer Mix",
       "channel": "CineFix",
-      "views": 9531670,
+      "views": 9532136,
       "duration": 135.0,
       "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
     },
@@ -585,29 +603,29 @@
       "genre_hint": "horror_mystery",
       "title": "The Changing Room - Short Horror Film",
       "channel": "Grimoire Horror",
-      "views": 5741051,
+      "views": 5742719,
       "duration": 266.0,
       "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
     },
     {
-      "id": "hIbcd_Fncvw",
+      "id": "Jxq13WJxLDY",
       "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "the office try not to laugh challenge | Comedy Bites",
-      "channel": "Comedy Bites",
-      "views": 5692756,
-      "duration": 501.0,
-      "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+      "genre_hint": "horror_mystery",
+      "title": "Hungry | Short Horror Film",
+      "channel": "ACMofficial",
+      "views": 4223677,
+      "duration": 275.0,
+      "url": "https://www.youtube.com/watch?v=Jxq13WJxLDY"
     },
     {
-      "id": "L7wCy1IOwOw",
+      "id": "hXfsIu032lQ",
       "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
-      "channel": "Comedy Bites",
-      "views": 3399561,
-      "duration": 588.0,
-      "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
+      "genre_hint": "action_thriller",
+      "title": "Evil Ryu Vs Akuma (2026) Final Fight Scene | Street Fighter Movie Clip 4K",
+      "channel": "MovieGasm‍․com",
+      "views": 3224608,
+      "duration": 558.0,
+      "url": "https://www.youtube.com/watch?v=hXfsIu032lQ"
     },
     {
       "id": "Gm7fYVXxu5o",
@@ -615,7 +633,7 @@
       "genre_hint": "action_thriller",
       "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
       "channel": "Rotten Tomatoes Coming Soon",
-      "views": 3212074,
+      "views": 3212810,
       "duration": 38.0,
       "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
     },
@@ -625,7 +643,7 @@
       "genre_hint": "action_thriller",
       "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
       "channel": "Bollywood Climax",
-      "views": 2688154,
+      "views": 2692612,
       "duration": 1036.0,
       "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
     },
@@ -635,9 +653,19 @@
       "genre_hint": "action_thriller",
       "title": "Rally | An Unreal Engine Action Thriller Short Film",
       "channel": "Santiago Menghini",
-      "views": 2391421,
+      "views": 2392439,
       "duration": 597.0,
       "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
+    },
+    {
+      "id": "sY5dFGjGkSk",
+      "window": "today",
+      "genre_hint": "fantasy_mythology",
+      "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
+      "channel": "Tales Reforged",
+      "views": 1746230,
+      "duration": 192.0,
+      "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
     },
     {
       "id": "FpD9YReYJZQ",
@@ -645,19 +673,9 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1542930,
+      "views": 1555545,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
-    },
-    {
-      "id": "VOJsld2_oeI",
-      "window": "today",
-      "genre_hint": "action_thriller",
-      "title": "JUMPER -  Suspense Thriller Short Film",
-      "channel": "Isaac Carlton",
-      "views": 1247721,
-      "duration": 218.0,
-      "url": "https://www.youtube.com/watch?v=VOJsld2_oeI"
     }
   ],
   "top_yt_week": [
@@ -667,7 +685,7 @@
       "genre_hint": "war_historical",
       "title": "Battleship | The Final Battle in 4K HDR",
       "channel": "Universal Pictures",
-      "views": 111337634,
+      "views": 111364935,
       "duration": 620.0,
       "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
     },
@@ -677,7 +695,7 @@
       "genre_hint": "animated_cinema",
       "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
       "channel": "Ash Edits",
-      "views": 28634095,
+      "views": 28636825,
       "duration": 13.0,
       "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
     },
@@ -687,7 +705,7 @@
       "genre_hint": "war_historical",
       "title": "The Art Of War (Final Battle) | Battleship | All Action",
       "channel": "All Action",
-      "views": 27262389,
+      "views": 27263864,
       "duration": 309.0,
       "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
     },
@@ -697,39 +715,19 @@
       "genre_hint": "crime_mafia",
       "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
       "channel": "Insider",
-      "views": 16261103,
+      "views": 16262249,
       "duration": 503.0,
       "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
     },
     {
-      "id": "f1yWSePMqsk",
-      "window": "week",
-      "genre_hint": "sports_underdog",
-      "title": "Al Pacino best speech - Any Given Sunday - 1080p HD",
-      "channel": "Fight Back",
-      "views": 7315036,
-      "duration": 271.0,
-      "url": "https://www.youtube.com/watch?v=f1yWSePMqsk"
-    },
-    {
-      "id": "Jz7ZWKumqfQ",
+      "id": "QW2Qt9-c71o",
       "window": "week",
       "genre_hint": "war_historical",
-      "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
-      "channel": "Movieclips",
-      "views": 6793026,
-      "duration": 163.0,
-      "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
-    },
-    {
-      "id": "7Kf2ozcdk3o",
-      "window": "week",
-      "genre_hint": "sports_underdog",
-      "title": "RED",
-      "channel": "Ritzy Animation",
-      "views": 6035686,
-      "duration": 170.0,
-      "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
+      "title": "Baahubali: The Beginning | Movie Best Scene 20 | Telugu Movie | Prabhas | Rana | Anushka | Star Maa",
+      "channel": "Star Maa",
+      "views": 6068194,
+      "duration": 355.0,
+      "url": "https://www.youtube.com/watch?v=QW2Qt9-c71o"
     },
     {
       "id": "7fmW9faGDDI",
@@ -737,7 +735,7 @@
       "genre_hint": "animated_cinema",
       "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
       "channel": "Jemartob",
-      "views": 5572561,
+      "views": 5573338,
       "duration": 21.0,
       "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
     },
@@ -747,7 +745,7 @@
       "genre_hint": "world_indian_cinema",
       "title": "That's my girl | Multifemale",
       "channel": "Sofia 소피아",
-      "views": 4349000,
+      "views": 4354538,
       "duration": 205.0,
       "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
     },
@@ -757,39 +755,39 @@
       "genre_hint": "world_indian_cinema",
       "title": "GOD IS A WOMAN | INDIAN MULTIFEMALE EDIT",
       "channel": "Btsly Edits",
-      "views": 3975573,
+      "views": 3976322,
       "duration": 165.0,
       "url": "https://www.youtube.com/watch?v=mb6q7GslMYo"
+    },
+    {
+      "id": "UhNOlb4yXXw",
+      "window": "week",
+      "genre_hint": "crime_mafia",
+      "title": "when a gangster film is too realistic",
+      "channel": "Du Cinema",
+      "views": 3576930,
+      "duration": 1089.0,
+      "url": "https://www.youtube.com/watch?v=UhNOlb4yXXw"
+    },
+    {
+      "id": "gt61WFQ-Uu0",
+      "window": "week",
+      "genre_hint": "animated_cinema",
+      "title": "[4K] One Piece「AMV/Edit」(Royalty)",
+      "channel": "Jemartob",
+      "views": 3466709,
+      "duration": 97.0,
+      "url": "https://www.youtube.com/watch?v=gt61WFQ-Uu0"
     }
   ],
   "top_yt_month": [
-    {
-      "id": "y7dKQSYfokU",
-      "window": "month",
-      "genre_hint": "comedy_sitcom",
-      "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
-      "channel": "PAW YTP",
-      "views": 6671284,
-      "duration": 848.0,
-      "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
-    },
-    {
-      "id": "zAjJYkUnTEs",
-      "window": "month",
-      "genre_hint": "drama_prestige",
-      "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-      "channel": "Breaking Bad & Beyond",
-      "views": 1848180,
-      "duration": 132.0,
-      "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
-    },
     {
       "id": "FpD9YReYJZQ",
       "window": "month",
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1542930,
+      "views": 1555545,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
     },
@@ -799,7 +797,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "Bloopers & Outtakes | Minimum Wage",
       "channel": "American High",
-      "views": 694403,
+      "views": 702193,
       "duration": 521.0,
       "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
     },
@@ -809,7 +807,7 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
       "channel": "FX Networks",
-      "views": 419882,
+      "views": 420250,
       "duration": 239.0,
       "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
     },
@@ -819,9 +817,19 @@
       "genre_hint": "horror_mystery",
       "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
       "channel": "AB Toon Tv",
-      "views": 276008,
+      "views": 282567,
       "duration": 491.0,
       "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
+    },
+    {
+      "id": "x3Nu_6ecS90",
+      "window": "month",
+      "genre_hint": "superhero_scifi",
+      "title": "watch this before doomsday..",
+      "channel": "Nixx",
+      "views": 277518,
+      "duration": 278.0,
+      "url": "https://www.youtube.com/watch?v=x3Nu_6ecS90"
     },
     {
       "id": "uKWVdh4bOfk",
@@ -829,101 +837,101 @@
       "genre_hint": "comedy_sitcom",
       "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
       "channel": "Star  upsc 01",
-      "views": 58117,
+      "views": 59905,
       "duration": 223.0,
       "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
     }
   ],
   "top_reddit_week": [
     {
+      "sub": "MovieDetails",
+      "title": "In The Muppets Christmas Carol (1992), Ebenezer Scrooge walks past a shot called “Micklewhite’s”. This is Scrooge actor Michael Caine’s original surname",
+      "score": 5174,
+      "comments": 39,
+      "engagement": 5291,
+      "days": 7,
+      "url": "https://www.reddit.com/r/MovieDetails/comments/1yak2tg/in_the_muppets_christmas_carol_1992_ebenezer/"
+    },
+    {
       "sub": "television",
-      "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.",
-      "score": 6895,
-      "comments": 456,
-      "engagement": 8263,
+      "title": "'Hawaii Five-0' Actor Chi McBride Dead at 65",
+      "score": 1768,
+      "comments": 362,
+      "engagement": 2854,
       "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1ya8db0/michael_caine_dies_oscarwinning_star_of_hannah/"
-    },
-    {
-      "sub": "marvelmemes",
-      "title": "fair point tbh",
-      "score": 2384,
-      "comments": 37,
-      "engagement": 2495,
-      "days": 7,
-      "url": "https://www.reddit.com/r/marvelmemes/comments/1yaa13s/fair_point_tbh/"
-    },
-    {
-      "sub": "marvelmemes",
-      "title": "Yep, that's me",
-      "score": 2192,
-      "comments": 31,
-      "engagement": 2285,
-      "days": 7,
-      "url": "https://www.reddit.com/r/marvelmemes/comments/1ya57qf/yep_thats_me/"
+      "url": "https://www.reddit.com/r/television/comments/1ybb9yq/hawaii_five0_actor_chi_mcbride_dead_at_65/"
     },
     {
       "sub": "MovieDetails",
       "title": "In Paddington in Peru (2024), there is a framed photo of Paddington and the Queen in his bedroom, which is a direct image from their 2022 Platinum Jubilee tea.",
-      "score": 2044,
-      "comments": 13,
-      "engagement": 2083,
+      "score": 2274,
+      "comments": 14,
+      "engagement": 2316,
       "days": 7,
       "url": "https://www.reddit.com/r/MovieDetails/comments/1y8zaqt/in_paddington_in_peru_2024_there_is_a_framed/"
     },
     {
+      "sub": "marvelmemes",
+      "title": "Skill based match making after you win once:",
+      "score": 1623,
+      "comments": 51,
+      "engagement": 1776,
+      "days": 7,
+      "url": "https://www.reddit.com/r/marvelmemes/comments/1yb95qx/skill_based_match_making_after_you_win_once/"
+    },
+    {
+      "sub": "MovieDetails",
+      "title": "In Transformers One (2024), D-16 and Orion Pax both remember and take advantage of their first mishaps",
+      "score": 1475,
+      "comments": 35,
+      "engagement": 1580,
+      "days": 7,
+      "url": "https://www.reddit.com/r/MovieDetails/comments/1yb6o2r/in_transformers_one_2024_d16_and_orion_pax_both/"
+    },
+    {
+      "sub": "memes",
+      "title": "Love a good vine compilation",
+      "score": 972,
+      "comments": 54,
+      "engagement": 1134,
+      "days": 7,
+      "url": "https://www.reddit.com/r/memes/comments/1ybdwf4/love_a_good_vine_compilation/"
+    },
+    {
+      "sub": "horror",
+      "title": "Skeet Ulrich was ‘more hurt’ by Melissa Barrera’s firing than his Scream arc abruptly ending",
+      "score": 581,
+      "comments": 117,
+      "engagement": 932,
+      "days": 7,
+      "url": "https://www.reddit.com/r/horror/comments/1yb9wu0/skeet_ulrich_was_more_hurt_by_melissa_barreras/"
+    },
+    {
+      "sub": "DC_Cinematic",
+      "title": "Clayface’s final form is comic-accurate, and I absolutely love it. I hope we get to see him again in the DCU. Sadly, this isn't the sort of movies Jeremy's grandma likes so don't expect movies like this from DC ever again! 😔",
+      "score": 553,
+      "comments": 104,
+      "engagement": 865,
+      "days": 7,
+      "url": "https://www.reddit.com/r/DC_Cinematic/comments/1yba0io/clayfaces_final_form_is_comicaccurate_and_i/"
+    },
+    {
       "sub": "ActionMovies",
-      "title": "Predator return in talks",
-      "score": 777,
-      "comments": 121,
-      "engagement": 1140,
+      "title": "\"EQUILIBRIUM\" (2002) - I dismissed this as a \"Matrix\" clone when it first came out and didn't really like it but re-watched it recently and really enjoyed it. Strong cast and plot and some really cool action sequences that have held up pretty well. Any fans of this one?",
+      "score": 353,
+      "comments": 103,
+      "engagement": 662,
       "days": 7,
-      "url": "https://www.reddit.com/r/ActionMovies/comments/1y9139e/predator_return_in_talks/"
-    },
-    {
-      "sub": "television",
-      "title": "What hit TV show's entire cast didn't have successful followup careers?",
-      "score": 18,
-      "comments": 317,
-      "engagement": 969,
-      "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1yad737/what_hit_tv_shows_entire_cast_didnt_have/"
-    },
-    {
-      "sub": "television",
-      "title": "Bronson Reed was an active wrestler who died. Why is WWE ignoring it?",
-      "score": 99,
-      "comments": 143,
-      "engagement": 528,
-      "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1ya58at/bronson_reed_was_an_active_wrestler_who_died_why/"
-    },
-    {
-      "sub": "television",
-      "title": "Channel 4 drops broadcast of Huw Edwards documentary after backlash",
-      "score": 217,
-      "comments": 100,
-      "engagement": 517,
-      "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1yacpka/channel_4_drops_broadcast_of_huw_edwards/"
+      "url": "https://www.reddit.com/r/ActionMovies/comments/1yb1cnc/equilibrium_2002_i_dismissed_this_as_a_matrix/"
     },
     {
       "sub": "bollywoodmemes",
       "title": "Me watching Maatrubhumi 😭",
-      "score": 364,
-      "comments": 12,
-      "engagement": 400,
+      "score": 580,
+      "comments": 14,
+      "engagement": 622,
       "days": 7,
       "url": "https://www.reddit.com/r/bollywoodmemes/comments/1y9xzk5/me_watching_maatrubhumi/"
-    },
-    {
-      "sub": "horror",
-      "title": "Pouring one out for Sir Michael Caine’s horror run",
-      "score": 202,
-      "comments": 50,
-      "engagement": 352,
-      "days": 7,
-      "url": "https://www.reddit.com/r/horror/comments/1yaaw7b/pouring_one_out_for_sir_michael_caines_horror_run/"
     }
   ]
 }

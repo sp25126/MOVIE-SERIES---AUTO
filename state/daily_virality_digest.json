@@ -1,22 +1,168 @@
 {
-  "scan_time_utc": "2026-12-01T22:52:40Z",
+  "scan_time_utc": "2026-12-03T01:56:37Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Michael Caine",
-      "lead_genre": "drama_prestige",
-      "lead_score": 70.33,
+      "lead_winner": "Hawaii Five",
+      "lead_genre": "comedy_sitcom",
+      "lead_score": 90.0,
       "top_candidates": [
         {
-          "topic": "Michael Caine",
+          "topic": "Hawaii Five",
+          "genre": "comedy_sitcom",
+          "subcategory": "sitcom_viral_scene",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "funny scene edit shorts",
+          "score": 90.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
+          "sources": [
+            "JoBlo",
+            "Reddit-7d(r/television)",
+            "Variety"
+          ],
+          "headlines": [
+            "'Hawaii Five-0' Actor Chi McBride Dead at 65",
+            "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
+            "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+            "Chi McBride, the actor best known for Hawaii Five-0, Boston Public, & Pushing Daisies, has died at the age of 65"
+          ]
+        },
+        {
+          "topic": "Lines",
           "genre": "drama_prestige",
           "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "coldest edit shorts",
-          "score": 70.33,
+          "score": 80.88,
           "horizons": {
-            "3d": 74.2,
-            "7d": 68.8,
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 1260747,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Deadliest",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 80.88,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 1260747,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Comebacks",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 80.88,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 1260747,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Justified",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 80.88,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 1260747,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Hawaii Five-0",
+          "genre": "comedy_sitcom",
+          "subcategory": "sitcom_viral_scene",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "funny scene edit shorts",
+          "score": 74.62,
+          "horizons": {
+            "3d": 88.0,
+            "7d": 98.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
+          "sources": [
+            "Reddit-7d(r/television)",
+            "Variety"
+          ],
+          "headlines": [
+            "'Hawaii Five-0' Actor Chi McBride Dead at 65",
+            "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
+            "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65"
+          ]
+        },
+        {
+          "topic": "Boston Public",
+          "genre": "comedy_sitcom",
+          "subcategory": "cast_fandom_memes",
+          "recommended_format": "release_hype",
+          "query_suffix": "cast funny meme shorts",
+          "score": 69.86,
+          "horizons": {
+            "3d": 73.6,
+            "7d": 68.0,
             "30d": 0.0,
             "1y": 0.0
           },
@@ -24,36 +170,15 @@
           "yt_hits": 0,
           "reddit_hits": 1,
           "sources": [
-            "Reddit-7d(r/TrueFilm)",
-            "THR",
-            "The Guardian"
+            "JoBlo",
+            "Reddit-7d(r/television)",
+            "Variety"
           ],
           "headlines": [
-            "Michael Caine, 1933-2026",
-            "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
-            "Christopher Nolan Pens Tribute to Michael Caine, His “Lucky Charm”: “Not Once in 20 Years Did He Ever Ask for a Second Take”"
+            "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
+            "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+            "Chi McBride, the actor best known for Hawaii Five-0, Boston Public, & Pushing Daisies, has died at the age of 65"
           ]
-        },
-        {
-          "topic": "VAATHI RAID",
-          "genre": "world_indian_cinema",
-          "subcategory": "indian_cinema_mass_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "mass edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 632488,
-          "yt_hits": 3,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Week"
-          ],
-          "headlines": []
         },
         {
           "topic": "Battleship",
@@ -68,7 +193,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 138600023,
+          "yt_views": 138628799,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -77,168 +202,46 @@
           "headlines": []
         },
         {
-          "topic": "Poster",
+          "topic": "Cinematic",
+          "genre": "fantasy_mythology",
+          "subcategory": "mythology_epic_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "epic edit shorts",
+          "score": 67.95,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 93.2,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 1768596,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "VAATHI RAID",
           "genre": "world_indian_cinema",
           "subcategory": "indian_cinema_mass_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "mass edit shorts",
-          "score": 63.68,
+          "score": 65.81,
           "horizons": {
-            "3d": 72.0,
-            "7d": 66.0,
-            "30d": 25.4,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 2,
-          "sources": [
-            "Reddit-30d(r/KDRAMA)",
-            "Reddit-7d(r/KDRAMA)",
-            "StarWars.com"
-          ],
-          "headlines": [
-            "MBC 'On Your Ground' Teaser Poster [Premieres December 25]",
-            "Star Wars: Starfighter Teaser Trailer and Poster Art"
-          ]
-        },
-        {
-          "topic": "Lines",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 56.63,
-          "horizons": {
-            "3d": 75.0,
-            "7d": 52.5,
-            "30d": 54.4,
-            "1y": 0.0
-          },
-          "yt_views": 839766,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Deadliest",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 56.63,
-          "horizons": {
-            "3d": 75.0,
-            "7d": 52.5,
-            "30d": 54.4,
-            "1y": 0.0
-          },
-          "yt_views": 839766,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Comebacks",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 56.63,
-          "horizons": {
-            "3d": 75.0,
-            "7d": 52.5,
-            "30d": 54.4,
-            "1y": 0.0
-          },
-          "yt_views": 839766,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Justified",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 56.63,
-          "horizons": {
-            "3d": 75.0,
-            "7d": 52.5,
-            "30d": 54.4,
-            "1y": 0.0
-          },
-          "yt_views": 839766,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Month",
-            "YT-Today"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Dies",
-          "genre": "comedy_sitcom",
-          "subcategory": "cast_fandom_memes",
-          "recommended_format": "release_hype",
-          "query_suffix": "cast funny meme shorts",
-          "score": 54.76,
-          "horizons": {
-            "3d": 62.4,
-            "7d": 66.0,
+            "3d": 89.5,
+            "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 1,
+          "yt_views": 539665,
+          "yt_hits": 2,
+          "reddit_hits": 0,
           "sources": [
-            "Reddit-7d(r/television)",
-            "THR"
+            "YT-Week"
           ],
-          "headlines": [
-            "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.",
-            "Michael Caine, British Star in a Class All His Own, Dies at 93"
-          ]
-        },
-        {
-          "topic": "Denis Villeneuve",
-          "genre": "superhero_scifi",
-          "subcategory": "scifi_release_hype",
-          "recommended_format": "release_hype",
-          "query_suffix": "trailer edit shorts",
-          "score": 48.17,
-          "horizons": {
-            "3d": 53.9,
-            "7d": 55.4,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 1,
-          "sources": [
-            "JoBlo",
-            "Reddit-7d(r/scifi)"
-          ],
-          "headlines": [
-            "Update on Rendezvous with Rama adaptation by Denis Villeneuve \"It is something we are excited to bring to the big screen sooner than later\"",
-            "Denis Villeneuve says he won’t “change the DNA of James Bond”"
-          ]
+          "headlines": []
         }
       ],
       "top_yt_today": [
@@ -248,7 +251,7 @@
           "genre_hint": "horror_mystery",
           "title": "Ignore It - Short Horror Film ( Award Winning )",
           "channel": "Grimoire Horror",
-          "views": 13827096,
+          "views": 13841799,
           "duration": 394.0,
           "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
         },
@@ -258,7 +261,7 @@
           "genre_hint": "horror_mystery",
           "title": "Elf recut as a Thriller - Trailer Mix",
           "channel": "CineFix",
-          "views": 9531670,
+          "views": 9532136,
           "duration": 135.0,
           "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
         },
@@ -268,29 +271,29 @@
           "genre_hint": "horror_mystery",
           "title": "The Changing Room - Short Horror Film",
           "channel": "Grimoire Horror",
-          "views": 5741051,
+          "views": 5742719,
           "duration": 266.0,
           "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
         },
         {
-          "id": "hIbcd_Fncvw",
+          "id": "Jxq13WJxLDY",
           "window": "today",
-          "genre_hint": "comedy_sitcom",
-          "title": "the office try not to laugh challenge | Comedy Bites",
-          "channel": "Comedy Bites",
-          "views": 5692756,
-          "duration": 501.0,
-          "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+          "genre_hint": "horror_mystery",
+          "title": "Hungry | Short Horror Film",
+          "channel": "ACMofficial",
+          "views": 4223677,
+          "duration": 275.0,
+          "url": "https://www.youtube.com/watch?v=Jxq13WJxLDY"
         },
         {
-          "id": "L7wCy1IOwOw",
+          "id": "hXfsIu032lQ",
           "window": "today",
-          "genre_hint": "comedy_sitcom",
-          "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
-          "channel": "Comedy Bites",
-          "views": 3399561,
-          "duration": 588.0,
-          "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
+          "genre_hint": "action_thriller",
+          "title": "Evil Ryu Vs Akuma (2026) Final Fight Scene | Street Fighter Movie Clip 4K",
+          "channel": "MovieGasm‍․com",
+          "views": 3224608,
+          "duration": 558.0,
+          "url": "https://www.youtube.com/watch?v=hXfsIu032lQ"
         }
       ],
       "top_yt_week": [
@@ -300,7 +303,7 @@
           "genre_hint": "war_historical",
           "title": "Battleship | The Final Battle in 4K HDR",
           "channel": "Universal Pictures",
-          "views": 111337634,
+          "views": 111364935,
           "duration": 620.0,
           "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
         },
@@ -310,7 +313,7 @@
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28634095,
+          "views": 28636825,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
@@ -320,7 +323,7 @@
           "genre_hint": "war_historical",
           "title": "The Art Of War (Final Battle) | Battleship | All Action",
           "channel": "All Action",
-          "views": 27262389,
+          "views": 27263864,
           "duration": 309.0,
           "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
         },
@@ -330,49 +333,29 @@
           "genre_hint": "crime_mafia",
           "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
           "channel": "Insider",
-          "views": 16261103,
+          "views": 16262249,
           "duration": 503.0,
           "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         },
         {
-          "id": "f1yWSePMqsk",
+          "id": "QW2Qt9-c71o",
           "window": "week",
-          "genre_hint": "sports_underdog",
-          "title": "Al Pacino best speech - Any Given Sunday - 1080p HD",
-          "channel": "Fight Back",
-          "views": 7315036,
-          "duration": 271.0,
-          "url": "https://www.youtube.com/watch?v=f1yWSePMqsk"
+          "genre_hint": "war_historical",
+          "title": "Baahubali: The Beginning | Movie Best Scene 20 | Telugu Movie | Prabhas | Rana | Anushka | Star Maa",
+          "channel": "Star Maa",
+          "views": 6068194,
+          "duration": 355.0,
+          "url": "https://www.youtube.com/watch?v=QW2Qt9-c71o"
         }
       ],
       "top_yt_month": [
-        {
-          "id": "y7dKQSYfokU",
-          "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "BLUEY - TRY NOT TO LAUGH😂[YTP] COMEDY CHAOS",
-          "channel": "PAW YTP",
-          "views": 6671284,
-          "duration": 848.0,
-          "url": "https://www.youtube.com/watch?v=y7dKQSYfokU"
-        },
-        {
-          "id": "zAjJYkUnTEs",
-          "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-          "channel": "Breaking Bad & Beyond",
-          "views": 1848180,
-          "duration": 132.0,
-          "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
-        },
         {
           "id": "FpD9YReYJZQ",
           "window": "month",
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1542930,
+          "views": 1555545,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -382,7 +365,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "Bloopers & Outtakes | Minimum Wage",
           "channel": "American High",
-          "views": 694403,
+          "views": 702193,
           "duration": 521.0,
           "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
         },
@@ -392,46 +375,66 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 419882,
+          "views": 420250,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
+        },
+        {
+          "id": "yZcLZQrB_hI",
+          "window": "month",
+          "genre_hint": "horror_mystery",
+          "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
+          "channel": "AB Toon Tv",
+          "views": 282567,
+          "duration": 491.0,
+          "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
+        },
+        {
+          "id": "x3Nu_6ecS90",
+          "window": "month",
+          "genre_hint": "superhero_scifi",
+          "title": "watch this before doomsday..",
+          "channel": "Nixx",
+          "views": 277518,
+          "duration": 278.0,
+          "url": "https://www.youtube.com/watch?v=x3Nu_6ecS90"
         }
       ],
       "genre_leaderboard": [
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1804.3,
-          "top_topic": "Extraction",
-          "count": 110
-        },
-        {
-          "genre": "drama_prestige",
-          "label": "Prestige Drama & Biopics",
-          "total_score": 820.4,
-          "top_topic": "Michael Caine",
-          "count": 28
+          "total_score": 1608.8,
+          "top_topic": "Evil Ryu Vs Akuma",
+          "count": 90
         },
         {
           "genre": "superhero_scifi",
           "label": "Superhero & Sci-Fi",
-          "total_score": 799.9,
-          "top_topic": "Denis Villeneuve",
-          "count": 40
+          "total_score": 983.3,
+          "top_topic": "Avengers Doomsday",
+          "count": 46
         },
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 796.3,
+          "total_score": 697.4,
           "top_topic": "VAATHI RAID",
-          "count": 35
+          "count": 32
         },
         {
-          "genre": "comedy_sitcom",
-          "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 554.9,
-          "top_topic": "Dies",
-          "count": 24
+          "genre": "drama_prestige",
+          "label": "Prestige Drama & Biopics",
+          "total_score": 618.3,
+          "top_topic": "Lines",
+          "count": 20
+        },
+        {
+          "genre": "animated_cinema",
+          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+          "total_score": 588.6,
+          "top_topic": "Michael Caine",
+          "count": 18
         },
         {
           "genre": "crime_mafia",
@@ -441,117 +444,125 @@
           "count": 13
         },
         {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 369.3,
-          "top_topic": "Kingdom",
+          "genre": "sports_underdog",
+          "label": "Sports Movies, Boxing, Racing & Comebacks",
+          "total_score": 411.7,
+          "top_topic": "Anger",
           "count": 16
         },
         {
-          "genre": "animated_cinema",
-          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 362.6,
-          "top_topic": "Kung Fu Panda",
-          "count": 11
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 408.2,
+          "top_topic": "Cinematic",
+          "count": 15
         },
         {
-          "genre": "horror_mystery",
-          "label": "Horror & Psychological Mystery",
-          "total_score": 344.0,
-          "top_topic": "Changing",
+          "genre": "comedy_sitcom",
+          "label": "Comedy, Sitcoms & Cast Memes",
+          "total_score": 375.6,
+          "top_topic": "Hawaii Five",
           "count": 13
-        },
-        {
-          "genre": "sports_underdog",
-          "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 338.0,
-          "top_topic": "Al Pacino",
-          "count": 10
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 223.0,
+          "total_score": 343.4,
           "top_topic": "Battleship",
-          "count": 5
+          "count": 9
+        },
+        {
+          "genre": "horror_mystery",
+          "label": "Horror & Psychological Mystery",
+          "total_score": 322.7,
+          "top_topic": "Changing",
+          "count": 12
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 120.0,
-          "top_topic": "Tender Loving Care",
-          "count": 8
+          "total_score": 30.0,
+          "top_topic": "Frank Marshall Remembers Mike",
+          "count": 2
         }
       ]
     },
     "tv_series": {
       "status": "success",
-      "lead_winner": "My Demon Ep 6",
-      "lead_views": 12492561,
+      "lead_winner": "Suits",
+      "lead_views": 8102409,
       "top_candidates": [
         {
-          "series_name": "My Demon Ep 6",
-          "total_views": 12492561,
-          "clip_count": 1,
-          "top_clip_title": "A demon catches her right when she's about to fall off a building | My Demon Ep 6 | Netflix [ENG]",
-          "top_clip_url": "https://www.youtube.com/watch?v=b9sxqeGXDHA",
-          "max_views": 12492561
-        },
-        {
           "series_name": "Suits",
-          "total_views": 7943683,
-          "clip_count": 2,
+          "total_views": 8102409,
+          "clip_count": 3,
           "top_clip_title": "Mike Ross' Badass Moments | Suits",
           "top_clip_url": "https://www.youtube.com/watch?v=ayF0xMAdkOw",
-          "max_views": 4227434
+          "max_views": 4229511,
+          "virality_score": 87.09
         },
         {
-          "series_name": "Breaking BadEdit- (Money Trees",
-          "total_views": 6148979,
-          "clip_count": 1,
-          "top_clip_title": "[4K] Breaking Bad「Edit」- (Money Trees)",
-          "top_clip_url": "https://www.youtube.com/watch?v=3jqt7MxifiU",
-          "max_views": 6148979
+          "series_name": "Rockstar",
+          "total_views": 16214060,
+          "clip_count": 2,
+          "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+          "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+          "max_views": 8107030,
+          "virality_score": 84.1
         },
         {
-          "series_name": "niccolò (baby",
-          "total_views": 6115770,
+          "series_name": "Boys attitude",
+          "total_views": 8107030,
           "clip_count": 1,
-          "top_clip_title": "niccolò (baby) | swim",
-          "top_clip_url": "https://www.youtube.com/watch?v=s72LV_J_OiE",
-          "max_views": 6115770
+          "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+          "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+          "max_views": 8107030,
+          "virality_score": 75.09
         },
         {
-          "series_name": "swim",
-          "total_views": 6115770,
+          "series_name": "Skam Norway",
+          "total_views": 8107030,
           "clip_count": 1,
-          "top_clip_title": "niccolò (baby) | swim",
-          "top_clip_url": "https://www.youtube.com/watch?v=s72LV_J_OiE",
-          "max_views": 6115770
+          "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+          "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+          "max_views": 8107030,
+          "virality_score": 75.09
         },
         {
-          "series_name": "Timeless",
-          "total_views": 1905244,
+          "series_name": "Chris",
+          "total_views": 8107030,
           "clip_count": 1,
-          "top_clip_title": "Timeless | Squid Game Season 2 [Edit] 4K",
-          "top_clip_url": "https://www.youtube.com/watch?v=2rsf0_hmfGU",
-          "max_views": 1905244
+          "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+          "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+          "max_views": 8107030,
+          "virality_score": 75.09
         },
         {
-          "series_name": "Squid Game",
-          "total_views": 1905244,
+          "series_name": "William",
+          "total_views": 8107030,
           "clip_count": 1,
-          "top_clip_title": "Timeless | Squid Game Season 2 [Edit] 4K",
-          "top_clip_url": "https://www.youtube.com/watch?v=2rsf0_hmfGU",
-          "max_views": 1905244
+          "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+          "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+          "max_views": 8107030,
+          "virality_score": 75.09
         },
         {
-          "series_name": "Cornered",
-          "total_views": 1837560,
+          "series_name": "Yousef",
+          "total_views": 8107030,
           "clip_count": 1,
-          "top_clip_title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-          "top_clip_url": "https://www.youtube.com/watch?v=zAjJYkUnTEs",
-          "max_views": 1837560
+          "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+          "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+          "max_views": 8107030,
+          "virality_score": 75.09
+        },
+        {
+          "series_name": "Jonas",
+          "total_views": 8107030,
+          "clip_count": 1,
+          "top_clip_title": "Rockstar | Boys attitude | Skam Norway | Chris |William | Yousef | Jonas | Rockstar",
+          "top_clip_url": "https://www.youtube.com/watch?v=s6J7HjA5nUU",
+          "max_views": 8107030,
+          "virality_score": 75.09
         }
       ]
     },
@@ -563,201 +574,15 @@
       "pillar_locked": true
     },
     "song_trends": {
-      "status": "success",
-      "lead_winner": "Breathe",
-      "lead_views": 507948,
-      "top_candidates": [
-        {
-          "song_name": "Breathe",
-          "banner_title": "RANKING THE BEST BREATHE TREND EDITS",
-          "total_views": 507948,
-          "virality_score": 104.26,
-          "edits": [
-            {
-              "id": "ig_CMpUbBspmfY",
-              "platform": "instagram",
-              "title": "Breathe trend edit shorts edit Instagram Edit",
-              "creator": "Instagram Creator",
-              "views": 20000,
-              "duration": 18.0,
-              "url": "https://www.instagram.com/reel/CMpUbBspmfY/"
-            },
-            {
-              "id": "tt_7461938023077317921",
-              "platform": "tiktok",
-              "title": "When I Breathe You Breathe Dance Trend Explained | TikTok",
-              "creator": "@rosie_rgm (TikTok)",
-              "views": 25000,
-              "duration": 20.0,
-              "url": "https://www.tiktok.com/@rosie_rgm/video/7461938023077317921"
-            },
-            {
-              "id": "yt_hv-UKNkrdww",
-              "platform": "youtube",
-              "title": "BREATHE | GL2 | Animation",
-              "creator": "@YUNO",
-              "views": 462948,
-              "duration": 46.0,
-              "url": "https://www.youtube.com/watch?v=hv-UKNkrdww"
-            }
-          ]
-        },
-        {
-          "song_name": "goosebumps",
-          "banner_title": "RANKING THE BEST GOOSEBUMPS TREND EDITS",
-          "total_views": 215359,
-          "virality_score": 82.57,
-          "edits": [
-            {
-              "id": "yt_LRTKpEEM-7s",
-              "platform": "youtube",
-              "title": "G O O S E B U M P S 🙌 - Trend By Tr Raja❣️",
-              "creator": "@TECHNICALRAJA",
-              "views": 205028,
-              "duration": 13.0,
-              "url": "https://www.youtube.com/watch?v=LRTKpEEM-7s"
-            },
-            {
-              "id": "yt_RM0oUMyzSH8",
-              "platform": "youtube",
-              "title": "Dexter Morgan | Goosebumps | EDIT | Dexter Morgan Is Alive | Literally Me | HD60FPS",
-              "creator": "@Mygoat",
-              "views": 10331,
-              "duration": 55.0,
-              "url": "https://www.youtube.com/watch?v=RM0oUMyzSH8"
-            }
-          ]
-        },
-        {
-          "song_name": "get naked",
-          "banner_title": "RANKING THE BEST GET NAKED TREND EDITS",
-          "total_views": 70000,
-          "virality_score": 81.09,
-          "edits": [
-            {
-              "id": "ig_C3oCSW2vzaB",
-              "platform": "instagram",
-              "title": "get naked trend edit shorts edit Instagram Edit",
-              "creator": "Instagram Creator",
-              "views": 20000,
-              "duration": 18.0,
-              "url": "https://www.instagram.com/reel/C3oCSW2vzaB/"
-            },
-            {
-              "id": "tt_7131298856586775810",
-              "platform": "tiktok",
-              "title": "Get naked😁 | TikTok",
-              "creator": "@evamillersha (TikTok)",
-              "views": 25000,
-              "duration": 20.0,
-              "url": "https://www.tiktok.com/@evamillersha/video/7131298856586775810"
-            },
-            {
-              "id": "tt_7394870999767928096",
-              "platform": "tiktok",
-              "title": "Devon Lee Naked Cobra Kai - Season 6 Edit | TikTok",
-              "creator": "@lockinfilms (TikTok)",
-              "views": 25000,
-              "duration": 20.0,
-              "url": "https://www.tiktok.com/@lockinfilms/video/7394870999767928096"
-            }
-          ]
-        },
-        {
-          "song_name": "XTC",
-          "banner_title": "RANKING THE BEST XTC TREND EDITS",
-          "total_views": 46683,
-          "virality_score": 78.72,
-          "edits": [
-            {
-              "id": "ig_DCEmV05virG",
-              "platform": "instagram",
-              "title": "XTC trend edit shorts edit Instagram Edit",
-              "creator": "Instagram Creator",
-              "views": 20000,
-              "duration": 18.0,
-              "url": "https://www.instagram.com/reel/DCEmV05virG/"
-            },
-            {
-              "id": "yt_yyObAcJE02A",
-              "platform": "youtube",
-              "title": "my little fantasy (feels like XTC)",
-              "creator": "@windowsMLG",
-              "views": 6683,
-              "duration": 47.0,
-              "url": "https://www.youtube.com/watch?v=yyObAcJE02A"
-            },
-            {
-              "id": "ig_Db4JiLip3XI",
-              "platform": "instagram",
-              "title": "XTC trend edit shorts edit Instagram Edit",
-              "creator": "Instagram Creator",
-              "views": 20000,
-              "duration": 18.0,
-              "url": "https://www.instagram.com/reel/Db4JiLip3XI/"
-            }
-          ]
-        },
-        {
-          "song_name": "wine pon you",
-          "banner_title": "RANKING THE BEST WINE PON YOU TREND EDITS",
-          "total_views": 122378,
-          "virality_score": 78.13,
-          "edits": [
-            {
-              "id": "yt_SkO0bDLUA-4",
-              "platform": "youtube",
-              "title": "Neymar jr X Wine Pon You .............(MUST WATCH)",
-              "creator": "@rayancapcut",
-              "views": 84457,
-              "duration": 17.0,
-              "url": "https://www.youtube.com/watch?v=SkO0bDLUA-4"
-            },
-            {
-              "id": "yt_25mXF7l4ctY",
-              "platform": "youtube",
-              "title": "Wine Pon You - Audio Edit",
-              "creator": "@swqsuga",
-              "views": 25390,
-              "duration": 19.0,
-              "url": "https://www.youtube.com/watch?v=25mXF7l4ctY"
-            },
-            {
-              "id": "yt_ahPA1Z6gGxo",
-              "platform": "youtube",
-              "title": "neymar - doja cat wine pon you edit - sanyprod",
-              "creator": "@versatil",
-              "views": 12531,
-              "duration": 18.0,
-              "url": "https://www.youtube.com/watch?v=ahPA1Z6gGxo"
-            }
-          ]
-        },
-        {
-          "song_name": "gimmie more",
-          "banner_title": "RANKING THE BEST GIMMIE MORE TREND EDITS",
-          "total_views": 25000,
-          "virality_score": 68.17,
-          "edits": [
-            {
-              "id": "tt_6819185759522688261",
-              "platform": "tiktok",
-              "title": "#greenscreenvideo i made a remix to britney spears gimmie more... it k... | gimme more rem",
-              "creator": "@slayyyter (TikTok)",
-              "views": 25000,
-              "duration": 20.0,
-              "url": "https://www.tiktok.com/@slayyyter/video/6819185759522688261"
-            }
-          ]
-        }
-      ]
+      "status": "error",
+      "error": "[Song Radar] Zero trending songs discovered from live social probes."
     }
   },
   "summary": {
-    "cinema_leader": "Michael Caine",
-    "tv_series_leader": "My Demon Ep 6",
+    "cinema_leader": "Hawaii Five",
+    "tv_series_leader": "Suits",
     "mentalist_episode": 10,
-    "song_trend_leader": "Breathe"
+    "song_trend_leader": "N/A"
   },
   "llm_brain": {
     "breaking_event_detected": true,
