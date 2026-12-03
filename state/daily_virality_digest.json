@@ -1,40 +1,12 @@
 {
-  "scan_time_utc": "2026-12-03T01:56:37Z",
+  "scan_time_utc": "2026-12-03T03:59:57Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Hawaii Five",
-      "lead_genre": "comedy_sitcom",
-      "lead_score": 90.0,
+      "lead_winner": "Lines",
+      "lead_genre": "drama_prestige",
+      "lead_score": 80.88,
       "top_candidates": [
-        {
-          "topic": "Hawaii Five",
-          "genre": "comedy_sitcom",
-          "subcategory": "sitcom_viral_scene",
-          "recommended_format": "scene_commentary",
-          "query_suffix": "funny scene edit shorts",
-          "score": 90.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 2,
-          "sources": [
-            "JoBlo",
-            "Reddit-7d(r/television)",
-            "Variety"
-          ],
-          "headlines": [
-            "'Hawaii Five-0' Actor Chi McBride Dead at 65",
-            "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
-            "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
-            "Chi McBride, the actor best known for Hawaii Five-0, Boston Public, & Pushing Daisies, has died at the age of 65"
-          ]
-        },
         {
           "topic": "Lines",
           "genre": "drama_prestige",
@@ -48,7 +20,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1260747,
+          "yt_views": 1260868,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -71,7 +43,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1260747,
+          "yt_views": 1260868,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -94,7 +66,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1260747,
+          "yt_views": 1260868,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -117,7 +89,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1260747,
+          "yt_views": 1260868,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -128,15 +100,15 @@
           "headlines": []
         },
         {
-          "topic": "Hawaii Five-0",
-          "genre": "comedy_sitcom",
-          "subcategory": "sitcom_viral_scene",
+          "topic": "Violent Night",
+          "genre": "action_thriller",
+          "subcategory": "thriller_plot_twist_commentary",
           "recommended_format": "scene_commentary",
-          "query_suffix": "funny scene edit shorts",
-          "score": 74.62,
+          "query_suffix": "best scene shorts",
+          "score": 64.29,
           "horizons": {
-            "3d": 88.0,
-            "7d": 98.0,
+            "3d": 74.7,
+            "7d": 81.4,
             "30d": 0.0,
             "1y": 0.0
           },
@@ -144,25 +116,49 @@
           "yt_hits": 0,
           "reddit_hits": 2,
           "sources": [
-            "Reddit-7d(r/television)",
-            "Variety"
+            "JoBlo",
+            "Reddit-7d(r/boxoffice)"
           ],
           "headlines": [
-            "'Hawaii Five-0' Actor Chi McBride Dead at 65",
-            "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
-            "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65"
+            "Box Office: ‘Violent Night 2’ Targets $10-12 Million Debut, ‘Hunger Games: Sunrise on the Reaping’ to Rule Again with $25 Million",
+            "Per Variety, 'Violent Night 2' cost $25M.",
+            "Violent Night 2 Early Reactions Praise David Harbour and Kristen Bell for “Blood-Soaked Christmas Fun”"
           ]
         },
         {
-          "topic": "Boston Public",
-          "genre": "comedy_sitcom",
-          "subcategory": "cast_fandom_memes",
-          "recommended_format": "release_hype",
-          "query_suffix": "cast funny meme shorts",
-          "score": 69.86,
+          "topic": "Rocky",
+          "genre": "sports_underdog",
+          "subcategory": "sports_comeback_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "comeback edit shorts",
+          "score": 64.0,
           "horizons": {
-            "3d": 73.6,
-            "7d": 68.0,
+            "3d": 72.8,
+            "7d": 83.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 8491911,
+          "yt_hits": 1,
+          "reddit_hits": 0,
+          "sources": [
+            "JoBlo",
+            "YT-Week"
+          ],
+          "headlines": [
+            "Rocky vs. Rocky: Sylvester Stallone to chat with Anthony Ippolito for Variety’s Actors on Actors"
+          ]
+        },
+        {
+          "topic": "Avengers Doomsday",
+          "genre": "superhero_scifi",
+          "subcategory": "scifi_release_hype",
+          "recommended_format": "release_hype",
+          "query_suffix": "trailer edit shorts",
+          "score": 60.14,
+          "horizons": {
+            "3d": 74.0,
+            "7d": 68.5,
             "30d": 0.0,
             "1y": 0.0
           },
@@ -170,78 +166,91 @@
           "yt_hits": 0,
           "reddit_hits": 1,
           "sources": [
-            "JoBlo",
-            "Reddit-7d(r/television)",
-            "Variety"
+            "Deadline",
+            "Reddit-7d(r/boxoffice)"
           ],
           "headlines": [
-            "Chi McBride Dead: 'Hawaii Five-0', 'Boston Public' Actor Was 65",
-            "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
-            "Chi McBride, the actor best known for Hawaii Five-0, Boston Public, & Pushing Daisies, has died at the age of 65"
+            "In the Philippines, Avengers Doomsday has sold an estimated 7 times more than Brand New Day at the same point in time(and more than BND’s final pre-sales)",
+            "Pedro Pascal On Mastering The Cello In ‘Behemoth!’, The Fantastic Secrets Of ‘Avengers: Doomsday’, And Replacing Joaquin Phoenix In The Provocative Todd Haynes Film ‘De Noche’ – The Actor’s Side",
+            "Owen Wilson Set To Reprise Mobius Role From ‘Loki’ In ‘Avengers: Doomsday’"
           ]
         },
         {
-          "topic": "Battleship",
-          "genre": "war_historical",
-          "subcategory": "war_epic_battle_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "battle scene edit shorts",
-          "score": 69.0,
+          "topic": "Michael Caine",
+          "genre": "animated_cinema",
+          "subcategory": "animated_upcoming_hype",
+          "recommended_format": "release_hype",
+          "query_suffix": "trailer edit shorts",
+          "score": 54.76,
           "horizons": {
-            "3d": 97.5,
-            "7d": 100.0,
+            "3d": 62.4,
+            "7d": 66.0,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 138628799,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 1,
           "sources": [
-            "YT-Week"
+            "Reddit-7d(r/MovieDetails)",
+            "The Guardian"
           ],
-          "headlines": []
+          "headlines": [
+            "In The Muppets Christmas Carol (1992), Ebenezer Scrooge walks past a shot called “Micklewhite’s”. This is Scrooge actor Michael Caine’s original surname",
+            "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand"
+          ]
         },
         {
-          "topic": "Cinematic",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 67.95,
+          "topic": "Looking",
+          "genre": "superhero_scifi",
+          "subcategory": "superhero_spoiler_commentary",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "scene edit shorts",
+          "score": 52.42,
           "horizons": {
-            "3d": 100.0,
-            "7d": 93.2,
-            "30d": 0.0,
+            "3d": 60.0,
+            "7d": 75.0,
+            "30d": 29.5,
             "1y": 0.0
           },
-          "yt_views": 1768596,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 3,
           "sources": [
-            "YT-Today"
+            "Reddit-30d(r/Fantasy)",
+            "Reddit-7d(r/Fantasy)",
+            "Reddit-7d(r/scifi)"
           ],
-          "headlines": []
+          "headlines": [
+            "Looking for more series like: Star Trek: DS9, BSG (reboot), The Expanse",
+            "Looking for deeply character-driven fantasy that will stay with me like Robin Hobb’s books did"
+          ]
         },
         {
-          "topic": "VAATHI RAID",
-          "genre": "world_indian_cinema",
-          "subcategory": "indian_cinema_mass_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "mass edit shorts",
-          "score": 65.81,
+          "topic": "Christmas",
+          "genre": "action_thriller",
+          "subcategory": "thriller_plot_twist_commentary",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "best scene shorts",
+          "score": 50.01,
           "horizons": {
-            "3d": 89.5,
-            "7d": 100.0,
-            "30d": 0.0,
+            "3d": 49.4,
+            "7d": 49.7,
+            "30d": 26.8,
             "1y": 0.0
           },
-          "yt_views": 539665,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
           "sources": [
-            "YT-Week"
+            "News12 | Westchester",
+            "Reddit-30d(r/ActionMovies)",
+            "Reddit-7d(r/ActionMovies)"
           ],
-          "headlines": []
+          "headlines": [
+            "I Come In Peace is a Christmas movie",
+            "Drivers face Rye traffic delays as Christmas movie sequel films across city. What you need to know."
+          ]
         }
       ],
       "top_yt_today": [
@@ -251,7 +260,7 @@
           "genre_hint": "horror_mystery",
           "title": "Ignore It - Short Horror Film ( Award Winning )",
           "channel": "Grimoire Horror",
-          "views": 13841799,
+          "views": 13842468,
           "duration": 394.0,
           "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
         },
@@ -261,19 +270,9 @@
           "genre_hint": "horror_mystery",
           "title": "Elf recut as a Thriller - Trailer Mix",
           "channel": "CineFix",
-          "views": 9532136,
+          "views": 9532200,
           "duration": 135.0,
           "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
-        },
-        {
-          "id": "SdS15vKWsHo",
-          "window": "today",
-          "genre_hint": "horror_mystery",
-          "title": "The Changing Room - Short Horror Film",
-          "channel": "Grimoire Horror",
-          "views": 5742719,
-          "duration": 266.0,
-          "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
         },
         {
           "id": "Jxq13WJxLDY",
@@ -281,7 +280,7 @@
           "genre_hint": "horror_mystery",
           "title": "Hungry | Short Horror Film",
           "channel": "ACMofficial",
-          "views": 4223677,
+          "views": 4223798,
           "duration": 275.0,
           "url": "https://www.youtube.com/watch?v=Jxq13WJxLDY"
         },
@@ -291,29 +290,29 @@
           "genre_hint": "action_thriller",
           "title": "Evil Ryu Vs Akuma (2026) Final Fight Scene | Street Fighter Movie Clip 4K",
           "channel": "MovieGasm‍․com",
-          "views": 3224608,
+          "views": 3235642,
           "duration": 558.0,
           "url": "https://www.youtube.com/watch?v=hXfsIu032lQ"
+        },
+        {
+          "id": "Gm7fYVXxu5o",
+          "window": "today",
+          "genre_hint": "action_thriller",
+          "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
+          "channel": "Rotten Tomatoes Coming Soon",
+          "views": 3212814,
+          "duration": 38.0,
+          "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
         }
       ],
       "top_yt_week": [
-        {
-          "id": "nCqDdsZY7RA",
-          "window": "week",
-          "genre_hint": "war_historical",
-          "title": "Battleship | The Final Battle in 4K HDR",
-          "channel": "Universal Pictures",
-          "views": 111364935,
-          "duration": 620.0,
-          "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
-        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28636825,
+          "views": 28636939,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
@@ -323,7 +322,7 @@
           "genre_hint": "war_historical",
           "title": "The Art Of War (Final Battle) | Battleship | All Action",
           "channel": "All Action",
-          "views": 27263864,
+          "views": 27263883,
           "duration": 309.0,
           "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
         },
@@ -333,19 +332,29 @@
           "genre_hint": "crime_mafia",
           "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
           "channel": "Insider",
-          "views": 16262249,
+          "views": 16262435,
           "duration": 503.0,
           "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         },
         {
-          "id": "QW2Qt9-c71o",
+          "id": "E8ceh5Nx8YA",
           "window": "week",
           "genre_hint": "war_historical",
-          "title": "Baahubali: The Beginning | Movie Best Scene 20 | Telugu Movie | Prabhas | Rana | Anushka | Star Maa",
-          "channel": "Star Maa",
-          "views": 6068194,
-          "duration": 355.0,
-          "url": "https://www.youtube.com/watch?v=QW2Qt9-c71o"
+          "title": "The Last Stand",
+          "channel": "Nelli",
+          "views": 12382513,
+          "duration": 86.0,
+          "url": "https://www.youtube.com/watch?v=E8ceh5Nx8YA"
+        },
+        {
+          "id": "_YYmfM2TfUA",
+          "window": "week",
+          "genre_hint": "sports_underdog",
+          "title": "Rocky (8/10) Movie CLIP - Training Montage (1976) HD",
+          "channel": "Movieclips",
+          "views": 8491911,
+          "duration": 194.0,
+          "url": "https://www.youtube.com/watch?v=_YYmfM2TfUA"
         }
       ],
       "top_yt_month": [
@@ -355,7 +364,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1555545,
+          "views": 1556412,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -365,7 +374,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "Bloopers & Outtakes | Minimum Wage",
           "channel": "American High",
-          "views": 702193,
+          "views": 702811,
           "duration": 521.0,
           "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
         },
@@ -375,7 +384,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 420250,
+          "views": 420297,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         },
@@ -385,7 +394,7 @@
           "genre_hint": "horror_mystery",
           "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
           "channel": "AB Toon Tv",
-          "views": 282567,
+          "views": 282962,
           "duration": 491.0,
           "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
         },
@@ -395,7 +404,7 @@
           "genre_hint": "superhero_scifi",
           "title": "watch this before doomsday..",
           "channel": "Nixx",
-          "views": 277518,
+          "views": 278370,
           "duration": 278.0,
           "url": "https://www.youtube.com/watch?v=x3Nu_6ecS90"
         }
@@ -404,79 +413,79 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1608.8,
-          "top_topic": "Evil Ryu Vs Akuma",
-          "count": 90
+          "total_score": 2014.2,
+          "top_topic": "Violent Night",
+          "count": 92
         },
         {
           "genre": "superhero_scifi",
           "label": "Superhero & Sci-Fi",
-          "total_score": 983.3,
+          "total_score": 897.5,
           "top_topic": "Avengers Doomsday",
-          "count": 46
-        },
-        {
-          "genre": "world_indian_cinema",
-          "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 697.4,
-          "top_topic": "VAATHI RAID",
-          "count": 32
-        },
-        {
-          "genre": "drama_prestige",
-          "label": "Prestige Drama & Biopics",
-          "total_score": 618.3,
-          "top_topic": "Lines",
-          "count": 20
+          "count": 40
         },
         {
           "genre": "animated_cinema",
           "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 588.6,
+          "total_score": 608.6,
           "top_topic": "Michael Caine",
-          "count": 18
+          "count": 19
         },
         {
           "genre": "crime_mafia",
           "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 490.2,
+          "total_score": 525.2,
           "top_topic": "Mob Boss Rates",
-          "count": 13
+          "count": 14
+        },
+        {
+          "genre": "drama_prestige",
+          "label": "Prestige Drama & Biopics",
+          "total_score": 413.6,
+          "top_topic": "Lines",
+          "count": 10
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 411.7,
-          "top_topic": "Anger",
-          "count": 16
+          "total_score": 346.9,
+          "top_topic": "Rocky",
+          "count": 10
         },
         {
           "genre": "fantasy_mythology",
           "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 408.2,
-          "top_topic": "Cinematic",
-          "count": 15
-        },
-        {
-          "genre": "comedy_sitcom",
-          "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 375.6,
-          "top_topic": "Hawaii Five",
-          "count": 13
+          "total_score": 323.6,
+          "top_topic": "Guess",
+          "count": 14
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 343.4,
+          "total_score": 313.4,
           "top_topic": "Battleship",
           "count": 9
         },
         {
+          "genre": "world_indian_cinema",
+          "label": "Indian Cinema, K-Drama & Global Hits",
+          "total_score": 275.5,
+          "top_topic": "Coincidence",
+          "count": 14
+        },
+        {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 322.7,
-          "top_topic": "Changing",
-          "count": 12
+          "total_score": 187.4,
+          "top_topic": "Hungry",
+          "count": 8
+        },
+        {
+          "genre": "comedy_sitcom",
+          "label": "Comedy, Sitcoms & Cast Memes",
+          "total_score": 79.1,
+          "top_topic": "Well",
+          "count": 7
         },
         {
           "genre": "romance_teen_drama",
@@ -579,7 +588,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Hawaii Five",
+    "cinema_leader": "Lines",
     "tv_series_leader": "Suits",
     "mentalist_episode": 10,
     "song_trend_leader": "N/A"

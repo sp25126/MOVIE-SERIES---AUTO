@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-03T01:56:37Z",
+  "last_3day_sync_utc": "2026-12-03T03:59:57Z",
   "recent_topics": [
     "Drive to Survive",
     "Succession Finale",
@@ -28,79 +28,79 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1608.8,
-      "top_topic": "Evil Ryu Vs Akuma",
-      "count": 90
+      "total_score": 2014.2,
+      "top_topic": "Violent Night",
+      "count": 92
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 983.3,
+      "total_score": 897.5,
       "top_topic": "Avengers Doomsday",
-      "count": 46
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 697.4,
-      "top_topic": "VAATHI RAID",
-      "count": 32
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 618.3,
-      "top_topic": "Lines",
-      "count": 20
+      "count": 40
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 588.6,
+      "total_score": 608.6,
       "top_topic": "Michael Caine",
-      "count": 18
+      "count": 19
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 490.2,
+      "total_score": 525.2,
       "top_topic": "Mob Boss Rates",
-      "count": 13
+      "count": 14
+    },
+    {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 413.6,
+      "top_topic": "Lines",
+      "count": 10
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 411.7,
-      "top_topic": "Anger",
-      "count": 16
+      "total_score": 346.9,
+      "top_topic": "Rocky",
+      "count": 10
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 408.2,
-      "top_topic": "Cinematic",
-      "count": 15
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 375.6,
-      "top_topic": "Hawaii Five",
-      "count": 13
+      "total_score": 323.6,
+      "top_topic": "Guess",
+      "count": 14
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 343.4,
+      "total_score": 313.4,
       "top_topic": "Battleship",
       "count": 9
     },
     {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 275.5,
+      "top_topic": "Coincidence",
+      "count": 14
+    },
+    {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 322.7,
-      "top_topic": "Changing",
-      "count": 12
+      "total_score": 187.4,
+      "top_topic": "Hungry",
+      "count": 8
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 79.1,
+      "top_topic": "Well",
+      "count": 7
     },
     {
       "genre": "romance_teen_drama",
@@ -111,18 +111,6 @@
     }
   ],
   "live_3day_top_topics": [
-    {
-      "topic": "Hawaii Five",
-      "genre": "comedy_sitcom",
-      "subcategory": "sitcom_viral_scene",
-      "format": "scene_commentary",
-      "score": 90.0,
-      "sources": [
-        "JoBlo",
-        "Reddit-7d(r/television)",
-        "Variety"
-      ]
-    },
     {
       "topic": "Lines",
       "genre": "drama_prestige",
@@ -172,55 +160,24 @@
       ]
     },
     {
-      "topic": "Hawaii Five-0",
-      "genre": "comedy_sitcom",
-      "subcategory": "sitcom_viral_scene",
+      "topic": "Violent Night",
+      "genre": "action_thriller",
+      "subcategory": "thriller_plot_twist_commentary",
       "format": "scene_commentary",
-      "score": 74.62,
-      "sources": [
-        "Reddit-7d(r/television)",
-        "Variety"
-      ]
-    },
-    {
-      "topic": "Boston Public",
-      "genre": "comedy_sitcom",
-      "subcategory": "cast_fandom_memes",
-      "format": "release_hype",
-      "score": 69.86,
+      "score": 64.29,
       "sources": [
         "JoBlo",
-        "Reddit-7d(r/television)",
-        "Variety"
+        "Reddit-7d(r/boxoffice)"
       ]
     },
     {
-      "topic": "Battleship",
-      "genre": "war_historical",
-      "subcategory": "war_epic_battle_ranking",
+      "topic": "Rocky",
+      "genre": "sports_underdog",
+      "subcategory": "sports_comeback_ranking",
       "format": "edit_ranking",
-      "score": 69.0,
+      "score": 64.0,
       "sources": [
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Cinematic",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 67.95,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "VAATHI RAID",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 65.81,
-      "sources": [
+        "JoBlo",
         "YT-Week"
       ]
     },
@@ -236,30 +193,54 @@
       ]
     },
     {
-      "topic": "Poster",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 55.59,
-      "sources": [
-        "Reddit-30d(r/KDRAMA)",
-        "Reddit-7d(r/KDRAMA)",
-        "StarWars.com"
-      ]
-    },
-    {
       "topic": "Michael Caine",
       "genre": "animated_cinema",
-      "subcategory": "animated_peak_edit_ranking",
-      "format": "edit_ranking",
-      "score": 52.15,
+      "subcategory": "animated_upcoming_hype",
+      "format": "release_hype",
+      "score": 54.76,
       "sources": [
         "Reddit-7d(r/MovieDetails)",
-        "Reddit-7d(r/TrueFilm)"
+        "The Guardian"
       ]
     },
     {
-      "topic": "Changing",
+      "topic": "Looking",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 52.42,
+      "sources": [
+        "Reddit-30d(r/Fantasy)",
+        "Reddit-7d(r/Fantasy)",
+        "Reddit-7d(r/scifi)"
+      ]
+    },
+    {
+      "topic": "Christmas",
+      "genre": "action_thriller",
+      "subcategory": "thriller_plot_twist_commentary",
+      "format": "scene_commentary",
+      "score": 50.01,
+      "sources": [
+        "News12 | Westchester",
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/ActionMovies)"
+      ]
+    },
+    {
+      "topic": "Guess",
+      "genre": "fantasy_mythology",
+      "subcategory": "fantasy_scene_breakdown",
+      "format": "scene_commentary",
+      "score": 48.94,
+      "sources": [
+        "Reddit-30d(r/Fantasy)",
+        "Reddit-7d(r/Fantasy)",
+        "Reddit-7d(r/scifi)"
+      ]
+    },
+    {
+      "topic": "Hungry",
       "genre": "horror_mystery",
       "subcategory": "horror_scariest_ranking",
       "format": "edit_ranking",
@@ -269,9 +250,29 @@
       ]
     },
     {
-      "topic": "Room",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
+      "topic": "Evil Ryu Vs Akuma",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Fighter",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Extraction",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
