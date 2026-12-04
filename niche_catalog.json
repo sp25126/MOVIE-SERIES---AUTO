@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-04T04:04:18Z",
+  "last_3day_sync_utc": "2026-12-04T05:22:06Z",
   "recent_topics": [
     "Drive to Survive",
     "Succession Finale",
@@ -15,92 +15,92 @@
     "Avengers: Doomsday"
   ],
   "recent_genres": [
-    "drama_prestige",
     "fantasy_mythology",
     "action_thriller",
     "fantasy_mythology",
     "action_thriller",
     "fantasy_mythology",
     "action_thriller",
+    "superhero_scifi",
     "superhero_scifi"
   ],
   "live_genre_leaderboard": [
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2111.1,
+      "total_score": 2107.7,
       "top_topic": "EQUILIBRIUM",
-      "count": 115
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 886.1,
-      "top_topic": "I Am the Danger",
-      "count": 20
+      "count": 117
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 696.2,
+      "total_score": 826.9,
       "top_topic": "Dune",
-      "count": 43
+      "count": 42
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 693.5,
+      "total_score": 823.1,
       "top_topic": "Ancalagon the Black",
-      "count": 22
+      "count": 24
     },
     {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 651.7,
-      "top_topic": "Poster",
-      "count": 28
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 604.0,
-      "top_topic": "Speech",
-      "count": 22
-    },
-    {
-      "genre": "war_historical",
-      "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 405.6,
-      "top_topic": "Battleship",
-      "count": 11
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 340.8,
-      "top_topic": "Arrested Development",
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 583.8,
+      "top_topic": "Lines",
       "count": 15
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 318.7,
-      "top_topic": "Changing",
-      "count": 14
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 217.3,
-      "top_topic": "Kung Fu Panda",
-      "count": 6
+      "total_score": 490.9,
+      "top_topic": "Michael Caine",
+      "count": 14
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 457.0,
+      "top_topic": "Sonny Hayes",
+      "count": 19
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 364.4,
+      "top_topic": "Changing",
+      "count": 15
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 362.0,
+      "top_topic": "Arrested Development",
+      "count": 19
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 349.4,
+      "top_topic": "Former Gang Member Gives",
+      "count": 9
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 302.5,
+      "top_topic": "Advent",
+      "count": 23
+    },
+    {
+      "genre": "war_historical",
+      "label": "War Epics, Battles & Historical Biopics",
+      "total_score": 47.6,
+      "top_topic": "Universal Studios",
+      "count": 2
     },
     {
       "genre": "romance_teen_drama",
@@ -112,51 +112,16 @@
   ],
   "live_3day_top_topics": [
     {
-      "topic": "I Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 82.0,
+      "topic": "Dune",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 90.0,
       "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 82.0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Breaking Bad",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 82.0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Cornered",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 82.0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
+        "Deadline",
+        "Reddit-7d(r/boxoffice)",
+        "Reddit-7d(r/scifi)",
+        "THR"
       ]
     },
     {
@@ -208,15 +173,15 @@
       ]
     },
     {
-      "topic": "Dune",
-      "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
+      "topic": "Michael Caine",
+      "genre": "animated_cinema",
+      "subcategory": "animated_upcoming_hype",
       "format": "release_hype",
-      "score": 72.56,
+      "score": 79.76,
       "sources": [
-        "Deadline",
-        "Reddit-7d(r/scifi)",
-        "THR"
+        "JoBlo",
+        "Reddit-7d(r/MovieDetails)",
+        "The Guardian"
       ]
     },
     {
@@ -264,23 +229,58 @@
       ]
     },
     {
-      "topic": "Battleship",
-      "genre": "war_historical",
-      "subcategory": "war_epic_battle_ranking",
-      "format": "edit_ranking",
-      "score": 69.0,
+      "topic": "EQUILIBRIUM",
+      "genre": "action_thriller",
+      "subcategory": "thriller_plot_twist_commentary",
+      "format": "scene_commentary",
+      "score": 67.89,
       "sources": [
-        "YT-Week"
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/ActionMovies)"
       ]
     },
     {
-      "topic": "Speech",
-      "genre": "sports_underdog",
-      "subcategory": "sports_comeback_ranking",
-      "format": "edit_ranking",
-      "score": 69.0,
+      "topic": "Matrix",
+      "genre": "action_thriller",
+      "subcategory": "thriller_plot_twist_commentary",
+      "format": "scene_commentary",
+      "score": 67.89,
       "sources": [
-        "YT-Week"
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/ActionMovies)"
+      ]
+    },
+    {
+      "topic": "Christmas",
+      "genre": "action_thriller",
+      "subcategory": "thriller_plot_twist_commentary",
+      "format": "scene_commentary",
+      "score": 52.48,
+      "sources": [
+        "News12 | Westchester",
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/ActionMovies)"
+      ]
+    },
+    {
+      "topic": "Pattinson",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "format": "release_hype",
+      "score": 47.56,
+      "sources": [
+        "Deadline",
+        "Reddit-7d(r/scifi)"
+      ]
+    },
+    {
+      "topic": "Clash",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
       ]
     }
   ],
