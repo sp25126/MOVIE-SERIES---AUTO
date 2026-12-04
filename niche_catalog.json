@@ -1,7 +1,6 @@
 {
-  "last_3day_sync_utc": "2026-12-04T05:22:06Z",
+  "last_3day_sync_utc": "2026-12-04T20:59:54Z",
   "recent_topics": [
-    "Drive to Survive",
     "Succession Finale",
     "Sherlock Holmes",
     "House of the Dragon",
@@ -12,15 +11,16 @@
     "My Demon Ep 6",
     "Sai Pallavi",
     "Godzilla",
-    "Avengers: Doomsday"
+    "Avengers: Doomsday",
+    "Choice"
   ],
   "recent_genres": [
-    "fantasy_mythology",
     "action_thriller",
     "fantasy_mythology",
     "action_thriller",
     "fantasy_mythology",
     "action_thriller",
+    "superhero_scifi",
     "superhero_scifi",
     "superhero_scifi"
   ],
@@ -28,102 +28,89 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2107.7,
-      "top_topic": "EQUILIBRIUM",
-      "count": 117
+      "total_score": 1646.8,
+      "top_topic": "Rock",
+      "count": 90
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 826.9,
-      "top_topic": "Dune",
-      "count": 42
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 823.1,
-      "top_topic": "Ancalagon the Black",
-      "count": 24
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 583.8,
-      "top_topic": "Lines",
-      "count": 15
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 490.9,
-      "top_topic": "Michael Caine",
-      "count": 14
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 457.0,
-      "top_topic": "Sonny Hayes",
-      "count": 19
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 364.4,
-      "top_topic": "Changing",
-      "count": 15
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 362.0,
-      "top_topic": "Arrested Development",
-      "count": 19
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 349.4,
-      "top_topic": "Former Gang Member Gives",
-      "count": 9
+      "total_score": 863.1,
+      "top_topic": "LANTERNS",
+      "count": 36
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 302.5,
-      "top_topic": "Advent",
-      "count": 23
+      "total_score": 790.2,
+      "top_topic": "Legend",
+      "count": 36
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 630.2,
+      "top_topic": "Kung Fu Panda",
+      "count": 26
+    },
+    {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 503.6,
+      "top_topic": "Lines",
+      "count": 16
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 470.0,
+      "top_topic": "Forest",
+      "count": 17
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 433.0,
+      "top_topic": "Wife",
+      "count": 16
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 263.1,
+      "top_topic": "Changing",
+      "count": 11
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 47.6,
-      "top_topic": "Universal Studios",
-      "count": 2
+      "total_score": 222.4,
+      "top_topic": "Battleship",
+      "count": 6
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 107.8,
+      "top_topic": "Training Arc",
+      "count": 4
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 45.0,
+      "top_topic": "A Swedish Love Story",
+      "count": 3
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
     }
   ],
   "live_3day_top_topics": [
-    {
-      "topic": "Dune",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 90.0,
-      "sources": [
-        "Deadline",
-        "Reddit-7d(r/boxoffice)",
-        "Reddit-7d(r/scifi)",
-        "THR"
-      ]
-    },
     {
       "topic": "Lines",
       "genre": "drama_prestige",
@@ -173,110 +160,119 @@
       ]
     },
     {
-      "topic": "Michael Caine",
-      "genre": "animated_cinema",
-      "subcategory": "animated_upcoming_hype",
-      "format": "release_hype",
-      "score": 79.76,
+      "topic": "Forest",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Battleship",
+      "genre": "war_historical",
+      "subcategory": "war_epic_battle_ranking",
+      "format": "edit_ranking",
+      "score": 69.0,
+      "sources": [
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Rock",
+      "genre": "action_thriller",
+      "subcategory": "thriller_plot_twist_commentary",
+      "format": "scene_commentary",
+      "score": 58.34,
+      "sources": [
+        "Reddit-7d(r/ActionMovies)",
+        "Reddit-7d(r/MovieDetails)",
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "topic": "LANTERNS",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 57.68,
+      "sources": [
+        "Reddit-30d(r/DC_Cinematic)",
+        "Reddit-7d(r/DC_Cinematic)"
+      ]
+    },
+    {
+      "topic": "Choice",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 56.01,
       "sources": [
         "JoBlo",
-        "Reddit-7d(r/MovieDetails)",
-        "The Guardian"
+        "Reddit-30d(r/DC_Cinematic)",
+        "Reddit-7d(r/DC_Cinematic)"
       ]
     },
     {
-      "topic": "Ancalagon the Black",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Wife",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Terror",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Morgoth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Cinematic",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "EQUILIBRIUM",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "format": "scene_commentary",
-      "score": 67.89,
-      "sources": [
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)"
-      ]
-    },
-    {
-      "topic": "Matrix",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "format": "scene_commentary",
-      "score": 67.89,
-      "sources": [
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)"
-      ]
-    },
-    {
-      "topic": "Christmas",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "format": "scene_commentary",
-      "score": 52.48,
-      "sources": [
-        "News12 | Westchester",
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)"
-      ]
-    },
-    {
-      "topic": "Pattinson",
-      "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
-      "format": "release_hype",
-      "score": 47.56,
+      "score": 52.86,
       "sources": [
         "Deadline",
-        "Reddit-7d(r/scifi)"
+        "YT-Week"
       ]
     },
     {
-      "topic": "Clash",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Blockbuster",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 49.96,
+      "sources": [
+        "Collider",
+        "Reddit-7d(r/ActionMovies)"
+      ]
+    },
+    {
+      "topic": "Legend",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
+      "format": "edit_ranking",
+      "score": 49.3,
+      "sources": [
+        "Deadline",
+        "Reddit-30d(r/KDRAMA)",
+        "Reddit-7d(r/KDRAMA)"
+      ]
+    },
+    {
+      "topic": "Funniest",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "British",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Changing",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [

@@ -1,41 +1,12 @@
 {
-  "scan_time_utc": "2026-12-04T05:22:06Z",
+  "scan_time_utc": "2026-12-04T20:59:54Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Dune",
-      "lead_genre": "superhero_scifi",
-      "lead_score": 90.0,
+      "lead_winner": "Lines",
+      "lead_genre": "drama_prestige",
+      "lead_score": 80.88,
       "top_candidates": [
-        {
-          "topic": "Dune",
-          "genre": "superhero_scifi",
-          "subcategory": "superhero_spoiler_commentary",
-          "recommended_format": "scene_commentary",
-          "query_suffix": "scene edit shorts",
-          "score": 90.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 2,
-          "sources": [
-            "Deadline",
-            "Reddit-7d(r/boxoffice)",
-            "Reddit-7d(r/scifi)",
-            "THR"
-          ],
-          "headlines": [
-            "Robert Pattinson On His Dune 3 Voice: \"It's Lawrence of Arabia Meets Mrs Doubtfire\"",
-            "This THR article on Content London has Dune 3 projections from The Cinelytic Group",
-            "‘Dune’ Director Calls Robert Pattinson A “Chameleon” Ahead Of James Bond Filming: “He’s An Acrobat As An Actor”",
-            "‘Dune’ Stars Weigh in on Going Up Against ‘Avengers: Doomsday’ for “Dunesday” Weekend"
-          ]
-        },
         {
           "topic": "Lines",
           "genre": "drama_prestige",
@@ -49,7 +20,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1261833,
+          "yt_views": 1262697,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -72,7 +43,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1261833,
+          "yt_views": 1262697,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -95,7 +66,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1261833,
+          "yt_views": 1262697,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -118,7 +89,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1261833,
+          "yt_views": 1262697,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -129,139 +100,159 @@
           "headlines": []
         },
         {
-          "topic": "Michael Caine",
-          "genre": "animated_cinema",
-          "subcategory": "animated_upcoming_hype",
-          "recommended_format": "release_hype",
-          "query_suffix": "trailer edit shorts",
-          "score": 79.76,
+          "topic": "Forest",
+          "genre": "fantasy_mythology",
+          "subcategory": "mythology_epic_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "epic edit shorts",
+          "score": 70.0,
           "horizons": {
-            "3d": 86.4,
-            "7d": 84.0,
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 13587814,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Battleship",
+          "genre": "war_historical",
+          "subcategory": "war_epic_battle_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "battle scene edit shorts",
+          "score": 69.0,
+          "horizons": {
+            "3d": 97.5,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 138681262,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Rock",
+          "genre": "action_thriller",
+          "subcategory": "thriller_plot_twist_commentary",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "best scene shorts",
+          "score": 58.34,
+          "horizons": {
+            "3d": 67.0,
+            "7d": 71.8,
             "30d": 0.0,
             "1y": 0.0
           },
           "yt_views": 0,
           "yt_hits": 0,
-          "reddit_hits": 1,
+          "reddit_hits": 2,
           "sources": [
-            "JoBlo",
+            "Reddit-7d(r/ActionMovies)",
             "Reddit-7d(r/MovieDetails)",
-            "The Guardian"
+            "Yahoo Sports"
           ],
           "headlines": [
-            "In The Muppets Christmas Carol (1992), Ebenezer Scrooge walks past a shot called “Micklewhite’s”. This is Scrooge actor Michael Caine’s original surname",
-            "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
-            "Vin Diesel says Michael Caine filmed a final scene for The Last Witch Hunter sequel"
+            "Is The Rock the definitive 90s Action Blockbuster?",
+            "Although the movie, timing, characters and outcomes are different, Robert Redford's characters in \"The Hot Rock\" (1972) and \"Sneakers\" (1992) both exit a bank relieved they accomplished their mission.",
+            "Not everybody thinks The Rock is retiring after viral Survivor Series: WarGames speech"
           ]
         },
         {
-          "topic": "Ancalagon the Black",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
+          "topic": "LANTERNS",
+          "genre": "superhero_scifi",
+          "subcategory": "superhero_spoiler_commentary",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "scene edit shorts",
+          "score": 57.68,
           "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
+            "3d": 58.5,
+            "7d": 73.1,
+            "30d": 61.8,
             "1y": 0.0
           },
-          "yt_views": 3496626,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 4,
           "sources": [
-            "YT-Today",
-            "YT-Week"
+            "Reddit-30d(r/DC_Cinematic)",
+            "Reddit-7d(r/DC_Cinematic)"
           ],
-          "headlines": []
+          "headlines": [
+            "‘LANTERNS’ has been nominated for Best Drama Series in the Critics Choice Awards 🏮",
+            "Anybody else kinda like forgot the Lanterns show even existed in the first place?"
+          ]
         },
         {
-          "topic": "Terror",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
+          "topic": "Choice",
+          "genre": "superhero_scifi",
+          "subcategory": "superhero_spoiler_commentary",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "scene edit shorts",
+          "score": 56.01,
           "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
+            "3d": 55.4,
+            "7d": 57.3,
+            "30d": 33.2,
             "1y": 0.0
           },
-          "yt_views": 3496626,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
           "sources": [
-            "YT-Today",
-            "YT-Week"
+            "JoBlo",
+            "Reddit-30d(r/DC_Cinematic)",
+            "Reddit-7d(r/DC_Cinematic)"
           ],
-          "headlines": []
+          "headlines": [
+            "‘LANTERNS’ has been nominated for Best Drama Series in the Critics Choice Awards 🏮",
+            "The Odyssey leads 2027 Critics Choice Awards nominations with record-breaking 19 nods"
+          ]
         },
         {
-          "topic": "Morgoth",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
+          "topic": "Wife",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
+          "query_suffix": "funny moments edit shorts",
+          "score": 52.86,
           "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
+            "3d": 58.8,
+            "7d": 64.4,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3496626,
-          "yt_hits": 2,
+          "yt_views": 15868,
+          "yt_hits": 1,
           "reddit_hits": 0,
           "sources": [
-            "YT-Today",
+            "Deadline",
             "YT-Week"
           ],
-          "headlines": []
-        },
-        {
-          "topic": "Cinematic",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3496626,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
+          "headlines": [
+            "Zoë Kravitz Directing Genre-Bending Comedy ‘The Void Wife’ For Republic Pictures"
+          ]
         }
       ],
       "top_yt_today": [
-        {
-          "id": "FY00zwMZsqM",
-          "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
-          "channel": "Movieclips",
-          "views": 41998035,
-          "duration": 198.0,
-          "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
-        },
         {
           "id": "hs3paMLb9Qg",
           "window": "today",
           "genre_hint": "horror_mystery",
           "title": "Ignore It - Short Horror Film ( Award Winning )",
           "channel": "Grimoire Horror",
-          "views": 13853408,
+          "views": 13862226,
           "duration": 394.0,
           "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
         },
@@ -271,9 +262,29 @@
           "genre_hint": "horror_mystery",
           "title": "Elf recut as a Thriller - Trailer Mix",
           "channel": "CineFix",
-          "views": 9532612,
+          "views": 9532845,
           "duration": 135.0,
           "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
+        },
+        {
+          "id": "34mk2F4iff4",
+          "window": "today",
+          "genre_hint": "comedy_sitcom",
+          "title": "Funniest bit of British comedy",
+          "channel": "MillerTime",
+          "views": 6868307,
+          "duration": 131.0,
+          "url": "https://www.youtube.com/watch?v=34mk2F4iff4"
+        },
+        {
+          "id": "Jz7ZWKumqfQ",
+          "window": "today",
+          "genre_hint": "fantasy_mythology",
+          "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
+          "channel": "Movieclips",
+          "views": 6793907,
+          "duration": 163.0,
+          "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
         },
         {
           "id": "SdS15vKWsHo",
@@ -281,31 +292,21 @@
           "genre_hint": "horror_mystery",
           "title": "The Changing Room - Short Horror Film",
           "channel": "Grimoire Horror",
-          "views": 5744271,
+          "views": 5745735,
           "duration": 266.0,
           "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
-        },
-        {
-          "id": "hIbcd_Fncvw",
-          "window": "today",
-          "genre_hint": "comedy_sitcom",
-          "title": "the office try not to laugh challenge | Comedy Bites",
-          "channel": "Comedy Bites",
-          "views": 5693816,
-          "duration": 501.0,
-          "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
         }
       ],
       "top_yt_week": [
         {
-          "id": "QEKbDFzvP3o",
+          "id": "nCqDdsZY7RA",
           "window": "week",
-          "genre_hint": "crime_mafia",
-          "title": "Former Gang Member Gives 15-Year-Old Wannabe Gangster a Reality Check | Dr. Phil",
-          "channel": "Dr. Phil Classic",
-          "views": 37455150,
-          "duration": 202.0,
-          "url": "https://www.youtube.com/watch?v=QEKbDFzvP3o"
+          "genre_hint": "war_historical",
+          "title": "Battleship | The Final Battle in 4K HDR",
+          "channel": "Universal Pictures",
+          "views": 111414678,
+          "duration": 620.0,
+          "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
         },
         {
           "id": "nTbA7qrEsP0",
@@ -313,39 +314,39 @@
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28638727,
+          "views": 28640557,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
         {
-          "id": "_HZbkdEggHI",
+          "id": "73NUY_J7DoY",
           "window": "week",
-          "genre_hint": "crime_mafia",
-          "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
-          "channel": "Insider",
-          "views": 16263486,
-          "duration": 503.0,
-          "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
+          "genre_hint": "war_historical",
+          "title": "The Art Of War (Final Battle) | Battleship | All Action",
+          "channel": "All Action",
+          "views": 27266584,
+          "duration": 309.0,
+          "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
         },
         {
-          "id": "CrwMzyyEdF4",
+          "id": "Jz7ZWKumqfQ",
           "window": "week",
-          "genre_hint": "sports_underdog",
-          "title": "Sonny Hayes - Lose My Mind",
-          "channel": "F4STR",
-          "views": 7402849,
-          "duration": 201.0,
-          "url": "https://www.youtube.com/watch?v=CrwMzyyEdF4"
+          "genre_hint": "war_historical",
+          "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
+          "channel": "Movieclips",
+          "views": 6793907,
+          "duration": 163.0,
+          "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
         },
         {
-          "id": "7Kf2ozcdk3o",
+          "id": "7fmW9faGDDI",
           "window": "week",
-          "genre_hint": "sports_underdog",
-          "title": "RED",
-          "channel": "Ritzy Animation",
-          "views": 6045429,
-          "duration": 170.0,
-          "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
+          "genre_hint": "animated_cinema",
+          "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
+          "channel": "Jemartob",
+          "views": 5574554,
+          "duration": 21.0,
+          "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
         }
       ],
       "top_yt_month": [
@@ -355,19 +356,9 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1566300,
+          "views": 1571935,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
-        },
-        {
-          "id": "1MfLWuKmmnI",
-          "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "Bloopers & Outtakes | Minimum Wage",
-          "channel": "American High",
-          "views": 708071,
-          "duration": 521.0,
-          "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
         },
         {
           "id": "_O0FmrKHXWg",
@@ -375,7 +366,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 420611,
+          "views": 420899,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         },
@@ -385,7 +376,7 @@
           "genre_hint": "superhero_scifi",
           "title": "watch this before doomsday..",
           "channel": "Nixx",
-          "views": 289337,
+          "views": 297357,
           "duration": 278.0,
           "url": "https://www.youtube.com/watch?v=x3Nu_6ecS90"
         },
@@ -395,7 +386,7 @@
           "genre_hint": "horror_mystery",
           "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
           "channel": "AB Toon Tv",
-          "views": 288815,
+          "views": 295143,
           "duration": 491.0,
           "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
         }
@@ -404,83 +395,83 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 2107.7,
-          "top_topic": "EQUILIBRIUM",
-          "count": 117
+          "total_score": 1646.8,
+          "top_topic": "Rock",
+          "count": 90
         },
         {
           "genre": "superhero_scifi",
           "label": "Superhero & Sci-Fi",
-          "total_score": 826.9,
-          "top_topic": "Dune",
-          "count": 42
-        },
-        {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 823.1,
-          "top_topic": "Ancalagon the Black",
-          "count": 24
-        },
-        {
-          "genre": "drama_prestige",
-          "label": "Prestige Drama & Biopics",
-          "total_score": 583.8,
-          "top_topic": "Lines",
-          "count": 15
-        },
-        {
-          "genre": "animated_cinema",
-          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 490.9,
-          "top_topic": "Michael Caine",
-          "count": 14
-        },
-        {
-          "genre": "sports_underdog",
-          "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 457.0,
-          "top_topic": "Sonny Hayes",
-          "count": 19
-        },
-        {
-          "genre": "horror_mystery",
-          "label": "Horror & Psychological Mystery",
-          "total_score": 364.4,
-          "top_topic": "Changing",
-          "count": 15
-        },
-        {
-          "genre": "comedy_sitcom",
-          "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 362.0,
-          "top_topic": "Arrested Development",
-          "count": 19
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 349.4,
-          "top_topic": "Former Gang Member Gives",
-          "count": 9
+          "total_score": 863.1,
+          "top_topic": "LANTERNS",
+          "count": 36
         },
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 302.5,
-          "top_topic": "Advent",
-          "count": 23
+          "total_score": 790.2,
+          "top_topic": "Legend",
+          "count": 36
+        },
+        {
+          "genre": "animated_cinema",
+          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+          "total_score": 630.2,
+          "top_topic": "Kung Fu Panda",
+          "count": 26
+        },
+        {
+          "genre": "drama_prestige",
+          "label": "Prestige Drama & Biopics",
+          "total_score": 503.6,
+          "top_topic": "Lines",
+          "count": 16
+        },
+        {
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 470.0,
+          "top_topic": "Forest",
+          "count": 17
+        },
+        {
+          "genre": "comedy_sitcom",
+          "label": "Comedy, Sitcoms & Cast Memes",
+          "total_score": 433.0,
+          "top_topic": "Wife",
+          "count": 16
+        },
+        {
+          "genre": "horror_mystery",
+          "label": "Horror & Psychological Mystery",
+          "total_score": 263.1,
+          "top_topic": "Changing",
+          "count": 11
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 47.6,
-          "top_topic": "Universal Studios",
-          "count": 2
+          "total_score": 222.4,
+          "top_topic": "Battleship",
+          "count": 6
+        },
+        {
+          "genre": "sports_underdog",
+          "label": "Sports Movies, Boxing, Racing & Comebacks",
+          "total_score": 107.8,
+          "top_topic": "Training Arc",
+          "count": 4
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
+          "total_score": 45.0,
+          "top_topic": "A Swedish Love Story",
+          "count": 3
+        },
+        {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
           "total_score": 0.0,
           "top_topic": "",
           "count": 0
@@ -579,7 +570,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Dune",
+    "cinema_leader": "Lines",
     "tv_series_leader": "Suits",
     "mentalist_episode": 10,
     "song_trend_leader": "N/A"
