@@ -1,22 +1,23 @@
 {
-  "scan_time_utc": "2026-12-05T11:42:27Z",
+  "scan_time_utc": "2026-12-05T13:29:51Z",
   "winner": {
-    "topic": "Ancalagon the Black",
-    "genre": "fantasy_mythology",
-    "subcategory": "mythology_epic_edits",
+    "topic": "Lines",
+    "genre": "drama_prestige",
+    "subcategory": "coldest_drama_edits",
     "recommended_format": "edit_ranking",
-    "query_suffix": "epic edit shorts",
-    "score": 70.0,
+    "query_suffix": "coldest edit shorts",
+    "score": 80.88,
     "horizons": {
       "3d": 100.0,
       "7d": 100.0,
-      "30d": 0.0,
+      "30d": 54.4,
       "1y": 0.0
     },
-    "yt_views": 3501686,
-    "yt_hits": 2,
+    "yt_views": 1263501,
+    "yt_hits": 3,
     "reddit_hits": 0,
     "sources": [
+      "YT-Month",
       "YT-Today",
       "YT-Week"
     ],
@@ -26,72 +27,72 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1724.7,
+      "total_score": 1621.5,
       "top_topic": "Rock",
-      "count": 93
+      "count": 88
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 1180.1,
-      "top_topic": "Violent Night",
-      "count": 67
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 852.7,
-      "top_topic": "Dhurandhar",
-      "count": 35
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 794.0,
-      "top_topic": "Funniest",
-      "count": 33
+      "total_score": 1111.1,
+      "top_topic": "Doomsday",
+      "count": 53
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 608.9,
+      "total_score": 687.4,
       "top_topic": "Toy Story 5",
-      "count": 20
+      "count": 22
     },
     {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 547.6,
-      "top_topic": "Ancalagon the Black",
-      "count": 15
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 504.1,
-      "top_topic": "Anger",
-      "count": 16
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 653.8,
+      "top_topic": "Kindergarten Comedy Fun",
+      "count": 28
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 474.1,
+      "total_score": 545.4,
       "top_topic": "Lines",
-      "count": 15
+      "count": 18
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 448.4,
+      "top_topic": "Forest",
+      "count": 12
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 332.8,
+      "top_topic": "Dhurandhar",
+      "count": 14
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 332.8,
+      "top_topic": "YOU CAN",
+      "count": 11
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 281.0,
+      "total_score": 278.1,
       "top_topic": "Changing",
       "count": 12
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 256.7,
-      "top_topic": "Soviet Connection",
-      "count": 7
+      "total_score": 232.5,
+      "top_topic": "Mob Boss Rates",
+      "count": 6
     },
     {
       "genre": "romance_teen_drama",
@@ -110,6 +111,120 @@
   ],
   "top_topics": [
     {
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.88,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.4,
+        "1y": 0.0
+      },
+      "yt_views": 1263501,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.88,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.4,
+        "1y": 0.0
+      },
+      "yt_views": 1263501,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.88,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.4,
+        "1y": 0.0
+      },
+      "yt_views": 1263501,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.88,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.4,
+        "1y": 0.0
+      },
+      "yt_views": 1263501,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Forest",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "epic edit shorts",
+      "score": 70.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 13588442,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
       "topic": "Ancalagon the Black",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
@@ -122,7 +237,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3501686,
+      "yt_views": 3501860,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -144,7 +259,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3501686,
+      "yt_views": 3501860,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -166,7 +281,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3501686,
+      "yt_views": 3501860,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -188,7 +303,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3501686,
+      "yt_views": 3501860,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -198,92 +313,29 @@
       "headlines": []
     },
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 70.0,
+      "topic": "Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "recommended_format": "scene_commentary",
+      "query_suffix": "scene edit shorts",
+      "score": 62.67,
       "horizons": {
-        "3d": 100.0,
+        "3d": 81.7,
         "7d": 100.0,
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 842324,
-      "yt_hits": 2,
-      "reddit_hits": 0,
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 3,
       "sources": [
-        "YT-Today",
-        "YT-Week"
+        "Reddit-7d(r/boxoffice)"
       ],
-      "headlines": []
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 70.0,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 842324,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 70.0,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 842324,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 70.0,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 842324,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
+      "headlines": [
+        "XXR on BOT: \"Agreed that capacity matters most right now, because the interest/sales are there. MTC capacity is at 71% of BND T-1 for OW. If the theaters can find a way to have them at parity by Doomsday T-1, then yea we can probably get to $470-520M for OW.\"",
+        "Advance bookings for Avengers: Doomsday in India are open ahead of its December 17, 2026 release, with overall pre-sales crossing 16.35 lakh tickets(1.635M) and ₹98 crore(10.53 million US dollars) as of December 5, 2026.",
+        "Jat: £17m($22m USD) presales for Doomsday. Expected £35m($45m USD) final presales"
+      ]
     },
     {
       "topic": "Rock",
@@ -338,40 +390,15 @@
       ]
     },
     {
-      "topic": "Children of Blood and Bone",
-      "genre": "fantasy_mythology",
-      "subcategory": "epic_theatrical_hype",
-      "recommended_format": "release_hype",
-      "query_suffix": "teaser trailer shorts",
-      "score": 52.0,
-      "horizons": {
-        "3d": 58.8,
-        "7d": 61.6,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 1,
-      "sources": [
-        "JoBlo",
-        "Reddit-7d(r/Fantasy)"
-      ],
-      "headlines": [
-        "Tomi Adeyemi Apologizes After Speaking Out Against ‘Children of Blood and Bone’ Movie and Now Plans to Support It: ‘Sorry for Distracting From the Power of This Moment’",
-        "Tomi Adeyemi apologizes after speaking out against Children of Blood and Bone movie"
-      ]
-    },
-    {
       "topic": "Dhurandhar",
       "genre": "world_indian_cinema",
       "subcategory": "global_cinema_hype",
       "recommended_format": "release_hype",
       "query_suffix": "trailer edit shorts",
-      "score": 46.55,
+      "score": 48.98,
       "horizons": {
-        "3d": 51.8,
-        "7d": 52.8,
+        "3d": 54.9,
+        "7d": 56.7,
         "30d": 0.0,
         "1y": 0.0
       },
@@ -388,48 +415,6 @@
       ]
     },
     {
-      "topic": "Funniest",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 6882784,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "British",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 6882784,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
       "topic": "Changing",
       "genre": "horror_mystery",
       "subcategory": "horror_scariest_ranking",
@@ -442,7 +427,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5746819,
+      "yt_views": 5746938,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -463,7 +448,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5746819,
+      "yt_views": 5746938,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -472,7 +457,91 @@
       "headlines": []
     },
     {
-      "topic": "Extraction",
+      "topic": "Kindergarten Comedy Fun",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "funny moments edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 3918940,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Mike",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "funny moments edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 3918940,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Monsters",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "funny moments edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 3918940,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Kids",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "funny moments edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 3918940,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Evil Ryu Vs Akuma",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "recommended_format": "edit_ranking",
@@ -484,70 +553,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3214325,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Guard",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3214325,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Gina",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3214325,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Carano",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3214325,
+      "yt_views": 3486570,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -563,7 +569,7 @@
       "genre_hint": "horror_mystery",
       "title": "Ignore It - Short Horror Film ( Award Winning )",
       "channel": "Grimoire Horror",
-      "views": 13868725,
+      "views": 13869811,
       "duration": 394.0,
       "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
     },
@@ -573,19 +579,19 @@
       "genre_hint": "horror_mystery",
       "title": "Elf recut as a Thriller - Trailer Mix",
       "channel": "CineFix",
-      "views": 9533171,
+      "views": 9533182,
       "duration": 135.0,
       "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
     },
     {
-      "id": "34mk2F4iff4",
+      "id": "Jz7ZWKumqfQ",
       "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "Funniest bit of British comedy",
-      "channel": "MillerTime",
-      "views": 6882784,
-      "duration": 131.0,
-      "url": "https://www.youtube.com/watch?v=34mk2F4iff4"
+      "genre_hint": "fantasy_mythology",
+      "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
+      "channel": "Movieclips",
+      "views": 6794221,
+      "duration": 163.0,
+      "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
     },
     {
       "id": "SdS15vKWsHo",
@@ -593,7 +599,7 @@
       "genre_hint": "horror_mystery",
       "title": "The Changing Room - Short Horror Film",
       "channel": "Grimoire Horror",
-      "views": 5746819,
+      "views": 5746938,
       "duration": 266.0,
       "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
     },
@@ -603,9 +609,29 @@
       "genre_hint": "comedy_sitcom",
       "title": "the office try not to laugh challenge | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 5694375,
+      "views": 5694414,
       "duration": 501.0,
       "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+    },
+    {
+      "id": "RUF0W3Nk_xE",
+      "window": "today",
+      "genre_hint": "comedy_sitcom",
+      "title": "🎤 Mike's Kindergarten Comedy Fun! | Monsters, Inc. | Disney Kids",
+      "channel": "Disney Kids",
+      "views": 3918940,
+      "duration": 89.0,
+      "url": "https://www.youtube.com/watch?v=RUF0W3Nk_xE"
+    },
+    {
+      "id": "hXfsIu032lQ",
+      "window": "today",
+      "genre_hint": "action_thriller",
+      "title": "Evil Ryu Vs Akuma (2026) Final Fight Scene | Street Fighter Movie Clip 4K",
+      "channel": "MovieGasm‍․com",
+      "views": 3486570,
+      "duration": 558.0,
+      "url": "https://www.youtube.com/watch?v=hXfsIu032lQ"
     },
     {
       "id": "L7wCy1IOwOw",
@@ -613,7 +639,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 3407422,
+      "views": 3407500,
       "duration": 588.0,
       "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
     },
@@ -623,39 +649,19 @@
       "genre_hint": "action_thriller",
       "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
       "channel": "Rotten Tomatoes Coming Soon",
-      "views": 3214325,
+      "views": 3214467,
       "duration": 38.0,
       "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
     },
     {
-      "id": "e6t7MlE7hj0",
+      "id": "czG9Xh5tGa0",
       "window": "today",
       "genre_hint": "action_thriller",
-      "title": "Rally | An Unreal Engine Action Thriller Short Film",
-      "channel": "Santiago Menghini",
-      "views": 2394251,
-      "duration": 597.0,
-      "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
-    },
-    {
-      "id": "sY5dFGjGkSk",
-      "window": "today",
-      "genre_hint": "fantasy_mythology",
-      "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
-      "channel": "Tales Reforged",
-      "views": 1750843,
-      "duration": 192.0,
-      "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
-    },
-    {
-      "id": "FpD9YReYJZQ",
-      "window": "today",
-      "genre_hint": "drama_prestige",
-      "title": "The Coldest Advice ever given to MAN 👨 ",
-      "channel": "King Ben",
-      "views": 1577254,
-      "duration": 75.0,
-      "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
+      "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
+      "channel": "Bollywood Climax",
+      "views": 2702678,
+      "duration": 1036.0,
+      "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
     }
   ],
   "top_yt_week": [
@@ -665,9 +671,19 @@
       "genre_hint": "animated_cinema",
       "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
       "channel": "Ash Edits",
-      "views": 28643023,
+      "views": 28643181,
       "duration": 13.0,
       "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
+    },
+    {
+      "id": "_HZbkdEggHI",
+      "window": "week",
+      "genre_hint": "crime_mafia",
+      "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
+      "channel": "Insider",
+      "views": 16265082,
+      "duration": 503.0,
+      "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
     },
     {
       "id": "Jz7ZWKumqfQ",
@@ -685,7 +701,7 @@
       "genre_hint": "animated_cinema",
       "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
       "channel": "Jemartob",
-      "views": 5574968,
+      "views": 5574995,
       "duration": 21.0,
       "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
     },
@@ -695,19 +711,29 @@
       "genre_hint": "crime_mafia",
       "title": "𝐈 𝐀𝐋𝐖𝐀𝐘𝐒 𝐖𝐀𝐍𝐓𝐄𝐃 𝐓𝐎 𝐁𝐄 𝐀 𝐆𝐀𝐍𝐆𝐒𝐓𝐄𝐑",
       "channel": "piot",
-      "views": 5011534,
+      "views": 5011522,
       "duration": 70.0,
       "url": "https://www.youtube.com/watch?v=WVVxGJ7juj0"
     },
     {
-      "id": "Xv7I9a2piiA",
+      "id": "k_CxMefC7mA",
       "window": "week",
-      "genre_hint": "world_indian_cinema",
-      "title": "SATISFYA - KOREAN MIX HINDI SONG /KOREAN BOYS SCHOOL FIGHT",
-      "channel": "Sakshi Malik",
-      "views": 4351845,
-      "duration": 239.0,
-      "url": "https://www.youtube.com/watch?v=Xv7I9a2piiA"
+      "genre_hint": "animated_cinema",
+      "title": "D E M O N S - [Demon Slayer 4k edit]",
+      "channel": "eclips",
+      "views": 4541222,
+      "duration": 45.0,
+      "url": "https://www.youtube.com/watch?v=k_CxMefC7mA"
+    },
+    {
+      "id": "-gn2H0XCOHU",
+      "window": "week",
+      "genre_hint": "sports_underdog",
+      "title": "YOU CAN’T WIN - Rocky IV | Edit",
+      "channel": "MrTouch",
+      "views": 4343279,
+      "duration": 180.0,
+      "url": "https://www.youtube.com/watch?v=-gn2H0XCOHU"
     },
     {
       "id": "UhNOlb4yXXw",
@@ -715,7 +741,7 @@
       "genre_hint": "crime_mafia",
       "title": "when a gangster film is too realistic",
       "channel": "Du Cinema",
-      "views": 3831167,
+      "views": 3835646,
       "duration": 1089.0,
       "url": "https://www.youtube.com/watch?v=UhNOlb4yXXw"
     },
@@ -725,19 +751,9 @@
       "genre_hint": "animated_cinema",
       "title": "[4K] One Piece「AMV/Edit」(Royalty)",
       "channel": "Jemartob",
-      "views": 3470614,
+      "views": 3470698,
       "duration": 97.0,
       "url": "https://www.youtube.com/watch?v=gt61WFQ-Uu0"
-    },
-    {
-      "id": "dyqJjg_Y7JY",
-      "window": "week",
-      "genre_hint": "world_indian_cinema",
-      "title": "Big Mouth | Gangsta's Paradise",
-      "channel": "swillji",
-      "views": 3361075,
-      "duration": 218.0,
-      "url": "https://www.youtube.com/watch?v=dyqJjg_Y7JY"
     },
     {
       "id": "sY5dFGjGkSk",
@@ -745,31 +761,61 @@
       "genre_hint": "fantasy_mythology",
       "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
       "channel": "Tales Reforged",
-      "views": 1750843,
+      "views": 1750930,
       "duration": 192.0,
       "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
-    },
-    {
-      "id": "FpD9YReYJZQ",
-      "window": "week",
-      "genre_hint": "drama_prestige",
-      "title": "The Coldest Advice ever given to MAN 👨 ",
-      "channel": "King Ben",
-      "views": 1577254,
-      "duration": 75.0,
-      "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
     }
   ],
   "top_yt_month": [
+    {
+      "id": "3jqt7MxifiU",
+      "window": "month",
+      "genre_hint": "drama_prestige",
+      "title": "[4K] Breaking Bad「Edit」- (Money Trees)",
+      "channel": "Jemartob",
+      "views": 6160707,
+      "duration": 35.0,
+      "url": "https://www.youtube.com/watch?v=3jqt7MxifiU"
+    },
+    {
+      "id": "FpD9YReYJZQ",
+      "window": "month",
+      "genre_hint": "drama_prestige",
+      "title": "The Coldest Advice ever given to MAN 👨 ",
+      "channel": "King Ben",
+      "views": 1577519,
+      "duration": 75.0,
+      "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
+    },
     {
       "id": "1MfLWuKmmnI",
       "window": "month",
       "genre_hint": "comedy_sitcom",
       "title": "Bloopers & Outtakes | Minimum Wage",
       "channel": "American High",
-      "views": 714655,
+      "views": 714805,
       "duration": 521.0,
       "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
+    },
+    {
+      "id": "_O0FmrKHXWg",
+      "window": "month",
+      "genre_hint": "drama_prestige",
+      "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
+      "channel": "FX Networks",
+      "views": 421167,
+      "duration": 239.0,
+      "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
+    },
+    {
+      "id": "x3Nu_6ecS90",
+      "window": "month",
+      "genre_hint": "superhero_scifi",
+      "title": "watch this before doomsday..",
+      "channel": "Nixx",
+      "views": 305838,
+      "duration": 278.0,
+      "url": "https://www.youtube.com/watch?v=x3Nu_6ecS90"
     },
     {
       "id": "yZcLZQrB_hI",
@@ -777,7 +823,7 @@
       "genre_hint": "horror_mystery",
       "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
       "channel": "AB Toon Tv",
-      "views": 298892,
+      "views": 299485,
       "duration": 491.0,
       "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
     },
@@ -787,7 +833,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
       "channel": "Star  upsc 01",
-      "views": 63811,
+      "views": 63955,
       "duration": 223.0,
       "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
     }
@@ -831,15 +877,6 @@
     },
     {
       "sub": "Fantasy",
-      "title": "Tomi Adeyemi Apologizes After Speaking Out Against ‘Children of Blood and Bone’ Movie and Now Plans to Support It: ‘Sorry for Distracting From the Power of This Moment’",
-      "score": 314,
-      "comments": 166,
-      "engagement": 812,
-      "days": 7,
-      "url": "https://www.reddit.com/r/Fantasy/comments/1yd139j/tomi_adeyemi_apologizes_after_speaking_out/"
-    },
-    {
-      "sub": "Fantasy",
       "title": "What fantasy book sparked your love of reading?",
       "score": 66,
       "comments": 217,
@@ -866,15 +903,6 @@
       "url": "https://www.reddit.com/r/ActionMovies/comments/1ycdb59/is_the_rock_the_definitive_90s_action_blockbuster/"
     },
     {
-      "sub": "movies",
-      "title": "What’s a movie that starts off great but completely falls apart by the end, or starts off poorly but finishes incredibly strong?",
-      "score": 8,
-      "comments": 177,
-      "engagement": 539,
-      "days": 7,
-      "url": "https://www.reddit.com/r/movies/comments/1ydcc88/whats_a_movie_that_starts_off_great_but/"
-    },
-    {
       "sub": "bollywoodmemes",
       "title": "Qazi Bhai.",
       "score": 411,
@@ -882,6 +910,24 @@
       "engagement": 471,
       "days": 7,
       "url": "https://www.reddit.com/r/bollywoodmemes/comments/1ycro1y/qazi_bhai/"
+    },
+    {
+      "sub": "marvelmemes",
+      "title": "Smartest person of the universe btw",
+      "score": 335,
+      "comments": 45,
+      "engagement": 470,
+      "days": 7,
+      "url": "https://www.reddit.com/r/marvelmemes/comments/1yddp44/smartest_person_of_the_universe_btw/"
+    },
+    {
+      "sub": "ActionMovies",
+      "title": "L.A. Confidential (1997)",
+      "score": 194,
+      "comments": 70,
+      "engagement": 404,
+      "days": 7,
+      "url": "https://www.reddit.com/r/ActionMovies/comments/1ycmfqy/la_confidential_1997/"
     }
   ]
 }

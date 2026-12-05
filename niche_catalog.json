@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-05T11:42:27Z",
+  "last_3day_sync_utc": "2026-12-05T13:29:51Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -11,15 +11,15 @@
     "My Demon Ep 6",
     "Sai Pallavi",
     "Godzilla",
-    "Avengers: Doomsday",
-    "Choice"
+    "Choice",
+    "Avengers: Doomsday"
   ],
   "recent_genres": [
-    "action_thriller",
     "fantasy_mythology",
     "action_thriller",
     "fantasy_mythology",
     "action_thriller",
+    "superhero_scifi",
     "superhero_scifi",
     "superhero_scifi",
     "superhero_scifi"
@@ -28,72 +28,72 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1724.7,
+      "total_score": 1621.5,
       "top_topic": "Rock",
-      "count": 93
+      "count": 88
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 1180.1,
-      "top_topic": "Violent Night",
-      "count": 67
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 852.7,
-      "top_topic": "Dhurandhar",
-      "count": 35
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 794.0,
-      "top_topic": "Funniest",
-      "count": 33
+      "total_score": 1111.1,
+      "top_topic": "Doomsday",
+      "count": 53
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 608.9,
+      "total_score": 687.4,
       "top_topic": "Toy Story 5",
-      "count": 20
+      "count": 22
     },
     {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 547.6,
-      "top_topic": "Ancalagon the Black",
-      "count": 15
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 504.1,
-      "top_topic": "Anger",
-      "count": 16
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 653.8,
+      "top_topic": "Kindergarten Comedy Fun",
+      "count": 28
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 474.1,
+      "total_score": 545.4,
       "top_topic": "Lines",
-      "count": 15
+      "count": 18
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 448.4,
+      "top_topic": "Forest",
+      "count": 12
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 332.8,
+      "top_topic": "Dhurandhar",
+      "count": 14
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 332.8,
+      "top_topic": "YOU CAN",
+      "count": 11
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 281.0,
+      "total_score": 278.1,
       "top_topic": "Changing",
       "count": 12
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 256.7,
-      "top_topic": "Soviet Connection",
-      "count": 7
+      "total_score": 232.5,
+      "top_topic": "Mob Boss Rates",
+      "count": 6
     },
     {
       "genre": "romance_teen_drama",
@@ -111,6 +111,65 @@
     }
   ],
   "live_3day_top_topics": [
+    {
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.88,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.88,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.88,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.88,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Forest",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
     {
       "topic": "Ancalagon the Black",
       "genre": "fantasy_mythology",
@@ -156,47 +215,13 @@
       ]
     },
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
+      "topic": "Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 62.67,
       "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
+        "Reddit-7d(r/boxoffice)"
       ]
     },
     {
@@ -224,49 +249,28 @@
       ]
     },
     {
-      "topic": "Children of Blood and Bone",
-      "genre": "fantasy_mythology",
-      "subcategory": "epic_theatrical_hype",
-      "format": "release_hype",
-      "score": 52.0,
-      "sources": [
-        "JoBlo",
-        "Reddit-7d(r/Fantasy)"
-      ]
-    },
-    {
       "topic": "Dhurandhar",
       "genre": "world_indian_cinema",
       "subcategory": "global_cinema_hype",
       "format": "release_hype",
-      "score": 46.55,
+      "score": 48.98,
       "sources": [
         "Reddit-7d(r/bollywood)",
         "Variety"
       ]
     },
     {
-      "topic": "Funniest",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "British",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
       "topic": "Changing",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Room",
       "genre": "horror_mystery",
       "subcategory": "horror_scariest_ranking",
       "format": "edit_ranking",

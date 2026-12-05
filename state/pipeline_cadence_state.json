@@ -2,14 +2,8 @@
   "current_day_index": 1,
   "song_subcat_index": 2,
   "cycle_count": 7,
-  "last_run_utc": "2026-12-04T21:01:26Z",
+  "last_run_utc": "2026-12-05T13:31:09Z",
   "history": [
-    {
-      "timestamp_utc": "2026-11-21T12:49:41Z",
-      "day": 4,
-      "name": "Song Trend Edits (Zero Voiceover)",
-      "result": "completed"
-    },
     {
       "timestamp_utc": "2026-11-21T20:16:35Z",
       "day": 1,
@@ -209,6 +203,13 @@
     },
     {
       "timestamp_utc": "2026-12-04T21:01:26Z",
+      "day": 1,
+      "name": "Cinema Group",
+      "result": "failed",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', 'run_pipeline.py', '--format', 'edit_ranking', '--topic', 'Avengers: Doomsday', '--genre', 'superhero_scifi', '--preempt', '--upload']' returned non-zero exit status 1."
+    },
+    {
+      "timestamp_utc": "2026-12-05T13:31:09Z",
       "day": 1,
       "name": "Cinema Group",
       "result": "failed",
