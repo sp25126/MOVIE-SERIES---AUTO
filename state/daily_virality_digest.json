@@ -1,12 +1,40 @@
 {
-  "scan_time_utc": "2026-12-05T13:29:51Z",
+  "scan_time_utc": "2026-12-06T11:39:41Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Lines",
-      "lead_genre": "drama_prestige",
-      "lead_score": 80.88,
+      "lead_winner": "Maatrubhumi",
+      "lead_genre": "world_indian_cinema",
+      "lead_score": 90.0,
       "top_candidates": [
+        {
+          "topic": "Maatrubhumi",
+          "genre": "world_indian_cinema",
+          "subcategory": "indian_cinema_mass_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "mass edit shorts",
+          "score": 90.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
+          "sources": [
+            "NDTV",
+            "Reddit-7d(r/bollywoodmemes)",
+            "The Times of India"
+          ],
+          "headlines": [
+            "Be careful out there everyone. I had 2 Maatrubhumi tickets in my car and someone broke in and left 4 more 🥲",
+            "Bhoi's version of maintaing peace - Maatrubhumi [Full Body]",
+            "Maatrubhumi Box Office Collection Day 2: After A Slow Start, Salman Khan's Film Crosses Rs 20 Crore Mark",
+            "'Maatrubhumi' box office collection day 2: Salman Khan's war drama earns over Rs 13 cr; Apoorva Lakhia's"
+          ]
+        },
         {
           "topic": "Lines",
           "genre": "drama_prestige",
@@ -20,7 +48,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1263501,
+          "yt_views": 1264689,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -43,7 +71,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1263501,
+          "yt_views": 1264689,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -66,7 +94,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1263501,
+          "yt_views": 1264689,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -89,7 +117,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1263501,
+          "yt_views": 1264689,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -98,6 +126,30 @@
             "YT-Week"
           ],
           "headlines": []
+        },
+        {
+          "topic": "Kids",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "funny moments edit shorts",
+          "score": 75.24,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 84.1,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 3924121,
+          "yt_hits": 1,
+          "reddit_hits": 1,
+          "sources": [
+            "Reddit-7d(r/MovieDetails)",
+            "YT-Today"
+          ],
+          "headlines": [
+            "In Unaccompanied Minors (2006), there are three guards stationed in the hallway outside of the holding facilities at the airport. The guards in the hall are all played by members of the legendary Canadian comedy troupe, The Kids in the Hall."
+          ]
         },
         {
           "topic": "Forest",
@@ -112,7 +164,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 13588442,
+          "yt_views": 13589094,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -134,7 +186,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3501860,
+          "yt_views": 3505282,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -156,7 +208,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3501860,
+          "yt_views": 3505282,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -178,7 +230,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3501860,
+          "yt_views": 3505282,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -186,53 +238,6 @@
             "YT-Week"
           ],
           "headlines": []
-        },
-        {
-          "topic": "Cinematic",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3501860,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Doomsday",
-          "genre": "superhero_scifi",
-          "subcategory": "superhero_spoiler_commentary",
-          "recommended_format": "scene_commentary",
-          "query_suffix": "scene edit shorts",
-          "score": 62.67,
-          "horizons": {
-            "3d": 81.7,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 3,
-          "sources": [
-            "Reddit-7d(r/boxoffice)"
-          ],
-          "headlines": [
-            "XXR on BOT: \"Agreed that capacity matters most right now, because the interest/sales are there. MTC capacity is at 71% of BND T-1 for OW. If the theaters can find a way to have them at parity by Doomsday T-1, then yea we can probably get to $470-520M for OW.\"",
-            "Advance bookings for Avengers: Doomsday in India are open ahead of its December 17, 2026 release, with overall pre-sales crossing 16.35 lakh tickets(1.635M) and ₹98 crore(10.53 million US dollars) as of December 5, 2026.",
-            "Jat: £17m($22m USD) presales for Doomsday. Expected £35m($45m USD) final presales"
-          ]
         }
       ],
       "top_yt_today": [
@@ -242,19 +247,9 @@
           "genre_hint": "horror_mystery",
           "title": "Ignore It - Short Horror Film ( Award Winning )",
           "channel": "Grimoire Horror",
-          "views": 13869811,
+          "views": 13883735,
           "duration": 394.0,
           "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
-        },
-        {
-          "id": "EkwdYSn3Uws",
-          "window": "today",
-          "genre_hint": "horror_mystery",
-          "title": "Elf recut as a Thriller - Trailer Mix",
-          "channel": "CineFix",
-          "views": 9533182,
-          "duration": 135.0,
-          "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
         },
         {
           "id": "Jz7ZWKumqfQ",
@@ -262,7 +257,7 @@
           "genre_hint": "fantasy_mythology",
           "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
           "channel": "Movieclips",
-          "views": 6794221,
+          "views": 6794547,
           "duration": 163.0,
           "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
         },
@@ -272,7 +267,7 @@
           "genre_hint": "horror_mystery",
           "title": "The Changing Room - Short Horror Film",
           "channel": "Grimoire Horror",
-          "views": 5746938,
+          "views": 5748934,
           "duration": 266.0,
           "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
         },
@@ -282,19 +277,39 @@
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5694414,
+          "views": 5694745,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+        },
+        {
+          "id": "Jxq13WJxLDY",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "Hungry | Short Horror Film",
+          "channel": "ACMofficial",
+          "views": 4233704,
+          "duration": 275.0,
+          "url": "https://www.youtube.com/watch?v=Jxq13WJxLDY"
         }
       ],
       "top_yt_week": [
+        {
+          "id": "FY00zwMZsqM",
+          "window": "week",
+          "genre_hint": "fantasy_mythology",
+          "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
+          "channel": "Movieclips",
+          "views": 42003512,
+          "duration": 198.0,
+          "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
+        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28643181,
+          "views": 28645117,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
@@ -304,7 +319,7 @@
           "genre_hint": "crime_mafia",
           "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
           "channel": "Insider",
-          "views": 16265082,
+          "views": 16266099,
           "duration": 503.0,
           "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         },
@@ -314,41 +329,31 @@
           "genre_hint": "fantasy_mythology",
           "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
           "channel": "Movieclips",
-          "views": 6794221,
+          "views": 6794547,
           "duration": 163.0,
           "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
         },
         {
-          "id": "7fmW9faGDDI",
+          "id": "7Kf2ozcdk3o",
           "window": "week",
-          "genre_hint": "animated_cinema",
-          "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
-          "channel": "Jemartob",
-          "views": 5574995,
-          "duration": 21.0,
-          "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
-        },
-        {
-          "id": "WVVxGJ7juj0",
-          "window": "week",
-          "genre_hint": "crime_mafia",
-          "title": "𝐈 𝐀𝐋𝐖𝐀𝐘𝐒 𝐖𝐀𝐍𝐓𝐄𝐃 𝐓𝐎 𝐁𝐄 𝐀 𝐆𝐀𝐍𝐆𝐒𝐓𝐄𝐑",
-          "channel": "piot",
-          "views": 5011522,
-          "duration": 70.0,
-          "url": "https://www.youtube.com/watch?v=WVVxGJ7juj0"
+          "genre_hint": "sports_underdog",
+          "title": "RED",
+          "channel": "Ritzy Animation",
+          "views": 6060137,
+          "duration": 170.0,
+          "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
         }
       ],
       "top_yt_month": [
         {
-          "id": "3jqt7MxifiU",
+          "id": "zAjJYkUnTEs",
           "window": "month",
           "genre_hint": "drama_prestige",
-          "title": "[4K] Breaking Bad「Edit」- (Money Trees)",
-          "channel": "Jemartob",
-          "views": 6160707,
-          "duration": 35.0,
-          "url": "https://www.youtube.com/watch?v=3jqt7MxifiU"
+          "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
+          "channel": "Breaking Bad & Beyond",
+          "views": 1855984,
+          "duration": 132.0,
+          "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
         },
         {
           "id": "FpD9YReYJZQ",
@@ -356,19 +361,9 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1577519,
+          "views": 1585404,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
-        },
-        {
-          "id": "1MfLWuKmmnI",
-          "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "Bloopers & Outtakes | Minimum Wage",
-          "channel": "American High",
-          "views": 714805,
-          "duration": 521.0,
-          "url": "https://www.youtube.com/watch?v=1MfLWuKmmnI"
         },
         {
           "id": "_O0FmrKHXWg",
@@ -376,105 +371,115 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 421167,
+          "views": 421560,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         },
         {
-          "id": "x3Nu_6ecS90",
+          "id": "yZcLZQrB_hI",
           "window": "month",
-          "genre_hint": "superhero_scifi",
-          "title": "watch this before doomsday..",
-          "channel": "Nixx",
-          "views": 305838,
-          "duration": 278.0,
-          "url": "https://www.youtube.com/watch?v=x3Nu_6ecS90"
+          "genre_hint": "horror_mystery",
+          "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
+          "channel": "AB Toon Tv",
+          "views": 306415,
+          "duration": 491.0,
+          "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
+        },
+        {
+          "id": "uKWVdh4bOfk",
+          "window": "month",
+          "genre_hint": "comedy_sitcom",
+          "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
+          "channel": "Star  upsc 01",
+          "views": 65451,
+          "duration": 223.0,
+          "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
         }
       ],
       "genre_leaderboard": [
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1621.5,
-          "top_topic": "Rock",
+          "total_score": 1572.6,
+          "top_topic": "Evil Ryu Vs Akuma",
           "count": 88
-        },
-        {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 1111.1,
-          "top_topic": "Doomsday",
-          "count": 53
-        },
-        {
-          "genre": "animated_cinema",
-          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 687.4,
-          "top_topic": "Toy Story 5",
-          "count": 22
         },
         {
           "genre": "comedy_sitcom",
           "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 653.8,
-          "top_topic": "Kindergarten Comedy Fun",
-          "count": 28
-        },
-        {
-          "genre": "drama_prestige",
-          "label": "Prestige Drama & Biopics",
-          "total_score": 545.4,
-          "top_topic": "Lines",
-          "count": 18
+          "total_score": 888.8,
+          "top_topic": "Kids",
+          "count": 32
         },
         {
           "genre": "fantasy_mythology",
           "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 448.4,
+          "total_score": 769.6,
           "top_topic": "Forest",
-          "count": 12
+          "count": 29
         },
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 332.8,
-          "top_topic": "Dhurandhar",
-          "count": 14
+          "total_score": 698.1,
+          "top_topic": "Maatrubhumi",
+          "count": 24
+        },
+        {
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 671.6,
+          "top_topic": "Doomsday",
+          "count": 29
+        },
+        {
+          "genre": "drama_prestige",
+          "label": "Prestige Drama & Biopics",
+          "total_score": 547.9,
+          "top_topic": "Lines",
+          "count": 19
+        },
+        {
+          "genre": "animated_cinema",
+          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+          "total_score": 546.5,
+          "top_topic": "Kung Fu Panda",
+          "count": 18
+        },
+        {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 488.7,
+          "top_topic": "Mob Boss Rates",
+          "count": 13
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 332.8,
-          "top_topic": "YOU CAN",
+          "total_score": 352.5,
+          "top_topic": "Coach Carter",
           "count": 11
         },
         {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 278.1,
+          "total_score": 300.3,
           "top_topic": "Changing",
           "count": 12
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 232.5,
-          "top_topic": "Mob Boss Rates",
-          "count": 6
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
           "total_score": 45.0,
-          "top_topic": "A Swedish Love Story",
+          "top_topic": "In Waves",
           "count": 3
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 0.0,
-          "top_topic": "",
-          "count": 0
+          "total_score": 30.0,
+          "top_topic": "Vought Rising Character Posters",
+          "count": 2
         }
       ]
     },
@@ -570,7 +575,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Lines",
+    "cinema_leader": "Maatrubhumi",
     "tv_series_leader": "Suits",
     "mentalist_episode": 10,
     "song_trend_leader": "N/A"
