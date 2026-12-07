@@ -91,6 +91,12 @@ def apply_minor_copyright_tweaks(video_path: Path, topic: str = "", genre: str =
         "scale=1080:1920,eq=contrast=1.05:saturation=1.08,format=yuv420p[vout]"
     )
 
+    try:
+        from dsp_renderer import _get_video_encoder_flags
+        vcodec_flags = _get_video_encoder_flags()
+    except Exception:
+        vcodec_flags = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19"]
+
     if bgm_path and bgm_path.exists():
         logger.info(f"[Copyright Guardian] Replacing claimed audio with clean royalty-free BGM: {bgm_path.name}")
         af = (
@@ -103,7 +109,7 @@ def apply_minor_copyright_tweaks(video_path: Path, topic: str = "", genre: str =
             "-filter_complex", f"{vf};{af}",
             "-map", "[vout]", "-map", "[aout]",
             "-shortest",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
+            *vcodec_flags, "-r", "30",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
             str(tmp_out),
         ]
@@ -118,7 +124,7 @@ def apply_minor_copyright_tweaks(video_path: Path, topic: str = "", genre: str =
             FFMPEG, "-y", "-i", str(vp),
             "-filter_complex", f"{vf};{af}",
             "-map", "[vout]", "-map", "[aout]",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
+            *vcodec_flags, "-r", "30",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
             str(tmp_out),
         ]

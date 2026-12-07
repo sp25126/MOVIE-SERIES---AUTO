@@ -31,7 +31,9 @@ HISTORY_FILE = STATE_DIR / "used_history.json"
 
 def load_history() -> dict:
     if HISTORY_FILE.exists():
-        try:
+        if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
+    try:
             with open(HISTORY_FILE, "r", encoding="utf-8") as f:
                 return json.load(f)
         except Exception:
@@ -49,6 +51,8 @@ def load_history() -> dict:
 
 
 def save_history(history: dict) -> None:
+    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
     try:
         with open(HISTORY_FILE, "w", encoding="utf-8") as f:
             json.dump(history, f, indent=2)
@@ -79,8 +83,8 @@ def _get_yt_cookies_args() -> List[str]:
         cookies_file.parent.mkdir(parents=True, exist_ok=True)
         cookies_file.write_text(os.environ["YT_COOKIES_TXT"], encoding="utf-8")
     if cookies_file.exists() and cookies_file.stat().st_size > 100:
-        return ["--cookies", str(cookies_file)]
-    return []
+        return ["--no-check-certificates", "--cookies", str(cookies_file)]
+    return ["--no-check-certificates"]
 
 
 def scout_youtube_candidates(
@@ -106,12 +110,16 @@ def scout_youtube_candidates(
 
     for q in queries:
         cmd = ["yt-dlp", *_get_yt_cookies_args(), "--flat-playlist", "--dump-json", "--no-warnings", f"ytsearch25:{q}"]
-        try:
+        if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
+    try:
             proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=40)
             for line in proc.stdout.splitlines():
                 if not line.strip():
                     continue
-                try:
+                if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
+    try:
                     d = json.loads(line)
                     vid = d.get("id")
                     if not vid or vid in seen or is_clip_used(vid, history):
@@ -167,13 +175,17 @@ def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
             "-o", str(out_path),
             f"https://www.youtube.com/watch?v={vid}"
         ]
-        try:
+        if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
+    try:
             subprocess.run(cmd, check=True, timeout=90)
         except Exception as e:
             logger.warning(f"Failed to download {vid}: {e}")
             return None
 
     # Vision QA: Check dimensions, fps, duration, and white pixel density
+    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
     try:
         cap = cv2.VideoCapture(str(out_path))
         fps = cap.get(cv2.CAP_PROP_FPS)
@@ -278,6 +290,8 @@ def generate_viral_metadata(
 
     # 3. Popular & currently trending hashtags from live harvester
     trending_tags: List[str] = []
+    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
     try:
         from hashtag_harvester import harvest_trending_hashtags
         trending_tags = harvest_trending_hashtags()[:8]
@@ -326,6 +340,8 @@ def _load_yt_credentials():
 
 def upload_short_to_youtube(meta_path: pathlib.Path) -> Optional[str]:
     """Uploads and schedules a rendered Short directly to YouTube using config/youtube_token.json."""
+    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
     try:
         from googleapiclient.discovery import build
         from googleapiclient.http import MediaFileUpload
@@ -368,6 +384,8 @@ def upload_short_to_youtube(meta_path: pathlib.Path) -> Optional[str]:
 
 def check_blocked_channel_videos(max_videos: int = 200) -> dict:
     """Scans the YouTube channel for globally blocked, rejected, or region-restricted videos."""
+    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
     try:
         from googleapiclient.discovery import build
         creds = _load_yt_credentials()
@@ -417,6 +435,43 @@ def check_blocked_channel_videos(max_videos: int = 200) -> dict:
         return {"scanned": 0, "global_blocks": [], "partial_blocks": [], "error": str(e)}
 
 
+def apply_dual_engine_copyright_shield(
+    video_path: pathlib.Path,
+    source_clips: List[dict],
+    topic: str = "",
+    genre: str = "action_thriller"
+) -> pathlib.Path:
+    """
+    Dual-Engine Copyright Filter & Auto-Tweaker:
+      - Engine 1 (Metadata & YouTube Content-ID Scan): inspects source clips & final MP4 via copyright_guardian.
+      - Engine 2 (Transformative Audio/Visual Shield): if any copyright asset/CID risk is detected, applies
+        +5% pitch/tempo shift, 0.94x zoom/crop, color grade shift, or replaces claimed audio with clean BGM.
+    """
+    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
+    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
+    try:
+        from copyright_guardian import scan_final_video_copyright, apply_minor_copyright_tweaks
+        norm_clips = [{"id": f"yt_{c['id']}" if not str(c.get("id", "")).startswith("yt_") else c["id"], **c} for c in source_clips]
+        audit = scan_final_video_copyright(video_path, norm_clips)
+        if not audit.get("clean", True):
+            risk = audit.get("risk_level", "medium")
+            logger.warning(f"🛡️ [Dual-Engine Copyright Filter] Risk={risk.upper()} | Reasons={audit.get('reasons')}")
+            video_path = apply_minor_copyright_tweaks(
+                video_path,
+                topic=topic,
+                genre=genre,
+                replace_audio_with_bgm=(risk == "high"),
+            )
+            logger.info(f"🛡️ [Dual-Engine Copyright Shield] Transformative tweaks applied -> {video_path.name}")
+        else:
+            logger.info("🛡️ [Dual-Engine Copyright Filter] Clean — 0 copyright/Content-ID flags.")
+    except Exception as e:
+        logger.warning(f"Dual-engine copyright shield note: {e}")
+    return video_path
+
+
 def book_schedule_and_metadata(
     category: str,
     video_path: pathlib.Path,
@@ -460,6 +515,8 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
         return cl in used_titles or any(slug in s for s in existing_stems)
 
     candidates: List[str] = []
+    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
     try:
         if category == "song_trends":
             from song_trend_radar import scan_dynamic_song_virality
@@ -470,7 +527,9 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
                     candidates.append(s)
         elif category == "tv_series":
             generic_noise = {"lines", "like", "generated", "hexed", "shorts", "edit", "edits", "series", "movie"}
-            try:
+            if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
+        return video_path
+    try:
                 from tv_series_radar import scan_dynamic_tv_virality
                 rep = scan_dynamic_tv_virality() or {}
                 for item in rep.get("ranked_shows", []):
@@ -566,6 +625,7 @@ def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 0.
         genre="action_thriller",
         full_uncut=full_uncut
     )
+    res = apply_dual_engine_copyright_shield(res, verified_clips, topic=topic, genre="action_thriller")
 
     proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
     logger.info(f"Generated proof sheet: {proof.name}")
@@ -653,6 +713,7 @@ def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float 
         genre="crime_drama",
         full_uncut=full_uncut
     )
+    res = apply_dual_engine_copyright_shield(res, verified_clips, topic=topic, genre="crime_drama")
 
     proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
     logger.info(f"Generated proof sheet: {proof.name}")
@@ -736,6 +797,7 @@ def produce_mentalist_short(clip_dur: float = 0.0, full_uncut: bool = True, auto
         genre="mystery_detective",
         full_uncut=full_uncut
     )
+    res = apply_dual_engine_copyright_shield(res, verified_clips, topic=topic, genre="mystery_detective")
 
     proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
     logger.info(f"Generated proof sheet: {proof.name}")
@@ -810,6 +872,7 @@ def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float =
         output_mp4=out_mp4,
         clip_dur=0.0 if full_uncut else float(clip_dur)
     )
+    res = apply_dual_engine_copyright_shield(res, verified_clips, topic=song, genre="phonk_trend")
 
     proof = generate_proof_sheet(res, OUTPUT_DIR / f"{res.stem}_proof.jpg")
     logger.info(f"Generated proof sheet: {proof.name}")

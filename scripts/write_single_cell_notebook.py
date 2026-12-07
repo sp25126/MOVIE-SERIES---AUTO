@@ -8,6 +8,7 @@ RUN_MODE = "All 4 Categories Daily Batch" #@param ["All 4 Categories Daily Batch
 FULL_UNCUT_EDITS = True #@param {type:"boolean"}
 CLIP_DURATION_SEC = 0 #@param {type:"integer"}
 USE_GPU_NVENC = True #@param {type:"boolean"}
+DUAL_ENGINE_COPYRIGHT_SHIELD = True #@param {type:"boolean"}
 UPLOAD_TO_YOUTUBE = True #@param {type:"boolean"}
 CHECK_BLOCKED_VIDEOS = True #@param {type:"boolean"}
 MOUNT_GOOGLE_DRIVE = True #@param {type:"boolean"}
@@ -31,6 +32,7 @@ os.environ["DEBIAN_FRONTEND"] = "noninteractive"
 os.environ["HF_DATASETS_TRUST_REMOTE_CODE"] = "1"
 os.environ["TRANSFORMERS_TRUST_REMOTE_CODE"] = "1"
 os.environ["OTAKU_DRIVE_DIR"] = DRIVE_STUDIO_DIR
+os.environ["DUAL_ENGINE_COPYRIGHT_SHIELD"] = "1" if DUAL_ENGINE_COPYRIGHT_SHIELD else "0"
 if GEMINI_API_KEY and GEMINI_API_KEY.strip():
     os.environ["GEMINI_API_KEY"] = GEMINI_API_KEY.strip()
 if YT_TOKEN_JSON and YT_TOKEN_JSON.strip():
