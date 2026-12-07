@@ -31,7 +31,7 @@ HISTORY_FILE = STATE_DIR / "used_history.json"
 
 def load_history() -> dict:
     if HISTORY_FILE.exists():
-    try:
+        try:
             with open(HISTORY_FILE, "r", encoding="utf-8") as f:
                 return json.load(f)
         except Exception:
