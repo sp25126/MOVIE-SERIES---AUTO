@@ -106,12 +106,12 @@ def scout_youtube_candidates(
 
     for q in queries:
         cmd = ["yt-dlp", *_get_yt_cookies_args(), "--flat-playlist", "--dump-json", "--no-warnings", f"ytsearch25:{q}"]
-    try:
+        try:
             proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=40)
             for line in proc.stdout.splitlines():
                 if not line.strip():
                     continue
-    try:
+                try:
                     d = json.loads(line)
                     vid = d.get("id")
                     if not vid or vid in seen or is_clip_used(vid, history):
@@ -167,7 +167,7 @@ def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
             "-o", str(out_path),
             f"https://www.youtube.com/watch?v={vid}"
         ]
-    try:
+        try:
             subprocess.run(cmd, check=True, timeout=90)
         except Exception as e:
             logger.warning(f"Failed to download {vid}: {e}")
@@ -505,7 +505,7 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
                     candidates.append(s)
         elif category == "tv_series":
             generic_noise = {"lines", "like", "generated", "hexed", "shorts", "edit", "edits", "series", "movie"}
-    try:
+            try:
                 from tv_series_radar import scan_dynamic_tv_virality
                 rep = scan_dynamic_tv_virality() or {}
                 for item in rep.get("ranked_shows", []):
