@@ -31,8 +31,6 @@ HISTORY_FILE = STATE_DIR / "used_history.json"
 
 def load_history() -> dict:
     if HISTORY_FILE.exists():
-        if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
             with open(HISTORY_FILE, "r", encoding="utf-8") as f:
                 return json.load(f)
@@ -51,8 +49,6 @@ def load_history() -> dict:
 
 
 def save_history(history: dict) -> None:
-    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
         with open(HISTORY_FILE, "w", encoding="utf-8") as f:
             json.dump(history, f, indent=2)
@@ -110,15 +106,11 @@ def scout_youtube_candidates(
 
     for q in queries:
         cmd = ["yt-dlp", *_get_yt_cookies_args(), "--flat-playlist", "--dump-json", "--no-warnings", f"ytsearch25:{q}"]
-        if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
             proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=40)
             for line in proc.stdout.splitlines():
                 if not line.strip():
                     continue
-                if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
                     d = json.loads(line)
                     vid = d.get("id")
@@ -175,8 +167,6 @@ def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
             "-o", str(out_path),
             f"https://www.youtube.com/watch?v={vid}"
         ]
-        if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
             subprocess.run(cmd, check=True, timeout=90)
         except Exception as e:
@@ -184,8 +174,6 @@ def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
             return None
 
     # Vision QA: Check dimensions, fps, duration, and white pixel density
-    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
         cap = cv2.VideoCapture(str(out_path))
         fps = cap.get(cv2.CAP_PROP_FPS)
@@ -290,8 +278,6 @@ def generate_viral_metadata(
 
     # 3. Popular & currently trending hashtags from live harvester
     trending_tags: List[str] = []
-    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
         from hashtag_harvester import harvest_trending_hashtags
         trending_tags = harvest_trending_hashtags()[:8]
@@ -340,8 +326,6 @@ def _load_yt_credentials():
 
 def upload_short_to_youtube(meta_path: pathlib.Path) -> Optional[str]:
     """Uploads and schedules a rendered Short directly to YouTube using config/youtube_token.json."""
-    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
         from googleapiclient.discovery import build
         from googleapiclient.http import MediaFileUpload
@@ -384,8 +368,6 @@ def upload_short_to_youtube(meta_path: pathlib.Path) -> Optional[str]:
 
 def check_blocked_channel_videos(max_videos: int = 200) -> dict:
     """Scans the YouTube channel for globally blocked, rejected, or region-restricted videos."""
-    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
         from googleapiclient.discovery import build
         creds = _load_yt_credentials()
@@ -447,8 +429,6 @@ def apply_dual_engine_copyright_shield(
       - Engine 2 (Transformative Audio/Visual Shield): if any copyright asset/CID risk is detected, applies
         +5% pitch/tempo shift, 0.94x zoom/crop, color grade shift, or replaces claimed audio with clean BGM.
     """
-    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
         return video_path
     try:
@@ -515,8 +495,6 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
         return cl in used_titles or any(slug in s for s in existing_stems)
 
     candidates: List[str] = []
-    if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
         if category == "song_trends":
             from song_trend_radar import scan_dynamic_song_virality
@@ -527,8 +505,6 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
                     candidates.append(s)
         elif category == "tv_series":
             generic_noise = {"lines", "like", "generated", "hexed", "shorts", "edit", "edits", "series", "movie"}
-            if os.environ.get("DUAL_ENGINE_COPYRIGHT_SHIELD", "1") not in ("1", "true", "True"):
-        return video_path
     try:
                 from tv_series_radar import scan_dynamic_tv_virality
                 rep = scan_dynamic_tv_virality() or {}
