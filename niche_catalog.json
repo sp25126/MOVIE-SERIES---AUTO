@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-06T11:39:41Z",
+  "last_3day_sync_utc": "2026-12-07T12:59:37Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,107 +28,95 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1572.6,
-      "top_topic": "Evil Ryu Vs Akuma",
-      "count": 88
+      "total_score": 2088.8,
+      "top_topic": "Extraction",
+      "count": 101
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 888.8,
+      "total_score": 749.3,
       "top_topic": "Kids",
       "count": 32
     },
     {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 657.0,
+      "top_topic": "Kung Fu Panda",
+      "count": 25
+    },
+    {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 769.6,
-      "top_topic": "Forest",
-      "count": 29
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 698.1,
-      "top_topic": "Maatrubhumi",
-      "count": 24
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 671.6,
-      "top_topic": "Doomsday",
-      "count": 29
+      "total_score": 591.7,
+      "top_topic": "Ancalagon the Black",
+      "count": 19
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 547.9,
+      "total_score": 444.7,
       "top_topic": "Lines",
-      "count": 19
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 546.5,
-      "top_topic": "Kung Fu Panda",
-      "count": 18
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 488.7,
-      "top_topic": "Mob Boss Rates",
-      "count": 13
+      "count": 15
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 352.5,
+      "total_score": 404.7,
       "top_topic": "Coach Carter",
       "count": 11
     },
     {
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 370.9,
+      "top_topic": "Spider",
+      "count": 34
+    },
+    {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 300.3,
+      "total_score": 332.8,
       "top_topic": "Changing",
-      "count": 12
+      "count": 16
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 322.1,
+      "top_topic": "Maatrubhumi",
+      "count": 13
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 45.0,
-      "top_topic": "In Waves",
+      "total_score": 34.8,
+      "top_topic": "Starring Olivia De Jonge",
       "count": 3
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 30.0,
-      "top_topic": "Vought Rising Character Posters",
-      "count": 2
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
     }
   ],
   "live_3day_top_topics": [
     {
-      "topic": "Maatrubhumi",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
+      "topic": "Extraction",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 90.0,
-      "sources": [
-        "NDTV",
-        "Reddit-7d(r/bollywoodmemes)",
-        "The Times of India"
-      ]
-    },
-    {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.88,
+      "score": 82.0,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -136,11 +124,11 @@
       ]
     },
     {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Guard",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 80.88,
+      "score": 82.0,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -148,11 +136,11 @@
       ]
     },
     {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Gina",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 80.88,
+      "score": 82.0,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -160,11 +148,59 @@
       ]
     },
     {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Carano",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 80.88,
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Shagird",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Patekar",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Engine",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Suspense",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 81.79,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -176,21 +212,22 @@
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
-      "score": 75.24,
+      "score": 76.12,
       "sources": [
         "Reddit-7d(r/MovieDetails)",
         "YT-Today"
       ]
     },
     {
-      "topic": "Forest",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
+      "topic": "Maatrubhumi",
+      "genre": "world_indian_cinema",
+      "subcategory": "global_cinema_hype",
+      "format": "release_hype",
+      "score": 73.7,
       "sources": [
-        "YT-Today",
-        "YT-Week"
+        "Hindustan Times",
+        "NDTV",
+        "Reddit-7d(r/bollywoodmemes)"
       ]
     },
     {
@@ -238,47 +275,14 @@
       ]
     },
     {
-      "topic": "Doomsday",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 63.03,
-      "sources": [
-        "Reddit-7d(r/boxoffice)",
-        "Substack"
-      ]
-    },
-    {
-      "topic": "Odyssey",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 52.9,
+      "score": 70.0,
       "sources": [
-        "Variety",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Advent",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 49.41,
-      "sources": [
-        "Reddit-30d(r/KDRAMA)",
-        "Reddit-7d(r/KDRAMA)"
-      ]
-    },
-    {
-      "topic": "Calendar",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 49.41,
-      "sources": [
-        "Reddit-30d(r/KDRAMA)",
-        "Reddit-7d(r/KDRAMA)"
+        "YT-Today",
+        "YT-Week"
       ]
     }
   ],

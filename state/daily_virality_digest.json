@@ -1,54 +1,26 @@
 {
-  "scan_time_utc": "2026-12-06T11:39:41Z",
+  "scan_time_utc": "2026-12-07T12:59:37Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Maatrubhumi",
-      "lead_genre": "world_indian_cinema",
-      "lead_score": 90.0,
+      "lead_winner": "Extraction",
+      "lead_genre": "action_thriller",
+      "lead_score": 82.0,
       "top_candidates": [
         {
-          "topic": "Maatrubhumi",
-          "genre": "world_indian_cinema",
-          "subcategory": "indian_cinema_mass_edits",
+          "topic": "Extraction",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "mass edit shorts",
-          "score": 90.0,
+          "query_suffix": "fight scene edit shorts",
+          "score": 82.0,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 0.0,
+            "30d": 60.0,
             "1y": 0.0
           },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 2,
-          "sources": [
-            "NDTV",
-            "Reddit-7d(r/bollywoodmemes)",
-            "The Times of India"
-          ],
-          "headlines": [
-            "Be careful out there everyone. I had 2 Maatrubhumi tickets in my car and someone broke in and left 4 more 🥲",
-            "Bhoi's version of maintaing peace - Maatrubhumi [Full Body]",
-            "Maatrubhumi Box Office Collection Day 2: After A Slow Start, Salman Khan's Film Crosses Rs 20 Crore Mark",
-            "'Maatrubhumi' box office collection day 2: Salman Khan's war drama earns over Rs 13 cr; Apoorva Lakhia's"
-          ]
-        },
-        {
-          "topic": "Lines",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 80.88,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 54.4,
-            "1y": 0.0
-          },
-          "yt_views": 1264689,
+          "yt_views": 9647529,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -59,19 +31,19 @@
           "headlines": []
         },
         {
-          "topic": "Deadliest",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
+          "topic": "Guard",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 80.88,
+          "query_suffix": "fight scene edit shorts",
+          "score": 82.0,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 54.4,
+            "30d": 60.0,
             "1y": 0.0
           },
-          "yt_views": 1264689,
+          "yt_views": 9647529,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -82,19 +54,19 @@
           "headlines": []
         },
         {
-          "topic": "Comebacks",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
+          "topic": "Gina",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 80.88,
+          "query_suffix": "fight scene edit shorts",
+          "score": 82.0,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 54.4,
+            "30d": 60.0,
             "1y": 0.0
           },
-          "yt_views": 1264689,
+          "yt_views": 9647529,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -105,19 +77,111 @@
           "headlines": []
         },
         {
-          "topic": "Justified",
-          "genre": "drama_prestige",
-          "subcategory": "coldest_drama_edits",
+          "topic": "Carano",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "coldest edit shorts",
-          "score": 80.88,
+          "query_suffix": "fight scene edit shorts",
+          "score": 82.0,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 54.4,
+            "30d": 60.0,
             "1y": 0.0
           },
-          "yt_views": 1264689,
+          "yt_views": 9647529,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Shagird",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "fight scene edit shorts",
+          "score": 82.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 60.0,
+            "1y": 0.0
+          },
+          "yt_views": 8130003,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Patekar",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "fight scene edit shorts",
+          "score": 82.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 60.0,
+            "1y": 0.0
+          },
+          "yt_views": 8130003,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Engine",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "fight scene edit shorts",
+          "score": 82.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 60.0,
+            "1y": 0.0
+          },
+          "yt_views": 7186995,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Suspense",
+          "genre": "action_thriller",
+          "subcategory": "action_fight_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "fight scene edit shorts",
+          "score": 81.79,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 59.0,
+            "1y": 0.0
+          },
+          "yt_views": 3758670,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -133,14 +197,14 @@
           "subcategory": "funniest_character_ranking",
           "recommended_format": "edit_ranking",
           "query_suffix": "funny moments edit shorts",
-          "score": 75.24,
+          "score": 76.12,
           "horizons": {
             "3d": 100.0,
-            "7d": 84.1,
+            "7d": 87.1,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3924121,
+          "yt_views": 3929581,
           "yt_hits": 1,
           "reddit_hits": 1,
           "sources": [
@@ -152,92 +216,31 @@
           ]
         },
         {
-          "topic": "Forest",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
+          "topic": "Maatrubhumi",
+          "genre": "world_indian_cinema",
+          "subcategory": "global_cinema_hype",
+          "recommended_format": "release_hype",
+          "query_suffix": "trailer edit shorts",
+          "score": 73.7,
           "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
+            "3d": 78.6,
+            "7d": 74.2,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 13589094,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 1,
           "sources": [
-            "YT-Today",
-            "YT-Week"
+            "Hindustan Times",
+            "NDTV",
+            "Reddit-7d(r/bollywoodmemes)"
           ],
-          "headlines": []
-        },
-        {
-          "topic": "Ancalagon the Black",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3505282,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Terror",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3505282,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Morgoth",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3505282,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
+          "headlines": [
+            "Bhoi's version of maintaing peace - Maatrubhumi [Full Body]",
+            "Ramayana box office collection day 32: Ranbir Kapoor's film outearns Salman Khan's Maatrubhumi on fifth Sunday, earns ₹1,072 crore | Bollywood",
+            "Maatrubhumi Box Office Collection Day 2: After A Slow Start, Salman Khan's Film Crosses Rs 20 Crore Mark"
+          ]
         }
       ],
       "top_yt_today": [
@@ -247,19 +250,19 @@
           "genre_hint": "horror_mystery",
           "title": "Ignore It - Short Horror Film ( Award Winning )",
           "channel": "Grimoire Horror",
-          "views": 13883735,
+          "views": 13898825,
           "duration": 394.0,
           "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
         },
         {
-          "id": "Jz7ZWKumqfQ",
+          "id": "EkwdYSn3Uws",
           "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
-          "channel": "Movieclips",
-          "views": 6794547,
-          "duration": 163.0,
-          "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
+          "genre_hint": "horror_mystery",
+          "title": "Elf recut as a Thriller - Trailer Mix",
+          "channel": "CineFix",
+          "views": 9534033,
+          "duration": 135.0,
+          "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
         },
         {
           "id": "SdS15vKWsHo",
@@ -267,7 +270,7 @@
           "genre_hint": "horror_mystery",
           "title": "The Changing Room - Short Horror Film",
           "channel": "Grimoire Horror",
-          "views": 5748934,
+          "views": 5751629,
           "duration": 266.0,
           "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
         },
@@ -277,209 +280,209 @@
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5694745,
+          "views": 5695183,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
         },
         {
-          "id": "Jxq13WJxLDY",
+          "id": "RUF0W3Nk_xE",
           "window": "today",
-          "genre_hint": "horror_mystery",
-          "title": "Hungry | Short Horror Film",
-          "channel": "ACMofficial",
-          "views": 4233704,
-          "duration": 275.0,
-          "url": "https://www.youtube.com/watch?v=Jxq13WJxLDY"
+          "genre_hint": "comedy_sitcom",
+          "title": "🎤 Mike's Kindergarten Comedy Fun! | Monsters, Inc. | Disney Kids",
+          "channel": "Disney Kids",
+          "views": 3929581,
+          "duration": 89.0,
+          "url": "https://www.youtube.com/watch?v=RUF0W3Nk_xE"
         }
       ],
       "top_yt_week": [
-        {
-          "id": "FY00zwMZsqM",
-          "window": "week",
-          "genre_hint": "fantasy_mythology",
-          "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
-          "channel": "Movieclips",
-          "views": 42003512,
-          "duration": 198.0,
-          "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
-        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28645117,
+          "views": 28647426,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
         {
-          "id": "_HZbkdEggHI",
+          "id": "7fmW9faGDDI",
           "window": "week",
-          "genre_hint": "crime_mafia",
-          "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
-          "channel": "Insider",
-          "views": 16266099,
-          "duration": 503.0,
-          "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
+          "genre_hint": "animated_cinema",
+          "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
+          "channel": "Jemartob",
+          "views": 5576583,
+          "duration": 21.0,
+          "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
         },
         {
-          "id": "Jz7ZWKumqfQ",
+          "id": "k_CxMefC7mA",
           "window": "week",
-          "genre_hint": "fantasy_mythology",
-          "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
-          "channel": "Movieclips",
-          "views": 6794547,
-          "duration": 163.0,
-          "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
+          "genre_hint": "animated_cinema",
+          "title": "D E M O N S - [Demon Slayer 4k edit]",
+          "channel": "eclips",
+          "views": 4542703,
+          "duration": 45.0,
+          "url": "https://www.youtube.com/watch?v=k_CxMefC7mA"
         },
         {
-          "id": "7Kf2ozcdk3o",
+          "id": "gt61WFQ-Uu0",
           "window": "week",
-          "genre_hint": "sports_underdog",
-          "title": "RED",
-          "channel": "Ritzy Animation",
-          "views": 6060137,
-          "duration": 170.0,
-          "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
+          "genre_hint": "animated_cinema",
+          "title": "[4K] One Piece「AMV/Edit」(Royalty)",
+          "channel": "Jemartob",
+          "views": 3474111,
+          "duration": 97.0,
+          "url": "https://www.youtube.com/watch?v=gt61WFQ-Uu0"
+        },
+        {
+          "id": "Gm7fYVXxu5o",
+          "window": "week",
+          "genre_hint": "action_thriller",
+          "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
+          "channel": "Rotten Tomatoes Coming Soon",
+          "views": 3215843,
+          "duration": 38.0,
+          "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
         }
       ],
       "top_yt_month": [
         {
-          "id": "zAjJYkUnTEs",
+          "id": "Gm7fYVXxu5o",
           "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-          "channel": "Breaking Bad & Beyond",
-          "views": 1855984,
-          "duration": 132.0,
-          "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
+          "genre_hint": "action_thriller",
+          "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
+          "channel": "Rotten Tomatoes Coming Soon",
+          "views": 3215843,
+          "duration": 38.0,
+          "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
         },
         {
-          "id": "FpD9YReYJZQ",
+          "id": "czG9Xh5tGa0",
           "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "The Coldest Advice ever given to MAN 👨 ",
-          "channel": "King Ben",
-          "views": 1585404,
-          "duration": 75.0,
-          "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
+          "genre_hint": "action_thriller",
+          "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
+          "channel": "Bollywood Climax",
+          "views": 2710001,
+          "duration": 1036.0,
+          "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
         },
         {
-          "id": "_O0FmrKHXWg",
+          "id": "RmGd3UnxqlM",
           "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
-          "channel": "FX Networks",
-          "views": 421560,
-          "duration": 239.0,
-          "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
+          "genre_hint": "action_thriller",
+          "title": "\"Never Underestimate Me!\" | Retta Thala Action Thriller Climax Scene | Latest South Movie",
+          "channel": "South Hits",
+          "views": 2529053,
+          "duration": 1032.0,
+          "url": "https://www.youtube.com/watch?v=RmGd3UnxqlM"
         },
         {
-          "id": "yZcLZQrB_hI",
+          "id": "e6t7MlE7hj0",
           "window": "month",
-          "genre_hint": "horror_mystery",
-          "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
-          "channel": "AB Toon Tv",
-          "views": 306415,
-          "duration": 491.0,
-          "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
+          "genre_hint": "action_thriller",
+          "title": "Rally | An Unreal Engine Action Thriller Short Film",
+          "channel": "Santiago Menghini",
+          "views": 2395665,
+          "duration": 597.0,
+          "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
         },
         {
-          "id": "uKWVdh4bOfk",
+          "id": "VOJsld2_oeI",
           "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
-          "channel": "Star  upsc 01",
-          "views": 65451,
-          "duration": 223.0,
-          "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
+          "genre_hint": "action_thriller",
+          "title": "JUMPER -  Suspense Thriller Short Film",
+          "channel": "Isaac Carlton",
+          "views": 1252890,
+          "duration": 218.0,
+          "url": "https://www.youtube.com/watch?v=VOJsld2_oeI"
         }
       ],
       "genre_leaderboard": [
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1572.6,
-          "top_topic": "Evil Ryu Vs Akuma",
-          "count": 88
+          "total_score": 2088.8,
+          "top_topic": "Extraction",
+          "count": 101
         },
         {
           "genre": "comedy_sitcom",
           "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 888.8,
+          "total_score": 749.3,
           "top_topic": "Kids",
           "count": 32
         },
         {
+          "genre": "animated_cinema",
+          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+          "total_score": 657.0,
+          "top_topic": "Kung Fu Panda",
+          "count": 25
+        },
+        {
           "genre": "fantasy_mythology",
           "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 769.6,
-          "top_topic": "Forest",
-          "count": 29
-        },
-        {
-          "genre": "world_indian_cinema",
-          "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 698.1,
-          "top_topic": "Maatrubhumi",
-          "count": 24
-        },
-        {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 671.6,
-          "top_topic": "Doomsday",
-          "count": 29
+          "total_score": 591.7,
+          "top_topic": "Ancalagon the Black",
+          "count": 19
         },
         {
           "genre": "drama_prestige",
           "label": "Prestige Drama & Biopics",
-          "total_score": 547.9,
+          "total_score": 444.7,
           "top_topic": "Lines",
-          "count": 19
-        },
-        {
-          "genre": "animated_cinema",
-          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 546.5,
-          "top_topic": "Kung Fu Panda",
-          "count": 18
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 488.7,
-          "top_topic": "Mob Boss Rates",
-          "count": 13
+          "count": 15
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 352.5,
+          "total_score": 404.7,
           "top_topic": "Coach Carter",
           "count": 11
         },
         {
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 370.9,
+          "top_topic": "Spider",
+          "count": 34
+        },
+        {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 300.3,
+          "total_score": 332.8,
           "top_topic": "Changing",
-          "count": 12
+          "count": 16
+        },
+        {
+          "genre": "world_indian_cinema",
+          "label": "Indian Cinema, K-Drama & Global Hits",
+          "total_score": 322.1,
+          "top_topic": "Maatrubhumi",
+          "count": 13
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 45.0,
-          "top_topic": "In Waves",
+          "total_score": 34.8,
+          "top_topic": "Starring Olivia De Jonge",
           "count": 3
+        },
+        {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 0.0,
+          "top_topic": "",
+          "count": 0
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 30.0,
-          "top_topic": "Vought Rising Character Posters",
-          "count": 2
+          "total_score": 0.0,
+          "top_topic": "",
+          "count": 0
         }
       ]
     },
@@ -575,7 +578,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Maatrubhumi",
+    "cinema_leader": "Extraction",
     "tv_series_leader": "Suits",
     "mentalist_episode": 10,
     "song_trend_leader": "N/A"
