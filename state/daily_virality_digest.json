@@ -1,5 +1,5 @@
 {
-  "scan_time_utc": "2026-12-08T14:09:11Z",
+  "scan_time_utc": "2026-12-08T15:41:53Z",
   "categories": {
     "cinema": {
       "status": "success",
@@ -37,154 +37,24 @@
           ]
         },
         {
-          "topic": "Forest",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 13590595,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Ancalagon the Black",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3512428,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Terror",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3512428,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Morgoth",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3512428,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Cinematic",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3512428,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Teach You a Lesson",
-          "genre": "world_indian_cinema",
-          "subcategory": "indian_cinema_mass_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "mass edit shorts",
-          "score": 65.49,
-          "horizons": {
-            "3d": 88.7,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 618279,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
           "topic": "Lines",
           "genre": "drama_prestige",
           "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "coldest edit shorts",
-          "score": 48.19,
+          "score": 80.88,
           "horizons": {
-            "3d": 46.6,
-            "7d": 62.2,
+            "3d": 100.0,
+            "7d": 100.0,
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 844625,
-          "yt_hits": 2,
+          "yt_views": 1267014,
+          "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
             "YT-Month",
+            "YT-Today",
             "YT-Week"
           ],
           "headlines": []
@@ -195,18 +65,19 @@
           "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "coldest edit shorts",
-          "score": 48.19,
+          "score": 80.88,
           "horizons": {
-            "3d": 46.6,
-            "7d": 62.2,
+            "3d": 100.0,
+            "7d": 100.0,
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 844625,
-          "yt_hits": 2,
+          "yt_views": 1267014,
+          "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
             "YT-Month",
+            "YT-Today",
             "YT-Week"
           ],
           "headlines": []
@@ -217,19 +88,155 @@
           "subcategory": "coldest_drama_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "coldest edit shorts",
-          "score": 48.19,
+          "score": 80.88,
           "horizons": {
-            "3d": 46.6,
-            "7d": 62.2,
+            "3d": 100.0,
+            "7d": 100.0,
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 844625,
-          "yt_hits": 2,
+          "yt_views": 1267014,
+          "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
             "YT-Month",
+            "YT-Today",
             "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Justified",
+          "genre": "drama_prestige",
+          "subcategory": "coldest_drama_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "coldest edit shorts",
+          "score": 80.88,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 54.4,
+            "1y": 0.0
+          },
+          "yt_views": 1267014,
+          "yt_hits": 3,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Kids",
+          "genre": "comedy_sitcom",
+          "subcategory": "funniest_character_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "funny moments edit shorts",
+          "score": 76.38,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 87.9,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 3934176,
+          "yt_hits": 1,
+          "reddit_hits": 1,
+          "sources": [
+            "Reddit-7d(r/MovieDetails)",
+            "YT-Today"
+          ],
+          "headlines": [
+            "In Unaccompanied Minors (2006), there are three guards stationed in the hallway outside of the holding facilities at the airport. The guards in the hall are all played by members of the legendary Canadian comedy troupe, The Kids in the Hall."
+          ]
+        },
+        {
+          "topic": "Teach You a Lesson",
+          "genre": "world_indian_cinema",
+          "subcategory": "indian_cinema_mass_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "mass edit shorts",
+          "score": 65.5,
+          "horizons": {
+            "3d": 88.7,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 618472,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Truman and Marlon",
+          "genre": "animated_cinema",
+          "subcategory": "animated_peak_edit_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "edit 4k shorts",
+          "score": 48.7,
+          "horizons": {
+            "3d": 62.8,
+            "7d": 78.6,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
+          "sources": [
+            "Reddit-7d(r/MovieDetails)"
+          ],
+          "headlines": [
+            "In The Truman Show (1998) when Truman and Marlon watch the sunset, the Moon has the wrong shadows given its position to the sun"
+          ]
+        },
+        {
+          "topic": "Moon",
+          "genre": "animated_cinema",
+          "subcategory": "animated_peak_edit_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "edit 4k shorts",
+          "score": 48.7,
+          "horizons": {
+            "3d": 62.8,
+            "7d": 78.6,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 2,
+          "sources": [
+            "Reddit-7d(r/MovieDetails)"
+          ],
+          "headlines": [
+            "In The Truman Show (1998) when Truman and Marlon watch the sunset, the Moon has the wrong shadows given its position to the sun"
+          ]
+        },
+        {
+          "topic": "Changing",
+          "genre": "horror_mystery",
+          "subcategory": "horror_scariest_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "scary scene edit shorts",
+          "score": 45.75,
+          "horizons": {
+            "3d": 75.0,
+            "7d": 52.5,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 5754240,
+          "yt_hits": 1,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today"
           ],
           "headlines": []
         }
@@ -241,7 +248,7 @@
           "genre_hint": "horror_mystery",
           "title": "Ignore It - Short Horror Film ( Award Winning )",
           "channel": "Grimoire Horror",
-          "views": 13913029,
+          "views": 13914048,
           "duration": 394.0,
           "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
         },
@@ -251,19 +258,9 @@
           "genre_hint": "horror_mystery",
           "title": "Elf recut as a Thriller - Trailer Mix",
           "channel": "CineFix",
-          "views": 9534568,
+          "views": 9534597,
           "duration": 135.0,
           "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
-        },
-        {
-          "id": "Jz7ZWKumqfQ",
-          "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
-          "channel": "Movieclips",
-          "views": 6795299,
-          "duration": 163.0,
-          "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
         },
         {
           "id": "SdS15vKWsHo",
@@ -271,7 +268,7 @@
           "genre_hint": "horror_mystery",
           "title": "The Changing Room - Short Horror Film",
           "channel": "Grimoire Horror",
-          "views": 5753941,
+          "views": 5754240,
           "duration": 266.0,
           "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
         },
@@ -284,28 +281,38 @@
           "views": 5695597,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+        },
+        {
+          "id": "RUF0W3Nk_xE",
+          "window": "today",
+          "genre_hint": "comedy_sitcom",
+          "title": "🎤 Mike's Kindergarten Comedy Fun! | Monsters, Inc. | Disney Kids",
+          "channel": "Disney Kids",
+          "views": 3934176,
+          "duration": 89.0,
+          "url": "https://www.youtube.com/watch?v=RUF0W3Nk_xE"
         }
       ],
       "top_yt_week": [
-        {
-          "id": "FY00zwMZsqM",
-          "window": "week",
-          "genre_hint": "fantasy_mythology",
-          "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
-          "channel": "Movieclips",
-          "views": 42008596,
-          "duration": 198.0,
-          "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
-        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28649299,
+          "views": 28649515,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
+        },
+        {
+          "id": "f1yWSePMqsk",
+          "window": "week",
+          "genre_hint": "sports_underdog",
+          "title": "Al Pacino best speech - Any Given Sunday - 1080p HD",
+          "channel": "Fight Back",
+          "views": 7321803,
+          "duration": 271.0,
+          "url": "https://www.youtube.com/watch?v=f1yWSePMqsk"
         },
         {
           "id": "Jz7ZWKumqfQ",
@@ -313,7 +320,7 @@
           "genre_hint": "fantasy_mythology",
           "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
           "channel": "Movieclips",
-          "views": 6795296,
+          "views": 6795345,
           "duration": 163.0,
           "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
         },
@@ -323,7 +330,7 @@
           "genre_hint": "sports_underdog",
           "title": "RED",
           "channel": "Ritzy Animation",
-          "views": 6075605,
+          "views": 6076298,
           "duration": 170.0,
           "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
         },
@@ -333,39 +340,19 @@
           "genre_hint": "animated_cinema",
           "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
           "channel": "Jemartob",
-          "views": 5577310,
+          "views": 5577399,
           "duration": 21.0,
           "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
         }
       ],
       "top_yt_month": [
         {
-          "id": "Ut4pgRu5gHU",
-          "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "Succession's Coldest Insults | Succession | HBO",
-          "channel": "HBO",
-          "views": 2432961,
-          "duration": 629.0,
-          "url": "https://www.youtube.com/watch?v=Ut4pgRu5gHU"
-        },
-        {
-          "id": "zAjJYkUnTEs",
-          "window": "month",
-          "genre_hint": "drama_prestige",
-          "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-          "channel": "Breaking Bad & Beyond",
-          "views": 1859248,
-          "duration": 132.0,
-          "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
-        },
-        {
           "id": "FpD9YReYJZQ",
           "window": "month",
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1604779,
+          "views": 1605365,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -375,7 +362,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 422312,
+          "views": 422338,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         },
@@ -385,81 +372,101 @@
           "genre_hint": "horror_mystery",
           "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
           "channel": "AB Toon Tv",
-          "views": 318677,
+          "views": 319583,
           "duration": 491.0,
           "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
+        },
+        {
+          "id": "uKWVdh4bOfk",
+          "window": "month",
+          "genre_hint": "comedy_sitcom",
+          "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
+          "channel": "Star  upsc 01",
+          "views": 67939,
+          "duration": 223.0,
+          "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
+        },
+        {
+          "id": "a49-f9-eqH8",
+          "window": "month",
+          "genre_hint": "horror_mystery",
+          "title": "प्लॉट नं. १३ शॉर्ट फिल्म | PLot No. 13 short film | horror thriller film",
+          "channel": "JRL Entertainment",
+          "views": 17892,
+          "duration": 1334.0,
+          "url": "https://www.youtube.com/watch?v=a49-f9-eqH8"
         }
       ],
       "genre_leaderboard": [
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1460.8,
+          "total_score": 1498.9,
           "top_topic": "Time",
-          "count": 88
-        },
-        {
-          "genre": "comedy_sitcom",
-          "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 685.2,
-          "top_topic": "Dumb and Dumber",
-          "count": 32
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 676.8,
-          "top_topic": "Rules for Me",
-          "count": 18
-        },
-        {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 621.9,
-          "top_topic": "Superman",
-          "count": 33
-        },
-        {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 582.7,
-          "top_topic": "Forest",
-          "count": 19
+          "count": 93
         },
         {
           "genre": "drama_prestige",
           "label": "Prestige Drama & Biopics",
-          "total_score": 578.1,
+          "total_score": 636.9,
           "top_topic": "Lines",
-          "count": 30
-        },
-        {
-          "genre": "world_indian_cinema",
-          "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 421.6,
-          "top_topic": "Teach You a Lesson",
-          "count": 26
-        },
-        {
-          "genre": "horror_mystery",
-          "label": "Horror & Psychological Mystery",
-          "total_score": 316.3,
-          "top_topic": "Changing",
-          "count": 14
+          "count": 24
         },
         {
           "genre": "animated_cinema",
           "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 234.0,
-          "top_topic": "Kung Fu Panda",
-          "count": 6
+          "total_score": 609.2,
+          "top_topic": "Truman and Marlon",
+          "count": 20
+        },
+        {
+          "genre": "comedy_sitcom",
+          "label": "Comedy, Sitcoms & Cast Memes",
+          "total_score": 563.4,
+          "top_topic": "Kids",
+          "count": 23
+        },
+        {
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 487.8,
+          "top_topic": "Avengers: Doomsday",
+          "count": 27
+        },
+        {
+          "genre": "world_indian_cinema",
+          "label": "Indian Cinema, K-Drama & Global Hits",
+          "total_score": 483.6,
+          "top_topic": "Teach You a Lesson",
+          "count": 28
+        },
+        {
+          "genre": "horror_mystery",
+          "label": "Horror & Psychological Mystery",
+          "total_score": 433.9,
+          "top_topic": "Changing",
+          "count": 20
+        },
+        {
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 374.7,
+          "top_topic": "Forest",
+          "count": 15
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 233.8,
-          "top_topic": "Remember The Titans",
-          "count": 6
+          "total_score": 308.4,
+          "top_topic": "Al Pacino",
+          "count": 8
+        },
+        {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 258.0,
+          "top_topic": "Soviet Connection",
+          "count": 7
         },
         {
           "genre": "romance_teen_drama",

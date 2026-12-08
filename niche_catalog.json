@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-08T14:09:11Z",
+  "last_3day_sync_utc": "2026-12-08T15:41:53Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,72 +28,72 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1460.8,
+      "total_score": 1498.9,
       "top_topic": "Time",
-      "count": 88
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 685.2,
-      "top_topic": "Dumb and Dumber",
-      "count": 32
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 676.8,
-      "top_topic": "Rules for Me",
-      "count": 18
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 621.9,
-      "top_topic": "Superman",
-      "count": 33
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 582.7,
-      "top_topic": "Forest",
-      "count": 19
+      "count": 93
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 578.1,
+      "total_score": 636.9,
       "top_topic": "Lines",
-      "count": 30
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 421.6,
-      "top_topic": "Teach You a Lesson",
-      "count": 26
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 316.3,
-      "top_topic": "Changing",
-      "count": 14
+      "count": 24
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 234.0,
-      "top_topic": "Kung Fu Panda",
-      "count": 6
+      "total_score": 609.2,
+      "top_topic": "Truman and Marlon",
+      "count": 20
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 563.4,
+      "top_topic": "Kids",
+      "count": 23
+    },
+    {
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 487.8,
+      "top_topic": "Avengers: Doomsday",
+      "count": 27
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 483.6,
+      "top_topic": "Teach You a Lesson",
+      "count": 28
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 433.9,
+      "top_topic": "Changing",
+      "count": 20
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 374.7,
+      "top_topic": "Forest",
+      "count": 15
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 233.8,
-      "top_topic": "Remember The Titans",
-      "count": 6
+      "total_score": 308.4,
+      "top_topic": "Al Pacino",
+      "count": 8
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 258.0,
+      "top_topic": "Soviet Connection",
+      "count": 7
     },
     {
       "genre": "romance_teen_drama",
@@ -125,78 +125,14 @@
       ]
     },
     {
-      "topic": "Forest",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Ancalagon the Black",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Terror",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Morgoth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Cinematic",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Teach You a Lesson",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 65.49,
-      "sources": [
-        "YT-Week"
-      ]
-    },
-    {
       "topic": "Lines",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 48.19,
+      "score": 80.88,
       "sources": [
         "YT-Month",
+        "YT-Today",
         "YT-Week"
       ]
     },
@@ -205,9 +141,10 @@
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 48.19,
+      "score": 80.88,
       "sources": [
         "YT-Month",
+        "YT-Today",
         "YT-Week"
       ]
     },
@@ -216,9 +153,10 @@
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 48.19,
+      "score": 80.88,
       "sources": [
         "YT-Month",
+        "YT-Today",
         "YT-Week"
       ]
     },
@@ -227,10 +165,52 @@
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 48.19,
+      "score": 80.88,
       "sources": [
         "YT-Month",
+        "YT-Today",
         "YT-Week"
+      ]
+    },
+    {
+      "topic": "Kids",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 76.38,
+      "sources": [
+        "Reddit-7d(r/MovieDetails)",
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Teach You a Lesson",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
+      "format": "edit_ranking",
+      "score": 65.5,
+      "sources": [
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Truman and Marlon",
+      "genre": "animated_cinema",
+      "subcategory": "animated_peak_edit_ranking",
+      "format": "edit_ranking",
+      "score": 48.7,
+      "sources": [
+        "Reddit-7d(r/MovieDetails)"
+      ]
+    },
+    {
+      "topic": "Moon",
+      "genre": "animated_cinema",
+      "subcategory": "animated_peak_edit_ranking",
+      "format": "edit_ranking",
+      "score": 48.7,
+      "sources": [
+        "Reddit-7d(r/MovieDetails)"
       ]
     },
     {
@@ -254,7 +234,7 @@
       ]
     },
     {
-      "topic": "Dumb and Dumber",
+      "topic": "Kindergarten Comedy Fun",
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
@@ -264,7 +244,27 @@
       ]
     },
     {
-      "topic": "Callbacks",
+      "topic": "Mike",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Monsters",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Arrested Development",
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
