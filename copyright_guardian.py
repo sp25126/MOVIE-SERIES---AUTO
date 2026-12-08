@@ -17,6 +17,52 @@ logger = logging.getLogger(__name__)
 
 FFMPEG = "ffmpeg"
 
+# Known commercial songs & artists that trigger 249-country YouTube Content-ID global blocks
+BLOCKED_SONGS_AND_ARTISTS = {
+    # High-frequency edit songs (WMG / UMG / SME global blocks)
+    "way down we go", "chamber of reflection", "where is my mind", "let it happen",
+    "the less i know the better", "borderline", "sweater weather", "after dark",
+    "skyfall", "set fire to the rain", "rolling in the deep", "someone like you",
+    "blinding lights", "starboy", "heartless", "call out my name", "the hills",
+    "in the end", "numb", "faint", "creep", "no surprises", "karma police",
+    "lovely", "bad guy", "ocean eyes", "when the party's over", "believer",
+    "thunder", "enemy", "bones", "mockingbird", "lose yourself", "without me",
+    "superman", "god's plan", "one dance", "summertime sadness", "young and beautiful",
+    "west coast", "cinnamon girl", "apocalypse", "505", "do i wanna know", "r u mine",
+    "i wanna be yours", "my ordinary life", "little dark age", "midnight city",
+    "cornfield chase", "golden hour", "dandelions", "heat waves", "as it was",
+    "unstoppable", "royalty", "die with a smile", "timeless", "fe!n", "carnival",
+    "runaway", "flashing lights", "money trees", "humble", "all the stars",
+    "pray for me", "sunflower", "what's up danger", "annihilate", "self love",
+    "am i dreaming", "gangsta's paradise", "dream on", "paint it black",
+    "sympathy for the devil", "gimme shelter", "back in black", "highway to hell",
+    "thunderstruck", "house of the rising sun", "derniere danse", "tourner dans le vide",
+    # High-risk artists / labels
+    "kaleo", "chase atlantic", "tame impala", "the neighbourhood", "adele",
+    "the weeknd", "billie eilish", "imagine dragons", "eminem", "drake",
+    "taylor swift", "lana del rey", "cigarettes after sex", "arctic monkeys",
+    "linkin park", "radiohead", "kanye west", "kendrick lamar", "travis scott",
+    "hans zimmer", "ludovico einaudi", "m83", "rihanna", "lady gaga",
+    "bruno mars", "post malone", "swae lee", "metro boomin", "coldplay",
+    "ac/dc", "rolling stones", "aerosmith", "indila", "stromae", "pixies",
+    "mac demarco",
+}
+
+
+def detect_blocked_song_in_metadata(clip: Dict[str, Any]) -> Optional[str]:
+    """Checks clip title, track, artist, and description against known 249-region blocked songs/artists."""
+    blob = " ".join([
+        str(clip.get("title") or ""),
+        str(clip.get("track") or ""),
+        str(clip.get("artist") or ""),
+        str(clip.get("album") or ""),
+        str(clip.get("description") or ""),
+    ]).lower()
+    for term in BLOCKED_SONGS_AND_ARTISTS:
+        if term in blob:
+            return term
+    return None
+
 
 def scan_final_video_copyright(video_path: Path, source_clips: List[Dict[str, Any]]) -> Dict[str, Any]:
     """
@@ -30,6 +76,11 @@ def scan_final_video_copyright(video_path: Path, source_clips: List[Dict[str, An
 
     for c in source_clips:
         cid = str(c.get("id") or "")
+        blocked_song = detect_blocked_song_in_metadata(c)
+        if blocked_song:
+            flagged_ids.append(cid)
+            reasons.append(f"{cid}: blocked_song_match ({blocked_song})")
+            continue
         ok_pre, why_pre = passes_copyright_prefilter(c, min_duration=4, check_html=False)
         if not ok_pre:
             flagged_ids.append(cid)

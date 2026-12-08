@@ -128,6 +128,13 @@ def scout_youtube_candidates(
                     if any(b in tl for b in banned):
                         continue
 
+                    try:
+                        from copyright_guardian import detect_blocked_song_in_metadata
+                        if category != "song_trends" and detect_blocked_song_in_metadata({"title": title, "description": d.get("description", "")}):
+                            continue
+                    except Exception:
+                        pass
+
                     if required_terms and not any(r.lower() in tl for r in required_terms):
                         continue
 
