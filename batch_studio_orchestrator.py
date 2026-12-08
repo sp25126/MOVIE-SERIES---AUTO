@@ -526,13 +526,23 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
                         if t and t.lower() not in generic_noise and len(t) >= 4:
                             candidates.append(t)
         else:
+            generic_cinema_noise = {"hexed", "generated", "like", "lines", "shorts", "edit", "edits", "movie", "cinema", "trending"}
+            try:
+                from virality_radar import scan_virality
+                rep = scan_virality() or {}
+                for item in rep.get("top_topics", []):
+                    t = (item.get("topic") or "").strip()
+                    if t and t.lower() not in generic_cinema_noise and len(t) >= 4:
+                        candidates.append(t)
+            except Exception:
+                pass
             cat_file = ROOT_DIR / "niche_catalog.json"
             if cat_file.exists():
                 with open(cat_file, "r", encoding="utf-8") as f:
                     cat_data = json.load(f)
                 for item in cat_data.get("live_3day_top_topics", []):
-                    t = item.get("topic")
-                    if t and len(t) > 2:
+                    t = (item.get("topic") or "").strip()
+                    if t and t.lower() not in generic_cinema_noise and len(t) >= 4:
                         candidates.append(t)
     except Exception as e:
         logger.warning(f"Dynamic topic discovery note for {category}: {e}")
