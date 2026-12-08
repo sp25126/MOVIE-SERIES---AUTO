@@ -481,6 +481,31 @@ def book_schedule_and_metadata(
     return meta
 
 
+def _dual_model_curate(topic: str, verified_clips: List[dict], need: int = 3) -> List[dict]:
+    """
+    Dual-Model Harvester Gate:
+      Passes candidate clips through llm_director.curate_and_rank_clips()
+      (VLM #1 qwen2.5vl + VLM #2 minicpm-v / Gemini Brain) to filter off-topic edits
+      and rank by visual quality + views. Falls back gracefully if no VLM is active.
+    """
+    if os.environ.get("DUAL_MODEL_HARVESTER", "1") not in ("1", "true", "True") or len(verified_clips) <= need:
+        return verified_clips[:need]
+    try:
+        from llm_director import curate_and_rank_clips
+        curated = curate_and_rank_clips(
+            topic=topic,
+            candidates=verified_clips,
+            target_count=need,
+            format_type="edit_ranking",
+        )
+        if curated and len(curated) >= need:
+            logger.info(f"🧠 [Dual-Model Harvester] Selected {len(curated)}/{len(verified_clips)} verified clips for '{topic}'")
+            return curated[:need]
+    except Exception as e:
+        logger.warning(f"Dual-model harvester fallback ({e}); using OpenCV + view-ranked clips.")
+    return verified_clips[:need]
+
+
 def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
     """Dynamically discovers ordered fresh trending topics/songs not yet rendered in output/ or used_titles."""
     history = load_history()
@@ -527,6 +552,15 @@ def _pick_fresh_topics(category: str, fallbacks: List[str]) -> List[str]:
                             candidates.append(t)
         else:
             generic_cinema_noise = {"hexed", "generated", "like", "lines", "shorts", "edit", "edits", "movie", "cinema", "trending"}
+            try:
+                from llm_virality_brain import execute_virality_brain_scan
+                brain_rep = execute_virality_brain_scan() or {}
+                for item in brain_rep.get("ranked_topics", brain_rep.get("top_topics", [])):
+                    t = (item.get("topic") or item.get("title") or "").strip()
+                    if t and t.lower() not in generic_cinema_noise and len(t) >= 4:
+                        candidates.append(t)
+            except Exception:
+                pass
             try:
                 from virality_radar import scan_virality
                 rep = scan_virality() or {}
@@ -575,7 +609,7 @@ def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 0.
         logger.info(f"Found {len(candidates)} candidate cinema edits for '{cand_topic}'")
         verified_clips = []
         for c in candidates:
-            if len(verified_clips) >= 3:
+            if len(verified_clips) >= 5:
                 break
             vinfo = download_and_verify_clip(c["id"], "cinema")
             if vinfo:
@@ -593,6 +627,7 @@ def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 0.
         logger.error(f"Insufficient verified clips for cinema ({len(verified_clips)}/3)")
         return None
 
+    verified_clips = _dual_model_curate(topic, verified_clips, need=3)
     # Sort descending by views so Rank 1 (highest views) is index 0
     verified_clips.sort(key=lambda x: x["views"], reverse=True)
     labels = ["CLIMAX 4K", "VIRAL EDIT", "TOP TIER"]
@@ -664,7 +699,7 @@ def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float 
 
         verified_clips = []
         for c in candidates:
-            if len(verified_clips) >= 3:
+            if len(verified_clips) >= 5:
                 break
             vinfo = download_and_verify_clip(c["id"], "tv_series")
             if vinfo:
@@ -682,6 +717,7 @@ def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float 
         logger.error(f"Insufficient verified clips for TV series ({len(verified_clips)}/3)")
         return None
 
+    verified_clips = _dual_model_curate(topic, verified_clips, need=3)
     verified_clips.sort(key=lambda x: x["views"], reverse=True)
     labels = ["BADASS PEAK", "METAMORPHOSIS", "COLD MOMENT"]
     for i, cl in enumerate(verified_clips):
@@ -767,6 +803,7 @@ def produce_mentalist_short(clip_dur: float = 0.0, full_uncut: bool = True, auto
         logger.error(f"Insufficient verified clips for Mentalist ({len(verified_clips)}/3)")
         return None
 
+    verified_clips = _dual_model_curate(topic, verified_clips, need=3)
     verified_clips.sort(key=lambda x: x["views"], reverse=True)
     labels = ["EARLY MINDGAME", "HES SMARTER", "LAST JANE"]
     for i, cl in enumerate(verified_clips):
@@ -829,7 +866,7 @@ def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float =
 
         verified_clips = []
         for c in candidates:
-            if len(verified_clips) >= 3:
+            if len(verified_clips) >= 5:
                 break
             vinfo = download_and_verify_clip(c["id"], "song_trends")
             if vinfo:
@@ -847,6 +884,7 @@ def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float =
         logger.error(f"Insufficient verified clips for song trends ({len(verified_clips)}/3)")
         return None
 
+    verified_clips = _dual_model_curate(song, verified_clips, need=3)
     verified_clips.sort(key=lambda x: x["views"], reverse=True)
     slug = song.lower().replace(" ", "_")
     out_mp4 = OUTPUT_DIR / f"song_{slug}_auto_short.mp4"
