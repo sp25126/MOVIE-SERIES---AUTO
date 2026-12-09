@@ -1,104 +1,98 @@
 {
-  "scan_time_utc": "2026-12-08T15:41:53Z",
+  "scan_time_utc": "2026-12-09T16:17:19Z",
   "winner": {
-    "topic": "Time",
-    "genre": "action_thriller",
-    "subcategory": "thriller_plot_twist_commentary",
-    "recommended_format": "scene_commentary",
-    "query_suffix": "best scene shorts",
-    "score": 96.49,
+    "topic": "Lines",
+    "genre": "drama_prestige",
+    "subcategory": "coldest_drama_edits",
+    "recommended_format": "edit_ranking",
+    "query_suffix": "coldest edit shorts",
+    "score": 80.88,
     "horizons": {
       "3d": 100.0,
       "7d": 100.0,
-      "30d": 32.5,
+      "30d": 54.4,
       "1y": 0.0
     },
-    "yt_views": 0,
-    "yt_hits": 0,
-    "reddit_hits": 3,
+    "yt_views": 1268817,
+    "yt_hits": 3,
+    "reddit_hits": 0,
     "sources": [
-      "Deadline",
-      "Reddit-30d(r/ActionMovies)",
-      "Reddit-7d(r/ActionMovies)",
-      "Reddit-7d(r/TrueFilm)"
+      "YT-Month",
+      "YT-Today",
+      "YT-Week"
     ],
-    "headlines": [
-      "One of the best action movies of all Time.",
-      "I find About Time (2013) to be a very insincere film (Spoiler-filled discussion)",
-      "Saudi Box Office Hits 1B Riyals Milestone For First Time",
-      "Kevin Connor, Director of ‘The Land That Time Forgot’ and ‘Motel Hell,’ Dies at 89"
-    ]
+    "headlines": []
   },
   "genre_leaderboard": [
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1498.9,
-      "top_topic": "Time",
-      "count": 93
+      "total_score": 2088.1,
+      "top_topic": "Extraction",
+      "count": 100
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 636.9,
+      "total_score": 628.6,
       "top_topic": "Lines",
-      "count": 24
+      "count": 26
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 609.2,
+      "total_score": 595.3,
       "top_topic": "Truman and Marlon",
-      "count": 20
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 563.4,
-      "top_topic": "Kids",
-      "count": 23
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 487.8,
-      "top_topic": "Avengers: Doomsday",
-      "count": 27
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 483.6,
-      "top_topic": "Teach You a Lesson",
-      "count": 28
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 433.9,
-      "top_topic": "Changing",
-      "count": 20
+      "count": 22
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 374.7,
-      "top_topic": "Forest",
-      "count": 15
+      "total_score": 503.1,
+      "top_topic": "Clash",
+      "count": 18
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 464.2,
+      "top_topic": "Changing",
+      "count": 16
+    },
+    {
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 440.1,
+      "top_topic": "Avengers: Doomsday",
+      "count": 32
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 308.4,
-      "top_topic": "Al Pacino",
-      "count": 8
+      "total_score": 404.7,
+      "top_topic": "Coach Carter",
+      "count": 11
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 384.0,
+      "top_topic": "Teach You a Lesson",
+      "count": 15
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 258.0,
-      "top_topic": "Soviet Connection",
-      "count": 7
+      "total_score": 355.2,
+      "top_topic": "Ex-Mob",
+      "count": 9
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 312.7,
+      "top_topic": "Officially",
+      "count": 14
     },
     {
       "genre": "romance_teen_drama",
@@ -117,35 +111,6 @@
   ],
   "top_topics": [
     {
-      "topic": "Time",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "recommended_format": "scene_commentary",
-      "query_suffix": "best scene shorts",
-      "score": 96.49,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 32.5,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 3,
-      "sources": [
-        "Deadline",
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)",
-        "Reddit-7d(r/TrueFilm)"
-      ],
-      "headlines": [
-        "One of the best action movies of all Time.",
-        "I find About Time (2013) to be a very insincere film (Spoiler-filled discussion)",
-        "Saudi Box Office Hits 1B Riyals Milestone For First Time",
-        "Kevin Connor, Director of ‘The Land That Time Forgot’ and ‘Motel Hell,’ Dies at 89"
-      ]
-    },
-    {
       "topic": "Lines",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
@@ -158,7 +123,7 @@
         "30d": 54.4,
         "1y": 0.0
       },
-      "yt_views": 1267014,
+      "yt_views": 1268817,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -181,7 +146,7 @@
         "30d": 54.4,
         "1y": 0.0
       },
-      "yt_views": 1267014,
+      "yt_views": 1268817,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -204,7 +169,7 @@
         "30d": 54.4,
         "1y": 0.0
       },
-      "yt_views": 1267014,
+      "yt_views": 1268817,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -227,7 +192,7 @@
         "30d": 54.4,
         "1y": 0.0
       },
-      "yt_views": 1267014,
+      "yt_views": 1268817,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -238,28 +203,25 @@
       "headlines": []
     },
     {
-      "topic": "Kids",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Ex-Mob",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
-      "score": 76.38,
+      "query_suffix": "coldest edit shorts",
+      "score": 69.0,
       "horizons": {
-        "3d": 100.0,
-        "7d": 87.9,
+        "3d": 97.5,
+        "7d": 100.0,
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3934176,
-      "yt_hits": 1,
-      "reddit_hits": 1,
+      "yt_views": 25748338,
+      "yt_hits": 2,
+      "reddit_hits": 0,
       "sources": [
-        "Reddit-7d(r/MovieDetails)",
-        "YT-Today"
+        "YT-Week"
       ],
-      "headlines": [
-        "In Unaccompanied Minors (2006), there are three guards stationed in the hallway outside of the holding facilities at the airport. The guards in the hall are all played by members of the legendary Canadian comedy troupe, The Kids in the Hall."
-      ]
+      "headlines": []
     },
     {
       "topic": "Teach You a Lesson",
@@ -269,18 +231,44 @@
       "query_suffix": "mass edit shorts",
       "score": 65.5,
       "horizons": {
-        "3d": 88.7,
+        "3d": 88.8,
         "7d": 100.0,
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 618472,
+      "yt_views": 620397,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
         "YT-Week"
       ],
       "headlines": []
+    },
+    {
+      "topic": "Officially",
+      "genre": "comedy_sitcom",
+      "subcategory": "cast_fandom_memes",
+      "recommended_format": "release_hype",
+      "query_suffix": "cast funny meme shorts",
+      "score": 56.76,
+      "horizons": {
+        "3d": 69.6,
+        "7d": 63.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "Collider",
+        "Reddit-7d(r/television)"
+      ],
+      "headlines": [
+        "Netflix's New Military Thriller Trinity Officially Becomes Massive Streaming Hit Against All Odds | \"It’s getting torpedoed by critics, but Netflix users can’t stop watching\"",
+        "Johnny Depp’s New Fantasy Movie Is Officially His First Box Office Hit in 8 Years",
+        "‘Tracker’ Officially Faces More Cast Changes in 2027"
+      ]
     },
     {
       "topic": "Truman and Marlon",
@@ -341,7 +329,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5754240,
+      "yt_views": 5756514,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -362,7 +350,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5754240,
+      "yt_views": 5756514,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -371,91 +359,7 @@
       "headlines": []
     },
     {
-      "topic": "Kindergarten Comedy Fun",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3934176,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Mike",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3934176,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Monsters",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3934176,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Arrested Development",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 1123917,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Drink the Tap Water",
+      "topic": "Hungry",
       "genre": "horror_mystery",
       "subcategory": "horror_scariest_ranking",
       "recommended_format": "edit_ranking",
@@ -467,7 +371,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 428891,
+      "yt_views": 4244067,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -476,103 +380,172 @@
       "headlines": []
     },
     {
-      "topic": "Avengers: Doomsday",
-      "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
-      "recommended_format": "release_hype",
-      "query_suffix": "trailer edit shorts",
-      "score": 40.0,
-      "horizons": {
-        "3d": 48.0,
-        "7d": 36.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 0,
-      "sources": [
-        "MovieWeb",
-        "The Hollywood Reporter"
-      ],
-      "headlines": [
-        "‘The Simpsons’ Sequel Movie Teaser Trailer Trolls ‘Avengers: Doomsday’",
-        "First 'The Simpsons Movie 2' Teaser Parodies 'Avengers: Doomsday' as Sequel Sets New Title"
-      ]
-    },
-    {
-      "topic": "Road House 2",
+      "topic": "Extraction",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "recommended_format": "edit_ranking",
       "query_suffix": "fight scene edit shorts",
-      "score": 40.0,
+      "score": 45.75,
       "horizons": {
-        "3d": 48.0,
-        "7d": 36.0,
+        "3d": 75.0,
+        "7d": 52.5,
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 0,
-      "yt_hits": 0,
+      "yt_views": 3217060,
+      "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
-        "The Hollywood Reporter",
-        "Variety"
+        "YT-Today"
       ],
-      "headlines": [
-        "‘Road House 2’ Trailer: Jake Gyllenhaal Beats Up Real UFC Fighters in Action Movie Sequel",
-        "Jake Gyllenhaal’s ‘Road House 2’ Sets 2027 Release and Debuts First 8 Minutes"
-      ]
+      "headlines": []
     },
     {
-      "topic": "Road House",
+      "topic": "Guard",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "recommended_format": "edit_ranking",
       "query_suffix": "fight scene edit shorts",
-      "score": 40.0,
+      "score": 45.75,
       "horizons": {
-        "3d": 48.0,
-        "7d": 36.0,
+        "3d": 75.0,
+        "7d": 52.5,
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 0,
-      "yt_hits": 0,
+      "yt_views": 3217060,
+      "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
-        "The Hollywood Reporter",
-        "Variety"
+        "YT-Today"
       ],
-      "headlines": [
-        "‘Road House 2’ Trailer: Jake Gyllenhaal Beats Up Real UFC Fighters in Action Movie Sequel",
-        "Jake Gyllenhaal’s ‘Road House 2’ Sets 2027 Release and Debuts First 8 Minutes"
-      ]
+      "headlines": []
     },
     {
-      "topic": "Ryan Gosling",
+      "topic": "Gina",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "recommended_format": "edit_ranking",
       "query_suffix": "fight scene edit shorts",
-      "score": 40.0,
+      "score": 45.75,
       "horizons": {
-        "3d": 48.0,
-        "7d": 36.0,
+        "3d": 75.0,
+        "7d": 52.5,
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 0,
-      "yt_hits": 0,
+      "yt_views": 3217060,
+      "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
-        "IMDb",
-        "ScreenRant"
+        "YT-Today"
       ],
-      "headlines": [
-        "Ryan Gosling’s Star Wars: Starfighter Viral Trailer Moment Wasn’t In The Script"
-      ]
+      "headlines": []
+    },
+    {
+      "topic": "Carano",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 3217060,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Shagird",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 2718678,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Patekar",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 2718678,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Never Underestimate Me",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 2544749,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Retta",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 2544749,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
     }
   ],
   "top_yt_today": [
@@ -582,19 +555,9 @@
       "genre_hint": "horror_mystery",
       "title": "Ignore It - Short Horror Film ( Award Winning )",
       "channel": "Grimoire Horror",
-      "views": 13914048,
+      "views": 13925871,
       "duration": 394.0,
       "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
-    },
-    {
-      "id": "EkwdYSn3Uws",
-      "window": "today",
-      "genre_hint": "horror_mystery",
-      "title": "Elf recut as a Thriller - Trailer Mix",
-      "channel": "CineFix",
-      "views": 9534597,
-      "duration": 135.0,
-      "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
     },
     {
       "id": "SdS15vKWsHo",
@@ -602,39 +565,59 @@
       "genre_hint": "horror_mystery",
       "title": "The Changing Room - Short Horror Film",
       "channel": "Grimoire Horror",
-      "views": 5754240,
+      "views": 5756514,
       "duration": 266.0,
       "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
     },
     {
-      "id": "hIbcd_Fncvw",
+      "id": "Jxq13WJxLDY",
       "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "the office try not to laugh challenge | Comedy Bites",
-      "channel": "Comedy Bites",
-      "views": 5695597,
-      "duration": 501.0,
-      "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+      "genre_hint": "horror_mystery",
+      "title": "Hungry | Short Horror Film",
+      "channel": "ACMofficial",
+      "views": 4244067,
+      "duration": 275.0,
+      "url": "https://www.youtube.com/watch?v=Jxq13WJxLDY"
     },
     {
-      "id": "RUF0W3Nk_xE",
+      "id": "Gm7fYVXxu5o",
       "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "🎤 Mike's Kindergarten Comedy Fun! | Monsters, Inc. | Disney Kids",
-      "channel": "Disney Kids",
-      "views": 3934176,
-      "duration": 89.0,
-      "url": "https://www.youtube.com/watch?v=RUF0W3Nk_xE"
+      "genre_hint": "action_thriller",
+      "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
+      "channel": "Rotten Tomatoes Coming Soon",
+      "views": 3217060,
+      "duration": 38.0,
+      "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
     },
     {
-      "id": "L7wCy1IOwOw",
+      "id": "czG9Xh5tGa0",
       "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
-      "channel": "Comedy Bites",
-      "views": 3414196,
-      "duration": 588.0,
-      "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
+      "genre_hint": "action_thriller",
+      "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
+      "channel": "Bollywood Climax",
+      "views": 2718678,
+      "duration": 1036.0,
+      "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
+    },
+    {
+      "id": "RmGd3UnxqlM",
+      "window": "today",
+      "genre_hint": "action_thriller",
+      "title": "\"Never Underestimate Me!\" | Retta Thala Action Thriller Climax Scene | Latest South Movie",
+      "channel": "South Hits",
+      "views": 2544749,
+      "duration": 1032.0,
+      "url": "https://www.youtube.com/watch?v=RmGd3UnxqlM"
+    },
+    {
+      "id": "e6t7MlE7hj0",
+      "window": "today",
+      "genre_hint": "action_thriller",
+      "title": "Rally | An Unreal Engine Action Thriller Short Film",
+      "channel": "Santiago Menghini",
+      "views": 2396996,
+      "duration": 597.0,
+      "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
     },
     {
       "id": "FpD9YReYJZQ",
@@ -642,29 +625,19 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1605365,
+      "views": 1618864,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
     },
     {
-      "id": "ZFdbh7oeQrU",
+      "id": "VOJsld2_oeI",
       "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "Arrested Development being the funniest sitcom ever (best clips compilation)",
-      "channel": "edward bluth",
-      "views": 1123917,
-      "duration": 794.0,
-      "url": "https://www.youtube.com/watch?v=ZFdbh7oeQrU"
-    },
-    {
-      "id": "qzQFA6vBLN4",
-      "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "impossible try not to laugh challenge | The Office US | Comedy Bites",
-      "channel": "Comedy Bites",
-      "views": 845685,
-      "duration": 2400.0,
-      "url": "https://www.youtube.com/watch?v=qzQFA6vBLN4"
+      "genre_hint": "action_thriller",
+      "title": "JUMPER -  Suspense Thriller Short Film",
+      "channel": "Isaac Carlton",
+      "views": 1255214,
+      "duration": 218.0,
+      "url": "https://www.youtube.com/watch?v=VOJsld2_oeI"
     },
     {
       "id": "8E8aDmjQiwk",
@@ -672,51 +645,61 @@
       "genre_hint": "horror_mystery",
       "title": "Don’t Drink the Tap Water - Short Horror Film",
       "channel": "Nocturn",
-      "views": 428891,
+      "views": 429067,
       "duration": 395.0,
       "url": "https://www.youtube.com/watch?v=8E8aDmjQiwk"
     }
   ],
   "top_yt_week": [
     {
+      "id": "FY00zwMZsqM",
+      "window": "week",
+      "genre_hint": "fantasy_mythology",
+      "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
+      "channel": "Movieclips",
+      "views": 42011274,
+      "duration": 198.0,
+      "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
+    },
+    {
       "id": "nTbA7qrEsP0",
       "window": "week",
       "genre_hint": "animated_cinema",
       "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
       "channel": "Ash Edits",
-      "views": 28649515,
+      "views": 28651377,
       "duration": 13.0,
       "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
     },
     {
-      "id": "f1yWSePMqsk",
+      "id": "_HZbkdEggHI",
       "window": "week",
-      "genre_hint": "sports_underdog",
-      "title": "Al Pacino best speech - Any Given Sunday - 1080p HD",
-      "channel": "Fight Back",
-      "views": 7321803,
-      "duration": 271.0,
-      "url": "https://www.youtube.com/watch?v=f1yWSePMqsk"
+      "genre_hint": "crime_mafia",
+      "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
+      "channel": "Insider",
+      "views": 16269985,
+      "duration": 503.0,
+      "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
     },
     {
-      "id": "Jz7ZWKumqfQ",
+      "id": "nuWDXoSe9Vo",
       "window": "week",
-      "genre_hint": "fantasy_mythology",
-      "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
-      "channel": "Movieclips",
-      "views": 6795345,
-      "duration": 163.0,
-      "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
+      "genre_hint": "crime_mafia",
+      "title": "Ex-Mob Boss Reviews Mafia Movie Scenes",
+      "channel": "BuzzFeedVideo",
+      "views": 9478353,
+      "duration": 542.0,
+      "url": "https://www.youtube.com/watch?v=nuWDXoSe9Vo"
     },
     {
-      "id": "7Kf2ozcdk3o",
+      "id": "L02hwp6mGsk",
       "window": "week",
-      "genre_hint": "sports_underdog",
-      "title": "RED",
-      "channel": "Ritzy Animation",
-      "views": 6076298,
-      "duration": 170.0,
-      "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
+      "genre_hint": "crime_mafia",
+      "title": "Peaky Blinders Vs The Mafia | Peaky Blinders",
+      "channel": "Peaky Blinders",
+      "views": 7251178,
+      "duration": 4438.0,
+      "url": "https://www.youtube.com/watch?v=L02hwp6mGsk"
     },
     {
       "id": "7fmW9faGDDI",
@@ -724,19 +707,9 @@
       "genre_hint": "animated_cinema",
       "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
       "channel": "Jemartob",
-      "views": 5577399,
+      "views": 5578142,
       "duration": 21.0,
       "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
-    },
-    {
-      "id": "WVVxGJ7juj0",
-      "window": "week",
-      "genre_hint": "crime_mafia",
-      "title": "𝐈 𝐀𝐋𝐖𝐀𝐘𝐒 𝐖𝐀𝐍𝐓𝐄𝐃 𝐓𝐎 𝐁𝐄 𝐀 𝐆𝐀𝐍𝐆𝐒𝐓𝐄𝐑",
-      "channel": "piot",
-      "views": 5016172,
-      "duration": 70.0,
-      "url": "https://www.youtube.com/watch?v=WVVxGJ7juj0"
     },
     {
       "id": "k_CxMefC7mA",
@@ -744,7 +717,7 @@
       "genre_hint": "animated_cinema",
       "title": "D E M O N S - [Demon Slayer 4k edit]",
       "channel": "eclips",
-      "views": 4543427,
+      "views": 4544129,
       "duration": 45.0,
       "url": "https://www.youtube.com/watch?v=k_CxMefC7mA"
     },
@@ -754,19 +727,9 @@
       "genre_hint": "world_indian_cinema",
       "title": "That's my girl | Multifemale",
       "channel": "Sofia 소피아",
-      "views": 4383887,
+      "views": 4388970,
       "duration": 205.0,
       "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
-    },
-    {
-      "id": "UhNOlb4yXXw",
-      "window": "week",
-      "genre_hint": "crime_mafia",
-      "title": "when a gangster film is too realistic",
-      "channel": "Du Cinema",
-      "views": 4052587,
-      "duration": 1089.0,
-      "url": "https://www.youtube.com/watch?v=UhNOlb4yXXw"
     },
     {
       "id": "mb6q7GslMYo",
@@ -774,9 +737,19 @@
       "genre_hint": "world_indian_cinema",
       "title": "GOD IS A WOMAN | INDIAN MULTIFEMALE EDIT",
       "channel": "Btsly Edits",
-      "views": 3979641,
+      "views": 3980275,
       "duration": 165.0,
       "url": "https://www.youtube.com/watch?v=mb6q7GslMYo"
+    },
+    {
+      "id": "gt61WFQ-Uu0",
+      "window": "week",
+      "genre_hint": "animated_cinema",
+      "title": "[4K] One Piece「AMV/Edit」(Royalty)",
+      "channel": "Jemartob",
+      "views": 3477543,
+      "duration": 97.0,
+      "url": "https://www.youtube.com/watch?v=gt61WFQ-Uu0"
     }
   ],
   "top_yt_month": [
@@ -786,7 +759,7 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1605365,
+      "views": 1618864,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
     },
@@ -796,9 +769,19 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
       "channel": "FX Networks",
-      "views": 422338,
+      "views": 422939,
       "duration": 239.0,
       "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
+    },
+    {
+      "id": "x3Nu_6ecS90",
+      "window": "month",
+      "genre_hint": "superhero_scifi",
+      "title": "watch this before doomsday..",
+      "channel": "Nixx",
+      "views": 370958,
+      "duration": 278.0,
+      "url": "https://www.youtube.com/watch?v=x3Nu_6ecS90"
     },
     {
       "id": "yZcLZQrB_hI",
@@ -806,7 +789,7 @@
       "genre_hint": "horror_mystery",
       "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
       "channel": "AB Toon Tv",
-      "views": 319583,
+      "views": 324858,
       "duration": 491.0,
       "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
     },
@@ -816,9 +799,19 @@
       "genre_hint": "comedy_sitcom",
       "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
       "channel": "Star  upsc 01",
-      "views": 67939,
+      "views": 68760,
       "duration": 223.0,
       "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
+    },
+    {
+      "id": "SXkmXCY3h84",
+      "window": "month",
+      "genre_hint": "comedy_sitcom",
+      "title": "Multiple affairs? 😱 Wife caught red-handed by the villagers! | Solvathellam Unmai Troll",
+      "channel": "Vera Level Trolls",
+      "views": 26513,
+      "duration": 527.0,
+      "url": "https://www.youtube.com/watch?v=SXkmXCY3h84"
     },
     {
       "id": "a49-f9-eqH8",
@@ -826,7 +819,7 @@
       "genre_hint": "horror_mystery",
       "title": "प्लॉट नं. १३ शॉर्ट फिल्म | PLot No. 13 short film | horror thriller film",
       "channel": "JRL Entertainment",
-      "views": 17892,
+      "views": 18323,
       "duration": 1334.0,
       "url": "https://www.youtube.com/watch?v=a49-f9-eqH8"
     }
@@ -835,65 +828,56 @@
     {
       "sub": "MovieDetails",
       "title": "In The Truman Show (1998) when Truman and Marlon watch the sunset, the Moon has the wrong shadows given its position to the sun",
-      "score": 1831,
-      "comments": 77,
-      "engagement": 2062,
+      "score": 2857,
+      "comments": 102,
+      "engagement": 3163,
       "days": 7,
       "url": "https://www.reddit.com/r/MovieDetails/comments/1yffypd/in_the_truman_show_1998_when_truman_and_marlon/"
     },
     {
       "sub": "MovieDetails",
-      "title": "The Ramones movie Rock And Roll High School (1979) opens with a song by Paul McCartney. McCartney’s hotel check-in pseudonym “Paul Ramon” was the inspiration for the Ramones’ band name.",
-      "score": 1394,
-      "comments": 39,
-      "engagement": 1511,
+      "title": "In Uncharted (2022), the shirt Nathan Drake wears in the mid-credits scene matches the one worn by his younger self during the Cartagena flashback in Uncharted 3: Drake's Deception, where he first meets Sully.",
+      "score": 384,
+      "comments": 19,
+      "engagement": 441,
       "days": 7,
-      "url": "https://www.reddit.com/r/MovieDetails/comments/1ydinwa/the_ramones_movie_rock_and_roll_high_school_1979/"
-    },
-    {
-      "sub": "scifi",
-      "title": "Hyperion truly surprised me",
-      "score": 227,
-      "comments": 103,
-      "engagement": 536,
-      "days": 7,
-      "url": "https://www.reddit.com/r/scifi/comments/1yfcinb/hyperion_truly_surprised_me/"
-    },
-    {
-      "sub": "scifi",
-      "title": "This book is getting me excited about other scifi books",
-      "score": 292,
-      "comments": 37,
-      "engagement": 403,
-      "days": 7,
-      "url": "https://www.reddit.com/r/scifi/comments/1yfp0q8/this_book_is_getting_me_excited_about_other_scifi/"
-    },
-    {
-      "sub": "horror",
-      "title": "David Dorfman, child actor from 'The Ring' is leading investigation into Nvidia CEO Jensen Huang",
-      "score": 309,
-      "comments": 24,
-      "engagement": 381,
-      "days": 7,
-      "url": "https://www.reddit.com/r/horror/comments/1yfulx1/david_dorfman_child_actor_from_the_ring_is/"
+      "url": "https://www.reddit.com/r/MovieDetails/comments/1ygnph7/in_uncharted_2022_the_shirt_nathan_drake_wears_in/"
     },
     {
       "sub": "ActionMovies",
-      "title": "One of the best action movies of all Time.",
-      "score": 266,
-      "comments": 33,
-      "engagement": 365,
+      "title": "Who asked for this movie?",
+      "score": 34,
+      "comments": 118,
+      "engagement": 388,
       "days": 7,
-      "url": "https://www.reddit.com/r/ActionMovies/comments/1yf37qn/one_of_the_best_action_movies_of_all_time/"
+      "url": "https://www.reddit.com/r/ActionMovies/comments/1yfhfa3/who_asked_for_this_movie/"
     },
     {
       "sub": "scifi",
-      "title": "Looking for a great sci-fi book series with prominent, well written women characters",
-      "score": 38,
-      "comments": 107,
-      "engagement": 359,
+      "title": "Sci-fi themed music / albums that are *not* soundtracks to films?",
+      "score": 31,
+      "comments": 115,
+      "engagement": 376,
       "days": 7,
-      "url": "https://www.reddit.com/r/scifi/comments/1yfdegv/looking_for_a_great_scifi_book_series_with/"
+      "url": "https://www.reddit.com/r/scifi/comments/1ygmz1y/scifi_themed_music_albums_that_are_not/"
+    },
+    {
+      "sub": "bollywoodmemes",
+      "title": "Dm me kya ho jata fir 😂😉",
+      "score": 266,
+      "comments": 22,
+      "engagement": 332,
+      "days": 7,
+      "url": "https://www.reddit.com/r/bollywoodmemes/comments/1ygic5p/dm_me_kya_ho_jata_fir/"
+    },
+    {
+      "sub": "bollywoodmemes",
+      "title": "meme mein meme mein meme 💀",
+      "score": 213,
+      "comments": 26,
+      "engagement": 291,
+      "days": 7,
+      "url": "https://www.reddit.com/r/bollywoodmemes/comments/1yf3lkr/meme_mein_meme_mein_meme/"
     },
     {
       "sub": "MovieDetails",
@@ -905,22 +889,31 @@
       "url": "https://www.reddit.com/r/MovieDetails/comments/1yetr8n/watching_gremlins_1984_again/"
     },
     {
-      "sub": "television",
-      "title": "Man I was addicted",
-      "score": 11,
-      "comments": 76,
-      "engagement": 239,
+      "sub": "TrueFilm",
+      "title": "NAZA and the problem with reviewing persuasive documentaries",
+      "score": 0,
+      "comments": 73,
+      "engagement": 219,
       "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1yfswgm/man_i_was_addicted/"
+      "url": "https://www.reddit.com/r/TrueFilm/comments/1yg3pzq/naza_and_the_problem_with_reviewing_persuasive/"
     },
     {
-      "sub": "television",
-      "title": "Describe a comedy sitcom using only its most serious, heartbreaking, or emotionally devastating episode.",
-      "score": 0,
-      "comments": 78,
-      "engagement": 234,
+      "sub": "bollywoodmemes",
+      "title": "Average Punjabi dialogues in Bollywood movies...",
+      "score": 118,
+      "comments": 21,
+      "engagement": 181,
       "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1yfuatv/describe_a_comedy_sitcom_using_only_its_most/"
+      "url": "https://www.reddit.com/r/bollywoodmemes/comments/1ygmolr/average_punjabi_dialogues_in_bollywood_movies/"
+    },
+    {
+      "sub": "horror",
+      "title": "'SIREN HEAD' movie director Brian Duffield confirms he's been collaborating with Siren Head creator Trevor Henderson on the upcoming horror film: \"He's getting excited about what we're coming up with.\"",
+      "score": 136,
+      "comments": 14,
+      "engagement": 178,
+      "days": 7,
+      "url": "https://www.reddit.com/r/horror/comments/1ygp9x1/siren_head_movie_director_brian_duffield_confirms/"
     }
   ]
 }

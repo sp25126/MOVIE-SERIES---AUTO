@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-08T15:41:53Z",
+  "last_3day_sync_utc": "2026-12-09T16:17:19Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,72 +28,72 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1498.9,
-      "top_topic": "Time",
-      "count": 93
+      "total_score": 2088.1,
+      "top_topic": "Extraction",
+      "count": 100
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 636.9,
+      "total_score": 628.6,
       "top_topic": "Lines",
-      "count": 24
+      "count": 26
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 609.2,
+      "total_score": 595.3,
       "top_topic": "Truman and Marlon",
-      "count": 20
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 563.4,
-      "top_topic": "Kids",
-      "count": 23
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 487.8,
-      "top_topic": "Avengers: Doomsday",
-      "count": 27
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 483.6,
-      "top_topic": "Teach You a Lesson",
-      "count": 28
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 433.9,
-      "top_topic": "Changing",
-      "count": 20
+      "count": 22
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 374.7,
-      "top_topic": "Forest",
-      "count": 15
+      "total_score": 503.1,
+      "top_topic": "Clash",
+      "count": 18
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 464.2,
+      "top_topic": "Changing",
+      "count": 16
+    },
+    {
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 440.1,
+      "top_topic": "Avengers: Doomsday",
+      "count": 32
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 308.4,
-      "top_topic": "Al Pacino",
-      "count": 8
+      "total_score": 404.7,
+      "top_topic": "Coach Carter",
+      "count": 11
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 384.0,
+      "top_topic": "Teach You a Lesson",
+      "count": 15
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 258.0,
-      "top_topic": "Soviet Connection",
-      "count": 7
+      "total_score": 355.2,
+      "top_topic": "Ex-Mob",
+      "count": 9
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 312.7,
+      "top_topic": "Officially",
+      "count": 14
     },
     {
       "genre": "romance_teen_drama",
@@ -111,19 +111,6 @@
     }
   ],
   "live_3day_top_topics": [
-    {
-      "topic": "Time",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "format": "scene_commentary",
-      "score": 96.49,
-      "sources": [
-        "Deadline",
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)",
-        "Reddit-7d(r/TrueFilm)"
-      ]
-    },
     {
       "topic": "Lines",
       "genre": "drama_prestige",
@@ -173,14 +160,13 @@
       ]
     },
     {
-      "topic": "Kids",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Ex-Mob",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
       "format": "edit_ranking",
-      "score": 76.38,
+      "score": 69.0,
       "sources": [
-        "Reddit-7d(r/MovieDetails)",
-        "YT-Today"
+        "YT-Week"
       ]
     },
     {
@@ -191,6 +177,17 @@
       "score": 65.5,
       "sources": [
         "YT-Week"
+      ]
+    },
+    {
+      "topic": "Officially",
+      "genre": "comedy_sitcom",
+      "subcategory": "cast_fandom_memes",
+      "format": "release_hype",
+      "score": 56.76,
+      "sources": [
+        "Collider",
+        "Reddit-7d(r/television)"
       ]
     },
     {
@@ -234,9 +231,9 @@
       ]
     },
     {
-      "topic": "Kindergarten Comedy Fun",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Hungry",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
@@ -244,9 +241,9 @@
       ]
     },
     {
-      "topic": "Mike",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Extraction",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
@@ -254,9 +251,9 @@
       ]
     },
     {
-      "topic": "Monsters",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Guard",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
@@ -264,9 +261,9 @@
       ]
     },
     {
-      "topic": "Arrested Development",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Gina",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
