@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-09T16:17:19Z",
+  "last_3day_sync_utc": "2026-12-09T18:04:09Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -15,10 +15,10 @@
     "Avengers: Doomsday"
   ],
   "recent_genres": [
-    "fantasy_mythology",
     "action_thriller",
     "fantasy_mythology",
     "action_thriller",
+    "superhero_scifi",
     "superhero_scifi",
     "superhero_scifi",
     "superhero_scifi",
@@ -28,79 +28,79 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2088.1,
+      "total_score": 1939.9,
       "top_topic": "Extraction",
-      "count": 100
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 628.6,
-      "top_topic": "Lines",
-      "count": 26
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 595.3,
-      "top_topic": "Truman and Marlon",
-      "count": 22
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 503.1,
-      "top_topic": "Clash",
-      "count": 18
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 464.2,
-      "top_topic": "Changing",
-      "count": 16
+      "count": 103
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 440.1,
-      "top_topic": "Avengers: Doomsday",
-      "count": 32
+      "total_score": 1025.2,
+      "top_topic": "Sets",
+      "count": 45
     },
     {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 404.7,
-      "top_topic": "Coach Carter",
-      "count": 11
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 629.6,
+      "top_topic": "Lines",
+      "count": 18
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 624.6,
+      "top_topic": "Ancalagon the Black",
+      "count": 17
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 384.0,
-      "top_topic": "Teach You a Lesson",
+      "total_score": 571.3,
+      "top_topic": "Salman",
+      "count": 28
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 566.0,
+      "top_topic": "Truman and Marlon",
+      "count": 19
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 401.1,
+      "top_topic": "Changing",
       "count": 15
     },
     {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 355.2,
-      "top_topic": "Ex-Mob",
-      "count": 9
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 352.5,
+      "top_topic": "Coach Carter",
+      "count": 11
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 312.7,
-      "top_topic": "Officially",
-      "count": 14
+      "total_score": 346.2,
+      "top_topic": "Multiple",
+      "count": 17
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 232.2,
+      "top_topic": "Mob Boss Rates",
+      "count": 6
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 30.0,
+      "top_topic": "Theatrical Release From Neon",
+      "count": 2
     },
     {
       "genre": "war_historical",
@@ -160,34 +160,108 @@
       ]
     },
     {
-      "topic": "Ex-Mob",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
-      "format": "edit_ranking",
-      "score": 69.0,
+      "topic": "Sets",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 77.58,
       "sources": [
-        "YT-Week"
+        "Deadline",
+        "Reddit-30d(r/DC_Cinematic)",
+        "Reddit-7d(r/DC_Cinematic)",
+        "The Hollywood Reporter"
       ]
     },
     {
-      "topic": "Teach You a Lesson",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 65.5,
+      "topic": "Deal",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 77.58,
       "sources": [
-        "YT-Week"
+        "Deadline",
+        "Reddit-30d(r/DC_Cinematic)",
+        "Reddit-7d(r/DC_Cinematic)",
+        "Variety"
       ]
     },
     {
-      "topic": "Officially",
-      "genre": "comedy_sitcom",
-      "subcategory": "cast_fandom_memes",
+      "topic": "Avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
       "format": "release_hype",
-      "score": 56.76,
+      "score": 70.06,
       "sources": [
-        "Collider",
-        "Reddit-7d(r/television)"
+        "Entertainment Weekly",
+        "Pajiba",
+        "Reddit-7d(r/boxoffice)"
+      ]
+    },
+    {
+      "topic": "Ancalagon the Black",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Terror",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Morgoth",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Cinematic",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 64.58,
+      "sources": [
+        "Reddit-7d(r/boxoffice)",
+        "Substack"
+      ]
+    },
+    {
+      "topic": "Multiple",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 62.9,
+      "sources": [
+        "Deadline",
+        "YT-Month",
+        "YT-Week"
       ]
     },
     {
@@ -208,66 +282,6 @@
       "score": 48.7,
       "sources": [
         "Reddit-7d(r/MovieDetails)"
-      ]
-    },
-    {
-      "topic": "Changing",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Room",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Hungry",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Extraction",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Guard",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Gina",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
       ]
     }
   ],
