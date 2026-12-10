@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-09T18:04:09Z",
+  "last_3day_sync_utc": "2026-12-10T17:55:50Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,79 +28,79 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1939.9,
-      "top_topic": "Extraction",
-      "count": 103
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 1025.2,
-      "top_topic": "Sets",
-      "count": 45
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 629.6,
-      "top_topic": "Lines",
-      "count": 18
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 624.6,
-      "top_topic": "Ancalagon the Black",
-      "count": 17
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 571.3,
-      "top_topic": "Salman",
-      "count": 28
+      "total_score": 1993.8,
+      "top_topic": "Fighters",
+      "count": 108
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 566.0,
-      "top_topic": "Truman and Marlon",
-      "count": 19
+      "total_score": 749.5,
+      "top_topic": "Brooks",
+      "count": 29
     },
     {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 401.1,
-      "top_topic": "Changing",
-      "count": 15
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 679.7,
+      "top_topic": "Avengers",
+      "count": 29
     },
     {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 352.5,
-      "top_topic": "Coach Carter",
-      "count": 11
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 562.4,
+      "top_topic": "Cinematic",
+      "count": 17
+    },
+    {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 460.0,
+      "top_topic": "Lines",
+      "count": 16
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 363.6,
+      "top_topic": "Mayya Mayya",
+      "count": 28
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 346.2,
-      "top_topic": "Multiple",
-      "count": 17
+      "total_score": 334.5,
+      "top_topic": "Young Sheldon: Sheldon Chokes",
+      "count": 14
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 232.2,
+      "total_score": 311.6,
       "top_topic": "Mob Boss Rates",
-      "count": 6
+      "count": 8
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 269.2,
+      "top_topic": "Coach Carter",
+      "count": 7
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 147.2,
+      "top_topic": "Land",
+      "count": 8
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 30.0,
-      "top_topic": "Theatrical Release From Neon",
-      "count": 2
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
     },
     {
       "genre": "war_historical",
@@ -112,77 +112,15 @@
   ],
   "live_3day_top_topics": [
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Cinematic",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 80.88,
+      "score": 80.0,
       "sources": [
-        "YT-Month",
+        "Reddit-7d(r/bollywoodmemes)",
         "YT-Today",
         "YT-Week"
-      ]
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.88,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.88,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.88,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Sets",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 77.58,
-      "sources": [
-        "Deadline",
-        "Reddit-30d(r/DC_Cinematic)",
-        "Reddit-7d(r/DC_Cinematic)",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "topic": "Deal",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 77.58,
-      "sources": [
-        "Deadline",
-        "Reddit-30d(r/DC_Cinematic)",
-        "Reddit-7d(r/DC_Cinematic)",
-        "Variety"
       ]
     },
     {
@@ -190,11 +128,34 @@
       "genre": "superhero_scifi",
       "subcategory": "scifi_release_hype",
       "format": "release_hype",
-      "score": 70.06,
+      "score": 79.76,
       "sources": [
         "Entertainment Weekly",
         "Pajiba",
         "Reddit-7d(r/boxoffice)"
+      ]
+    },
+    {
+      "topic": "Avengers Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "format": "release_hype",
+      "score": 70.91,
+      "sources": [
+        "Hypebeast",
+        "Reddit-7d(r/boxoffice)",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "topic": "Fighters",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 70.75,
+      "sources": [
+        "Variety",
+        "YT-Today"
       ]
     },
     {
@@ -231,11 +192,55 @@
       ]
     },
     {
-      "topic": "Cinematic",
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "True Myth",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 64.28,
       "sources": [
         "YT-Today",
         "YT-Week"
@@ -246,42 +251,34 @@
       "genre": "superhero_scifi",
       "subcategory": "superhero_spoiler_commentary",
       "format": "scene_commentary",
-      "score": 64.58,
+      "score": 61.48,
       "sources": [
+        "JoBlo",
         "Reddit-7d(r/boxoffice)",
-        "Substack"
+        "Reddit-7d(r/marvelmemes)"
       ]
     },
     {
-      "topic": "Multiple",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 62.9,
+      "topic": "Spaceballs",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "format": "release_hype",
+      "score": 54.96,
       "sources": [
-        "Deadline",
-        "YT-Month",
-        "YT-Week"
+        "Mashable",
+        "Reddit-30d(r/DC_Cinematic)",
+        "wfmynews2.com"
       ]
     },
     {
-      "topic": "Truman and Marlon",
-      "genre": "animated_cinema",
-      "subcategory": "animated_peak_edit_ranking",
-      "format": "edit_ranking",
-      "score": 48.7,
+      "topic": "Dune",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "format": "release_hype",
+      "score": 54.76,
       "sources": [
-        "Reddit-7d(r/MovieDetails)"
-      ]
-    },
-    {
-      "topic": "Moon",
-      "genre": "animated_cinema",
-      "subcategory": "animated_peak_edit_ranking",
-      "format": "edit_ranking",
-      "score": 48.7,
-      "sources": [
-        "Reddit-7d(r/MovieDetails)"
+        "Mashable",
+        "Reddit-7d(r/boxoffice)"
       ]
     }
   ],

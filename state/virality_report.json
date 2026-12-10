@@ -1,105 +1,107 @@
 {
-  "scan_time_utc": "2026-12-09T18:04:09Z",
+  "scan_time_utc": "2026-12-10T17:55:50Z",
   "winner": {
-    "topic": "Lines",
-    "genre": "drama_prestige",
-    "subcategory": "coldest_drama_edits",
+    "topic": "Cinematic",
+    "genre": "fantasy_mythology",
+    "subcategory": "mythology_epic_edits",
     "recommended_format": "edit_ranking",
-    "query_suffix": "coldest edit shorts",
-    "score": 80.88,
+    "query_suffix": "epic edit shorts",
+    "score": 80.0,
     "horizons": {
       "3d": 100.0,
       "7d": 100.0,
-      "30d": 54.4,
+      "30d": 0.0,
       "1y": 0.0
     },
-    "yt_views": 1268955,
-    "yt_hits": 3,
-    "reddit_hits": 0,
+    "yt_views": 3563256,
+    "yt_hits": 4,
+    "reddit_hits": 1,
     "sources": [
-      "YT-Month",
+      "Reddit-7d(r/bollywoodmemes)",
       "YT-Today",
       "YT-Week"
     ],
-    "headlines": []
+    "headlines": [
+      "Cinematic parallels"
+    ]
   },
   "genre_leaderboard": [
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1939.9,
-      "top_topic": "Extraction",
-      "count": 103
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 1025.2,
-      "top_topic": "Sets",
-      "count": 45
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 629.6,
-      "top_topic": "Lines",
-      "count": 18
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 624.6,
-      "top_topic": "Ancalagon the Black",
-      "count": 17
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 571.3,
-      "top_topic": "Salman",
-      "count": 28
+      "total_score": 1993.8,
+      "top_topic": "Fighters",
+      "count": 108
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 566.0,
-      "top_topic": "Truman and Marlon",
-      "count": 19
+      "total_score": 749.5,
+      "top_topic": "Brooks",
+      "count": 29
     },
     {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 401.1,
-      "top_topic": "Changing",
-      "count": 15
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 679.7,
+      "top_topic": "Avengers",
+      "count": 29
     },
     {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 352.5,
-      "top_topic": "Coach Carter",
-      "count": 11
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 562.4,
+      "top_topic": "Cinematic",
+      "count": 17
+    },
+    {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 460.0,
+      "top_topic": "Lines",
+      "count": 16
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 363.6,
+      "top_topic": "Mayya Mayya",
+      "count": 28
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 346.2,
-      "top_topic": "Multiple",
-      "count": 17
+      "total_score": 334.5,
+      "top_topic": "Young Sheldon: Sheldon Chokes",
+      "count": 14
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 232.2,
+      "total_score": 311.6,
       "top_topic": "Mob Boss Rates",
-      "count": 6
+      "count": 8
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 269.2,
+      "top_topic": "Coach Carter",
+      "count": 7
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 147.2,
+      "top_topic": "Land",
+      "count": 8
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 30.0,
-      "top_topic": "Theatrical Release From Neon",
-      "count": 2
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
     },
     {
       "genre": "war_historical",
@@ -111,151 +113,28 @@
   ],
   "top_topics": [
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Cinematic",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 80.88,
+      "query_suffix": "epic edit shorts",
+      "score": 80.0,
       "horizons": {
         "3d": 100.0,
         "7d": 100.0,
-        "30d": 54.4,
+        "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 1268955,
-      "yt_hits": 3,
-      "reddit_hits": 0,
+      "yt_views": 3563256,
+      "yt_hits": 4,
+      "reddit_hits": 1,
       "sources": [
-        "YT-Month",
+        "Reddit-7d(r/bollywoodmemes)",
         "YT-Today",
         "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 80.88,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 54.4,
-        "1y": 0.0
-      },
-      "yt_views": 1268955,
-      "yt_hits": 3,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 80.88,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 54.4,
-        "1y": 0.0
-      },
-      "yt_views": 1268955,
-      "yt_hits": 3,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 80.88,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 54.4,
-        "1y": 0.0
-      },
-      "yt_views": 1268955,
-      "yt_hits": 3,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Sets",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "recommended_format": "scene_commentary",
-      "query_suffix": "scene edit shorts",
-      "score": 77.58,
-      "horizons": {
-        "3d": 76.0,
-        "7d": 70.9,
-        "30d": 29.6,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 2,
-      "sources": [
-        "Deadline",
-        "Reddit-30d(r/DC_Cinematic)",
-        "Reddit-7d(r/DC_Cinematic)",
-        "The Hollywood Reporter"
       ],
       "headlines": [
-        "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
-        "Jake Gyllenhaal’s ‘Road House 2’ Sets 2027 Release and Debuts First 8 Minutes",
-        "SK Global Sets Thriller ‘This Will Be The End Of Me’ Based On Upcoming Jared Young Novel"
-      ]
-    },
-    {
-      "topic": "Deal",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "recommended_format": "scene_commentary",
-      "query_suffix": "scene edit shorts",
-      "score": 77.58,
-      "horizons": {
-        "3d": 76.0,
-        "7d": 70.9,
-        "30d": 29.6,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 2,
-      "sources": [
-        "Deadline",
-        "Reddit-30d(r/DC_Cinematic)",
-        "Reddit-7d(r/DC_Cinematic)",
-        "Variety"
-      ],
-      "headlines": [
-        "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
-        "Leonardo DiCaprio’s Appian Way Signs First Look Deal With Paramount Pictures",
-        "Leonardo DiCaprio’s Appian Way Signs Expansive First-Look Film and TV Deal at Paramount"
+        "Cinematic parallels"
       ]
     },
     {
@@ -264,10 +143,10 @@
       "subcategory": "scifi_release_hype",
       "recommended_format": "release_hype",
       "query_suffix": "trailer edit shorts",
-      "score": 70.06,
+      "score": 79.76,
       "horizons": {
-        "3d": 73.9,
-        "7d": 68.3,
+        "3d": 86.4,
+        "7d": 84.0,
         "30d": 0.0,
         "1y": 0.0
       },
@@ -280,9 +159,60 @@
         "Reddit-7d(r/boxoffice)"
       ],
       "headlines": [
-        "altglascontainer [BOT] on Avengers: Doomsday(T-7): Christmas came early for Doomsday and the table is set for big feast! German cinemas are generous and dishing out a whopping 121 additional showings!",
+        "Theaters are cutting down entire screens of Dune to give to Avengers",
         "Avengers-Themed ‘Simpsons’ Movie Sequel Trailer Teases Big Return",
         "‘The Simpsons’ movie sequel trolls the Avengers as it unveils official title"
+      ]
+    },
+    {
+      "topic": "Avengers Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "recommended_format": "release_hype",
+      "query_suffix": "trailer edit shorts",
+      "score": 70.91,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 69.7,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "Hypebeast",
+        "Reddit-7d(r/boxoffice)",
+        "The Hollywood Reporter"
+      ],
+      "headlines": [
+        "Avengers Doomsday on the verge of breaking a major record.",
+        "‘The Simpsons’ Sequel Movie Teaser Trailer Trolls ‘Avengers: Doomsday’",
+        "'The Simpsons vs. The Future: The Movie' Sequel 'Avengers: Doomsday'-Spoofing Trailer"
+      ]
+    },
+    {
+      "topic": "Fighters",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 70.75,
+      "horizons": {
+        "3d": 99.0,
+        "7d": 70.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 1989295,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "Variety",
+        "YT-Today"
+      ],
+      "headlines": [
+        "‘Road House 2’ Trailer: Jake Gyllenhaal Beats Up Real UFC Fighters in Action Movie Sequel"
       ]
     },
     {
@@ -298,7 +228,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3515710,
+      "yt_views": 3518524,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -320,7 +250,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3515710,
+      "yt_views": 3518524,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -342,7 +272,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3515710,
+      "yt_views": 3518524,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -352,11 +282,11 @@
       "headlines": []
     },
     {
-      "topic": "Cinematic",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "recommended_format": "edit_ranking",
-      "query_suffix": "epic edit shorts",
+      "query_suffix": "coldest edit shorts",
       "score": 70.0,
       "horizons": {
         "3d": 100.0,
@@ -364,7 +294,95 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3515710,
+      "yt_views": 847314,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 70.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 847314,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 70.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 847314,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 70.0,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 847314,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "True Myth",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "epic edit shorts",
+      "score": 64.28,
+      "horizons": {
+        "3d": 94.1,
+        "7d": 88.7,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 44732,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -379,10 +397,10 @@
       "subcategory": "superhero_spoiler_commentary",
       "recommended_format": "scene_commentary",
       "query_suffix": "scene edit shorts",
-      "score": 64.58,
+      "score": 61.48,
       "horizons": {
-        "3d": 75.1,
-        "7d": 81.8,
+        "3d": 71.1,
+        "7d": 76.8,
         "30d": 0.0,
         "1y": 0.0
       },
@@ -390,92 +408,124 @@
       "yt_hits": 0,
       "reddit_hits": 2,
       "sources": [
+        "JoBlo",
         "Reddit-7d(r/boxoffice)",
-        "Substack"
+        "Reddit-7d(r/marvelmemes)"
       ],
       "headlines": [
-        "altglascontainer [BOT] on Avengers: Doomsday(T-7): Christmas came early for Doomsday and the table is set for big feast! German cinemas are generous and dishing out a whopping 121 additional showings!",
-        "Doomsday isn't gonna break endgame record internationally.",
-        "Doomsday prepping"
+        "XXR: Doomsday T-9 to T-8 sold +44% of BND ticket sales over the same timeframe. Overall preview sales (no EA) are +72% and overall OW sales (no EA) are +126%.",
+        "Do I need to watch The Boys before Doomsday?",
+        "Iman Vellani is Added to the Cast of Avengers: Doomsday"
       ]
     },
     {
-      "topic": "Multiple",
+      "topic": "Spaceballs",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "recommended_format": "release_hype",
+      "query_suffix": "trailer edit shorts",
+      "score": 54.96,
+      "horizons": {
+        "3d": 48.0,
+        "7d": 36.0,
+        "30d": 24.8,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "Mashable",
+        "Reddit-30d(r/DC_Cinematic)",
+        "wfmynews2.com"
+      ],
+      "headlines": [
+        "'Spaceballs' sequel trailer perfectly parodies 'Dune'",
+        "Amazon MGM Studios releases first trailer for 'Spaceballs' sequel"
+      ]
+    },
+    {
+      "topic": "Dune",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "recommended_format": "release_hype",
+      "query_suffix": "trailer edit shorts",
+      "score": 54.76,
+      "horizons": {
+        "3d": 62.4,
+        "7d": 66.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "Mashable",
+        "Reddit-7d(r/boxoffice)"
+      ],
+      "headlines": [
+        "Theaters are cutting down entire screens of Dune to give to Avengers",
+        "'Spaceballs' sequel trailer perfectly parodies 'Dune'"
+      ]
+    },
+    {
+      "topic": "Land",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "scary scene edit shorts",
+      "score": 54.71,
+      "horizons": {
+        "3d": 62.3,
+        "7d": 65.9,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 2,
+      "sources": [
+        "JoBlo",
+        "Reddit-7d(r/boxoffice)",
+        "Reddit-7d(r/horror)"
+      ],
+      "headlines": [
+        "The Land of Nod | Official Teaser HD | A24",
+        "The Land of Nod: Skinamarink director’s new A24 horror movie gets a teaser trailer"
+      ]
+    },
+    {
+      "topic": "Brooks",
+      "genre": "animated_cinema",
+      "subcategory": "animated_upcoming_hype",
+      "recommended_format": "release_hype",
+      "query_suffix": "trailer edit shorts",
+      "score": 50.92,
+      "horizons": {
+        "3d": 57.5,
+        "7d": 59.8,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "Reddit-7d(r/MovieDetails)",
+        "SlashFilm"
+      ],
+      "headlines": [
+        "In The Shawshank Redemption (1994), Brooks was sent to prison in 1904 when there were no pedestrian crossings nor traffic lights. People crossed wherever convenient and transportation consisted mainly of horse-drawn carriage and wagons. Hence, why he almost was hit by a car when crossing the road.",
+        "Spaceballs: The New One Trailer: The Long-Awaited Mel Brooks Sequel Awakens"
+      ]
+    },
+    {
+      "topic": "Young Sheldon: Sheldon Chokes",
       "genre": "comedy_sitcom",
       "subcategory": "funniest_character_ranking",
       "recommended_format": "edit_ranking",
       "query_suffix": "funny moments edit shorts",
-      "score": 62.9,
-      "horizons": {
-        "3d": 60.7,
-        "7d": 66.9,
-        "30d": 42.8,
-        "1y": 0.0
-      },
-      "yt_views": 53084,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "Deadline",
-        "YT-Month",
-        "YT-Week"
-      ],
-      "headlines": [
-        "AAFCA Awards Winners: ‘Michael’ Takes Best Picture & Several Others; Multiple Prizes For ‘Is God Is’"
-      ]
-    },
-    {
-      "topic": "Truman and Marlon",
-      "genre": "animated_cinema",
-      "subcategory": "animated_peak_edit_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "edit 4k shorts",
-      "score": 48.7,
-      "horizons": {
-        "3d": 62.8,
-        "7d": 78.6,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 2,
-      "sources": [
-        "Reddit-7d(r/MovieDetails)"
-      ],
-      "headlines": [
-        "In The Truman Show (1998) when Truman and Marlon watch the sunset, the Moon has the wrong shadows given its position to the sun"
-      ]
-    },
-    {
-      "topic": "Moon",
-      "genre": "animated_cinema",
-      "subcategory": "animated_peak_edit_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "edit 4k shorts",
-      "score": 48.7,
-      "horizons": {
-        "3d": 62.8,
-        "7d": 78.6,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 0,
-      "yt_hits": 0,
-      "reddit_hits": 2,
-      "sources": [
-        "Reddit-7d(r/MovieDetails)"
-      ],
-      "headlines": [
-        "In The Truman Show (1998) when Truman and Marlon watch the sunset, the Moon has the wrong shadows given its position to the sun"
-      ]
-    },
-    {
-      "topic": "Forest",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "epic edit shorts",
       "score": 45.75,
       "horizons": {
         "3d": 75.0,
@@ -483,7 +533,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 6795739,
+      "yt_views": 7771764,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -492,11 +542,11 @@
       "headlines": []
     },
     {
-      "topic": "Changing",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
+      "topic": "Sausage",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "scary scene edit shorts",
+      "query_suffix": "funny moments edit shorts",
       "score": 45.75,
       "horizons": {
         "3d": 75.0,
@@ -504,7 +554,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5756782,
+      "yt_views": 7771764,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -513,11 +563,11 @@
       "headlines": []
     },
     {
-      "topic": "Room",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
+      "topic": "Funniest",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "scary scene edit shorts",
+      "query_suffix": "funny moments edit shorts",
       "score": 45.75,
       "horizons": {
         "3d": 75.0,
@@ -525,49 +575,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5756782,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Extraction",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3217157,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Guard",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 3217157,
+      "yt_views": 7005139,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -578,34 +586,44 @@
   ],
   "top_yt_today": [
     {
-      "id": "hs3paMLb9Qg",
+      "id": "u1GZk3TWNQQ",
       "window": "today",
-      "genre_hint": "horror_mystery",
-      "title": "Ignore It - Short Horror Film ( Award Winning )",
-      "channel": "Grimoire Horror",
-      "views": 13926981,
-      "duration": 394.0,
-      "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
+      "genre_hint": "comedy_sitcom",
+      "title": "Young Sheldon: Sheldon Chokes on a Sausage (Season 1 Episode 4 Clip) | TBS",
+      "channel": "TBS",
+      "views": 7771764,
+      "duration": 152.0,
+      "url": "https://www.youtube.com/watch?v=u1GZk3TWNQQ"
     },
     {
-      "id": "Jz7ZWKumqfQ",
+      "id": "34mk2F4iff4",
       "window": "today",
-      "genre_hint": "fantasy_mythology",
-      "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
-      "channel": "Movieclips",
-      "views": 6795739,
-      "duration": 163.0,
-      "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
+      "genre_hint": "comedy_sitcom",
+      "title": "Funniest bit of British comedy",
+      "channel": "MillerTime",
+      "views": 7005139,
+      "duration": 131.0,
+      "url": "https://www.youtube.com/watch?v=34mk2F4iff4"
     },
     {
-      "id": "SdS15vKWsHo",
+      "id": "hIbcd_Fncvw",
       "window": "today",
-      "genre_hint": "horror_mystery",
-      "title": "The Changing Room - Short Horror Film",
-      "channel": "Grimoire Horror",
-      "views": 5756782,
-      "duration": 266.0,
-      "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
+      "genre_hint": "comedy_sitcom",
+      "title": "the office try not to laugh challenge | Comedy Bites",
+      "channel": "Comedy Bites",
+      "views": 5696650,
+      "duration": 501.0,
+      "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+    },
+    {
+      "id": "L7wCy1IOwOw",
+      "window": "today",
+      "genre_hint": "comedy_sitcom",
+      "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
+      "channel": "Comedy Bites",
+      "views": 3419160,
+      "duration": 588.0,
+      "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
     },
     {
       "id": "Gm7fYVXxu5o",
@@ -613,7 +631,7 @@
       "genre_hint": "action_thriller",
       "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
       "channel": "Rotten Tomatoes Coming Soon",
-      "views": 3217157,
+      "views": 3217793,
       "duration": 38.0,
       "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
     },
@@ -623,7 +641,7 @@
       "genre_hint": "action_thriller",
       "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
       "channel": "Bollywood Climax",
-      "views": 2719534,
+      "views": 2724484,
       "duration": 1036.0,
       "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
     },
@@ -633,9 +651,19 @@
       "genre_hint": "action_thriller",
       "title": "Rally | An Unreal Engine Action Thriller Short Film",
       "channel": "Santiago Menghini",
-      "views": 2397078,
+      "views": 2397699,
       "duration": 597.0,
       "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
+    },
+    {
+      "id": "AKrYFElFY5I",
+      "window": "today",
+      "genre_hint": "action_thriller",
+      "title": "Cody Rhodes VS 50 Cent | The Street Fighters' Club Brawl | CLIP",
+      "channel": "Boxoffice ACTION",
+      "views": 1989295,
+      "duration": 369.0,
+      "url": "https://www.youtube.com/watch?v=AKrYFElFY5I"
     },
     {
       "id": "sY5dFGjGkSk",
@@ -643,7 +671,7 @@
       "genre_hint": "fantasy_mythology",
       "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
       "channel": "Tales Reforged",
-      "views": 1757855,
+      "views": 1759262,
       "duration": 192.0,
       "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
     },
@@ -653,49 +681,19 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1620241,
+      "views": 1636215,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
-    },
-    {
-      "id": "VOJsld2_oeI",
-      "window": "today",
-      "genre_hint": "action_thriller",
-      "title": "JUMPER -  Suspense Thriller Short Film",
-      "channel": "Isaac Carlton",
-      "views": 1255302,
-      "duration": 218.0,
-      "url": "https://www.youtube.com/watch?v=VOJsld2_oeI"
-    },
-    {
-      "id": "8E8aDmjQiwk",
-      "window": "today",
-      "genre_hint": "horror_mystery",
-      "title": "Don’t Drink the Tap Water - Short Horror Film",
-      "channel": "Nocturn",
-      "views": 429095,
-      "duration": 395.0,
-      "url": "https://www.youtube.com/watch?v=8E8aDmjQiwk"
     }
   ],
   "top_yt_week": [
-    {
-      "id": "FY00zwMZsqM",
-      "window": "week",
-      "genre_hint": "fantasy_mythology",
-      "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
-      "channel": "Movieclips",
-      "views": 42011472,
-      "duration": 198.0,
-      "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
-    },
     {
       "id": "nTbA7qrEsP0",
       "window": "week",
       "genre_hint": "animated_cinema",
       "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
       "channel": "Ash Edits",
-      "views": 28651561,
+      "views": 28653240,
       "duration": 13.0,
       "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
     },
@@ -705,7 +703,7 @@
       "genre_hint": "crime_mafia",
       "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
       "channel": "Insider",
-      "views": 16269985,
+      "views": 16271192,
       "duration": 503.0,
       "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
     },
@@ -715,7 +713,7 @@
       "genre_hint": "sports_underdog",
       "title": "RED",
       "channel": "Ritzy Animation",
-      "views": 6086772,
+      "views": 6099342,
       "duration": 170.0,
       "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
     },
@@ -725,7 +723,7 @@
       "genre_hint": "animated_cinema",
       "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
       "channel": "Jemartob",
-      "views": 5578283,
+      "views": 5578951,
       "duration": 21.0,
       "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
     },
@@ -735,7 +733,7 @@
       "genre_hint": "crime_mafia",
       "title": "𝐈 𝐀𝐋𝐖𝐀𝐘𝐒 𝐖𝐀𝐍𝐓𝐄𝐃 𝐓𝐎 𝐁𝐄 𝐀 𝐆𝐀𝐍𝐆𝐒𝐓𝐄𝐑",
       "channel": "piot",
-      "views": 5017839,
+      "views": 5019353,
       "duration": 70.0,
       "url": "https://www.youtube.com/watch?v=WVVxGJ7juj0"
     },
@@ -745,7 +743,7 @@
       "genre_hint": "animated_cinema",
       "title": "D E M O N S - [Demon Slayer 4k edit]",
       "channel": "eclips",
-      "views": 4544199,
+      "views": 4544664,
       "duration": 45.0,
       "url": "https://www.youtube.com/watch?v=k_CxMefC7mA"
     },
@@ -755,7 +753,7 @@
       "genre_hint": "world_indian_cinema",
       "title": "That's my girl | Multifemale",
       "channel": "Sofia 소피아",
-      "views": 4389437,
+      "views": 4393859,
       "duration": 205.0,
       "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
     },
@@ -765,7 +763,7 @@
       "genre_hint": "crime_mafia",
       "title": "when a gangster film is too realistic",
       "channel": "Du Cinema",
-      "views": 4104630,
+      "views": 4153382,
       "duration": 1089.0,
       "url": "https://www.youtube.com/watch?v=UhNOlb4yXXw"
     },
@@ -775,41 +773,31 @@
       "genre_hint": "world_indian_cinema",
       "title": "GOD IS A WOMAN | INDIAN MULTIFEMALE EDIT",
       "channel": "Btsly Edits",
-      "views": 3980386,
+      "views": 3981133,
       "duration": 165.0,
       "url": "https://www.youtube.com/watch?v=mb6q7GslMYo"
+    },
+    {
+      "id": "gt61WFQ-Uu0",
+      "window": "week",
+      "genre_hint": "animated_cinema",
+      "title": "[4K] One Piece「AMV/Edit」(Royalty)",
+      "channel": "Jemartob",
+      "views": 3479440,
+      "duration": 97.0,
+      "url": "https://www.youtube.com/watch?v=gt61WFQ-Uu0"
     }
   ],
   "top_yt_month": [
     {
-      "id": "FpD9YReYJZQ",
+      "id": "rakF_0gxoDQ",
       "window": "month",
-      "genre_hint": "drama_prestige",
-      "title": "The Coldest Advice ever given to MAN 👨 ",
-      "channel": "King Ben",
-      "views": 1620241,
-      "duration": 75.0,
-      "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
-    },
-    {
-      "id": "_O0FmrKHXWg",
-      "window": "month",
-      "genre_hint": "drama_prestige",
-      "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
-      "channel": "FX Networks",
-      "views": 422985,
-      "duration": 239.0,
-      "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
-    },
-    {
-      "id": "yZcLZQrB_hI",
-      "window": "month",
-      "genre_hint": "horror_mystery",
-      "title": "6 Sisters' 7-Day Mountain Picnic Turns Into a Horror Mystery! 👻😱 | Fake Ghost Thieves Caught",
-      "channel": "AB Toon Tv",
-      "views": 325440,
-      "duration": 491.0,
-      "url": "https://www.youtube.com/watch?v=yZcLZQrB_hI"
+      "genre_hint": "comedy_sitcom",
+      "title": "Percy Jackson Season 3 being a Comedy for 4 minutes and 7 seconds",
+      "channel": "DanEditz",
+      "views": 91584,
+      "duration": 247.0,
+      "url": "https://www.youtube.com/watch?v=rakF_0gxoDQ"
     },
     {
       "id": "uKWVdh4bOfk",
@@ -817,121 +805,101 @@
       "genre_hint": "comedy_sitcom",
       "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
       "channel": "Star  upsc 01",
-      "views": 68760,
+      "views": 69542,
       "duration": 223.0,
       "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
-    },
-    {
-      "id": "SXkmXCY3h84",
-      "window": "month",
-      "genre_hint": "comedy_sitcom",
-      "title": "Multiple affairs? 😱 Wife caught red-handed by the villagers! | Solvathellam Unmai Troll",
-      "channel": "Vera Level Trolls",
-      "views": 26513,
-      "duration": 527.0,
-      "url": "https://www.youtube.com/watch?v=SXkmXCY3h84"
-    },
-    {
-      "id": "a49-f9-eqH8",
-      "window": "month",
-      "genre_hint": "horror_mystery",
-      "title": "प्लॉट नं. १३ शॉर्ट फिल्म | PLot No. 13 short film | horror thriller film",
-      "channel": "JRL Entertainment",
-      "views": 18323,
-      "duration": 1334.0,
-      "url": "https://www.youtube.com/watch?v=a49-f9-eqH8"
     }
   ],
   "top_reddit_week": [
     {
-      "sub": "MovieDetails",
-      "title": "In The Truman Show (1998) when Truman and Marlon watch the sunset, the Moon has the wrong shadows given its position to the sun",
-      "score": 2857,
-      "comments": 102,
-      "engagement": 3163,
-      "days": 7,
-      "url": "https://www.reddit.com/r/MovieDetails/comments/1yffypd/in_the_truman_show_1998_when_truman_and_marlon/"
-    },
-    {
-      "sub": "television",
-      "title": "Andrew Tate charged with four counts of sexual activity with a child",
-      "score": 911,
-      "comments": 162,
-      "engagement": 1397,
-      "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1ygsj8e/andrew_tate_charged_with_four_counts_of_sexual/"
-    },
-    {
-      "sub": "marvelmemes",
-      "title": "I wonder if he’ll see the movie?",
-      "score": 1001,
-      "comments": 45,
-      "engagement": 1136,
-      "days": 7,
-      "url": "https://www.reddit.com/r/marvelmemes/comments/1ygpmiy/i_wonder_if_hell_see_the_movie/"
-    },
-    {
       "sub": "boxoffice",
-      "title": "The Echo Chamber Strikes Out Again: Why Avengers: Doomsday is Proving the Haters Wrong Ahead of a Record-Breaking Opening and Why Theaters Need Marvel",
-      "score": 213,
-      "comments": 293,
-      "engagement": 1092,
+      "title": "Theaters are cutting down entire screens of Dune to give to Avengers",
+      "score": 1028,
+      "comments": 703,
+      "engagement": 3137,
       "days": 7,
-      "url": "https://www.reddit.com/r/boxoffice/comments/1ygsiuv/the_echo_chamber_strikes_out_again_why_avengers/"
+      "url": "https://www.reddit.com/r/boxoffice/comments/1yhl6k8/theaters_are_cutting_down_entire_screens_of_dune/"
     },
     {
       "sub": "MovieDetails",
       "title": "In Uncharted (2022), the shirt Nathan Drake wears in the mid-credits scene matches the one worn by his younger self during the Cartagena flashback in Uncharted 3: Drake's Deception, where he first meets Sully.",
-      "score": 919,
-      "comments": 42,
-      "engagement": 1045,
+      "score": 2090,
+      "comments": 86,
+      "engagement": 2348,
       "days": 7,
       "url": "https://www.reddit.com/r/MovieDetails/comments/1ygnph7/in_uncharted_2022_the_shirt_nathan_drake_wears_in/"
     },
     {
-      "sub": "scifi",
-      "title": "Sci-fi themed music / albums that are *not* soundtracks to films?",
-      "score": 67,
-      "comments": 250,
-      "engagement": 817,
+      "sub": "horror",
+      "title": "THE LAND OF NOD | Official Teaser Trailer | A24",
+      "score": 799,
+      "comments": 181,
+      "engagement": 1342,
       "days": 7,
-      "url": "https://www.reddit.com/r/scifi/comments/1ygmz1y/scifi_themed_music_albums_that_are_not/"
+      "url": "https://www.reddit.com/r/horror/comments/1yhjed7/the_land_of_nod_official_teaser_trailer_a24/"
     },
     {
-      "sub": "ActionMovies",
-      "title": "Who asked for this movie?",
-      "score": 34,
-      "comments": 118,
-      "engagement": 388,
+      "sub": "marvelmemes",
+      "title": "Dr.Doolittle Cameo !😭",
+      "score": 698,
+      "comments": 4,
+      "engagement": 710,
       "days": 7,
-      "url": "https://www.reddit.com/r/ActionMovies/comments/1yfhfa3/who_asked_for_this_movie/"
+      "url": "https://www.reddit.com/r/marvelmemes/comments/1yhi1pm/drdoolittle_cameo/"
     },
     {
-      "sub": "DC_Cinematic",
-      "title": "DCU headed for major creative change as Skydance reportedly eyes largely standalone films over shared universe. (via: NexusPointNews)",
-      "score": 45,
-      "comments": 78,
-      "engagement": 279,
+      "sub": "MovieDetails",
+      "title": "In The Shawshank Redemption (1994), Brooks was sent to prison in 1904 when there were no pedestrian crossings nor traffic lights. People crossed wherever convenient and transportation consisted mainly of horse-drawn carriage and wagons. Hence, why he almost was hit by a car when crossing the road.",
+      "score": 465,
+      "comments": 52,
+      "engagement": 621,
       "days": 7,
-      "url": "https://www.reddit.com/r/DC_Cinematic/comments/1ygr1dk/dcu_headed_for_major_creative_change_as_skydance/"
+      "url": "https://www.reddit.com/r/MovieDetails/comments/1ygt9dz/in_the_shawshank_redemption_1994_brooks_was_sent/"
     },
     {
-      "sub": "TrueFilm",
-      "title": "NAZA and the problem with reviewing persuasive documentaries",
-      "score": 0,
-      "comments": 73,
-      "engagement": 219,
+      "sub": "boxoffice",
+      "title": "Is a billion DOA for Dune III?",
+      "score": 71,
+      "comments": 122,
+      "engagement": 437,
       "days": 7,
-      "url": "https://www.reddit.com/r/TrueFilm/comments/1yg3pzq/naza_and_the_problem_with_reviewing_persuasive/"
+      "url": "https://www.reddit.com/r/boxoffice/comments/1yhi838/is_a_billion_doa_for_dune_iii/"
     },
     {
-      "sub": "DC_Cinematic",
-      "title": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
-      "score": 89,
-      "comments": 42,
-      "engagement": 215,
+      "sub": "marvelmemes",
+      "title": "Mister Fantastic After Hearing This :",
+      "score": 334,
+      "comments": 9,
+      "engagement": 361,
       "days": 7,
-      "url": "https://www.reddit.com/r/DC_Cinematic/comments/1ygo1ja/warner_bros_sets_firstlook_deal_with_the_batman/"
+      "url": "https://www.reddit.com/r/marvelmemes/comments/1yhhxrb/mister_fantastic_after_hearing_this/"
+    },
+    {
+      "sub": "MovieDetails",
+      "title": "Batman Returns (1992) - Shadows in Act 2 Tree Relighting are Bats",
+      "score": 292,
+      "comments": 2,
+      "engagement": 298,
+      "days": 7,
+      "url": "https://www.reddit.com/r/MovieDetails/comments/1ygvufp/batman_returns_1992_shadows_in_act_2_tree/"
+    },
+    {
+      "sub": "boxoffice",
+      "title": "XXR: Doomsday T-9 to T-8 sold +44% of BND ticket sales over the same timeframe. Overall preview sales (no EA) are +72% and overall OW sales (no EA) are +126%.",
+      "score": 118,
+      "comments": 44,
+      "engagement": 250,
+      "days": 7,
+      "url": "https://www.reddit.com/r/boxoffice/comments/1yhkl6l/xxr_doomsday_t9_to_t8_sold_44_of_bnd_ticket_sales/"
+    },
+    {
+      "sub": "boxoffice",
+      "title": "Jat on Dune 3’s Preview show allocation",
+      "score": 65,
+      "comments": 49,
+      "engagement": 212,
+      "days": 7,
+      "url": "https://www.reddit.com/r/boxoffice/comments/1yhl5o1/jat_on_dune_3s_preview_show_allocation/"
     }
   ]
 }
