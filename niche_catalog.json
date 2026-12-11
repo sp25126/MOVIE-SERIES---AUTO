@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-10T19:53:15Z",
+  "last_3day_sync_utc": "2026-12-11T19:16:00Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,58 +28,58 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1841.6,
-      "top_topic": "Fighters",
-      "count": 101
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 864.2,
-      "top_topic": "Cinematic",
-      "count": 20
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 698.8,
-      "top_topic": "Brooks",
-      "count": 26
+      "total_score": 1149.0,
+      "top_topic": "Ryan Gosling",
+      "count": 77
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 586.0,
+      "total_score": 698.5,
       "top_topic": "Lines",
-      "count": 21
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 554.1,
-      "top_topic": "Gets",
-      "count": 32
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 546.2,
-      "top_topic": "Teach You a Lesson",
-      "count": 26
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 475.5,
-      "top_topic": "Dumb and Dumber",
-      "count": 22
+      "count": 31
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 379.2,
+      "total_score": 613.2,
       "top_topic": "Ex-Mob",
-      "count": 9
+      "count": 15
+    },
+    {
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 396.1,
+      "top_topic": "Avengers: Doomsday",
+      "count": 30
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 380.0,
+      "top_topic": "Forest",
+      "count": 7
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 363.9,
+      "top_topic": "Kindergarten Comedy Fun",
+      "count": 15
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 302.6,
+      "top_topic": "Double Vision",
+      "count": 12
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 289.0,
+      "top_topic": "Demon Slayer",
+      "count": 8
     },
     {
       "genre": "sports_underdog",
@@ -89,18 +89,18 @@
       "count": 7
     },
     {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 131.2,
-      "top_topic": "Land",
-      "count": 8
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 251.2,
+      "top_topic": "Teach You a Lesson",
+      "count": 17
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 45.0,
+      "top_topic": "Sendai Website",
+      "count": 3
     },
     {
       "genre": "war_historical",
@@ -160,38 +160,14 @@
       ]
     },
     {
-      "topic": "Cinematic",
+      "topic": "Forest",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 80.0,
+      "score": 70.0,
       "sources": [
-        "Reddit-7d(r/bollywoodmemes)",
         "YT-Today",
         "YT-Week"
-      ]
-    },
-    {
-      "topic": "Gets",
-      "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
-      "format": "release_hype",
-      "score": 77.48,
-      "sources": [
-        "Collider",
-        "Reddit-7d(r/marvelmemes)",
-        "Variety"
-      ]
-    },
-    {
-      "topic": "Fighters",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 70.75,
-      "sources": [
-        "Variety",
-        "YT-Today"
       ]
     },
     {
@@ -228,6 +204,17 @@
       ]
     },
     {
+      "topic": "Cinematic",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
       "topic": "Ex-Mob",
       "genre": "crime_mafia",
       "subcategory": "crime_coldest_boss_ranking",
@@ -242,26 +229,26 @@
       "genre": "world_indian_cinema",
       "subcategory": "indian_cinema_mass_edits",
       "format": "edit_ranking",
-      "score": 65.51,
+      "score": 65.52,
       "sources": [
         "YT-Week"
       ]
     },
     {
-      "topic": "Brooks",
+      "topic": "Demon Slayer",
       "genre": "animated_cinema",
-      "subcategory": "animated_upcoming_hype",
-      "format": "release_hype",
-      "score": 50.92,
+      "subcategory": "animated_peak_edit_ranking",
+      "format": "edit_ranking",
+      "score": 64.0,
       "sources": [
-        "Reddit-7d(r/MovieDetails)",
-        "SlashFilm"
+        "THR",
+        "YT-Week"
       ]
     },
     {
-      "topic": "Extraction",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Double Vision",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
@@ -269,9 +256,19 @@
       ]
     },
     {
-      "topic": "Guard",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Independent",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Changing",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
