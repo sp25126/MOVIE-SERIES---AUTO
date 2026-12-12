@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-11T19:16:00Z",
+  "last_3day_sync_utc": "2026-12-12T17:56:14Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,79 +28,79 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1149.0,
-      "top_topic": "Ryan Gosling",
-      "count": 77
+      "total_score": 2316.8,
+      "top_topic": "Lethal Weapon",
+      "count": 116
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 698.5,
-      "top_topic": "Lines",
+      "total_score": 803.1,
+      "top_topic": "I Am the Danger",
+      "count": 19
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 687.9,
+      "top_topic": "Edgar Wright",
       "count": 31
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 613.2,
-      "top_topic": "Ex-Mob",
-      "count": 15
+      "total_score": 591.9,
+      "top_topic": "Mob Boss Rates",
+      "count": 18
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 396.1,
+      "total_score": 504.1,
       "top_topic": "Avengers: Doomsday",
-      "count": 30
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 380.0,
-      "top_topic": "Forest",
-      "count": 7
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 363.9,
-      "top_topic": "Kindergarten Comedy Fun",
-      "count": 15
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 302.6,
-      "top_topic": "Double Vision",
-      "count": 12
+      "count": 34
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 289.0,
-      "top_topic": "Demon Slayer",
-      "count": 8
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 253.0,
-      "top_topic": "Inspirational Sport Speeches",
-      "count": 7
+      "total_score": 490.7,
+      "top_topic": "Kung Fu Panda",
+      "count": 20
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 251.2,
+      "total_score": 430.5,
       "top_topic": "Teach You a Lesson",
-      "count": 17
+      "count": 27
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 233.8,
+      "top_topic": "Remember The Titans",
+      "count": 6
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 218.8,
+      "top_topic": "Changing",
+      "count": 9
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 101.4,
+      "top_topic": "Studded Fantasy Epic Officially",
+      "count": 16
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 45.0,
+      "total_score": 30.0,
       "top_topic": "Sendai Website",
-      "count": 3
+      "count": 2
     },
     {
       "genre": "war_historical",
@@ -112,11 +112,59 @@
   ],
   "live_3day_top_topics": [
     {
+      "topic": "I Am the Danger",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Am the Danger",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Breaking Bad",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Cornered",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
       "topic": "Lines",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 80.88,
+      "score": 80.89,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -128,7 +176,7 @@
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 80.88,
+      "score": 80.89,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -140,7 +188,7 @@
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 80.88,
+      "score": 80.89,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -152,7 +200,7 @@
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 80.88,
+      "score": 80.89,
       "sources": [
         "YT-Month",
         "YT-Today",
@@ -160,68 +208,16 @@
       ]
     },
     {
-      "topic": "Forest",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
+      "topic": "Lethal Weapon",
+      "genre": "action_thriller",
+      "subcategory": "thriller_plot_twist_commentary",
+      "format": "scene_commentary",
+      "score": 71.94,
       "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Ancalagon the Black",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Terror",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Morgoth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Cinematic",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Ex-Mob",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
-      "format": "edit_ranking",
-      "score": 69.0,
-      "sources": [
-        "YT-Week"
+        "Deadline",
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/ActionMovies)",
+        "THR"
       ]
     },
     {
@@ -235,43 +231,57 @@
       ]
     },
     {
-      "topic": "Demon Slayer",
-      "genre": "animated_cinema",
-      "subcategory": "animated_peak_edit_ranking",
+      "topic": "Extraction",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 64.0,
+      "score": 57.75,
       "sources": [
-        "THR",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Double Vision",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
+        "YT-Month",
         "YT-Today"
       ]
     },
     {
-      "topic": "Independent",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
+      "topic": "Guard",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 45.75,
+      "score": 57.75,
       "sources": [
+        "YT-Month",
         "YT-Today"
       ]
     },
     {
-      "topic": "Changing",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
+      "topic": "Gina",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 45.75,
+      "score": 57.75,
       "sources": [
+        "YT-Month",
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Carano",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 57.75,
+      "sources": [
+        "YT-Month",
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Shagird",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 57.75,
+      "sources": [
+        "YT-Month",
         "YT-Today"
       ]
     }
