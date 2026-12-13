@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-12T17:56:14Z",
+  "last_3day_sync_utc": "2026-12-13T17:19:17Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,135 +28,99 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2316.8,
-      "top_topic": "Lethal Weapon",
-      "count": 116
+      "total_score": 1958.0,
+      "top_topic": "Road House",
+      "count": 109
     },
     {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 803.1,
-      "top_topic": "I Am the Danger",
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 818.9,
+      "top_topic": "Ruthless",
       "count": 19
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 687.9,
-      "top_topic": "Edgar Wright",
-      "count": 31
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 591.9,
-      "top_topic": "Mob Boss Rates",
-      "count": 18
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 504.1,
-      "top_topic": "Avengers: Doomsday",
-      "count": 34
+      "total_score": 617.4,
+      "top_topic": "Lee Majors",
+      "count": 26
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 490.7,
+      "total_score": 579.7,
       "top_topic": "Kung Fu Panda",
-      "count": 20
+      "count": 24
     },
     {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 430.5,
-      "top_topic": "Teach You a Lesson",
-      "count": 27
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 233.8,
-      "top_topic": "Remember The Titans",
-      "count": 6
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 218.8,
-      "top_topic": "Changing",
-      "count": 9
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 560.8,
+      "top_topic": "Godzilla",
+      "count": 31
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 101.4,
-      "top_topic": "Studded Fantasy Epic Officially",
-      "count": 16
+      "total_score": 399.9,
+      "top_topic": "Clash",
+      "count": 11
     },
     {
-      "genre": "romance_teen_drama",
-      "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 30.0,
-      "top_topic": "Sendai Website",
-      "count": 2
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 398.6,
+      "top_topic": "Lines",
+      "count": 9
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 379.7,
+      "top_topic": "Midway",
+      "count": 9
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 341.5,
+      "top_topic": "Salman Khan",
+      "count": 17
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 257.9,
+      "top_topic": "Double Vision",
+      "count": 10
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 253.1,
+      "top_topic": "Inspirational Sport Speeches",
+      "count": 7
+    },
+    {
+      "genre": "romance_teen_drama",
+      "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 15.0,
+      "top_topic": "Sendai Website",
+      "count": 1
     }
   ],
   "live_3day_top_topics": [
     {
-      "topic": "I Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Road House",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 82.0,
+      "score": 82.75,
       "sources": [
+        "Variety",
         "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 82.0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Breaking Bad",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 82.0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Cornered",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 82.0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
+        "YT-Today"
       ]
     },
     {
@@ -208,30 +172,83 @@
       ]
     },
     {
-      "topic": "Lethal Weapon",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "format": "scene_commentary",
-      "score": 71.94,
+      "topic": "Lee Majors",
+      "genre": "comedy_sitcom",
+      "subcategory": "cast_fandom_memes",
+      "format": "release_hype",
+      "score": 75.04,
       "sources": [
-        "Deadline",
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)",
-        "THR"
+        "JoBlo",
+        "Reddit-7d(r/television)",
+        "Variety"
       ]
     },
     {
-      "topic": "Teach You a Lesson",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
+      "topic": "Midway",
+      "genre": "war_historical",
+      "subcategory": "war_epic_battle_ranking",
       "format": "edit_ranking",
-      "score": 65.52,
+      "score": 68.56,
       "sources": [
         "YT-Week"
       ]
     },
     {
-      "topic": "Extraction",
+      "topic": "Ruthless",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
+      "format": "edit_ranking",
+      "score": 68.24,
+      "sources": [
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Boss",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
+      "format": "edit_ranking",
+      "score": 66.93,
+      "sources": [
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Lethal Weapon",
+      "genre": "action_thriller",
+      "subcategory": "thriller_plot_twist_commentary",
+      "format": "scene_commentary",
+      "score": 62.06,
+      "sources": [
+        "Deadline",
+        "Reddit-30d(r/ActionMovies)",
+        "THR"
+      ]
+    },
+    {
+      "topic": "Godzilla",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 61.3,
+      "sources": [
+        "Reddit-30d(r/GODZILLA)",
+        "Reddit-7d(r/GODZILLA)"
+      ]
+    },
+    {
+      "topic": "Married",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
+      "format": "edit_ranking",
+      "score": 61.06,
+      "sources": [
+        "Reddit-7d(r/KDRAMA)",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Engine",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
@@ -242,47 +259,27 @@
       ]
     },
     {
-      "topic": "Guard",
+      "topic": "Al Leong",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 57.75,
+      "score": 53.18,
       "sources": [
-        "YT-Month",
-        "YT-Today"
+        "JoBlo",
+        "Reddit-30d(r/ActionMovies)",
+        "THR"
       ]
     },
     {
-      "topic": "Gina",
+      "topic": "Die Hard",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 57.75,
+      "score": 53.18,
       "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Carano",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 57.75,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Shagird",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 57.75,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
+        "Deadline",
+        "Reddit-30d(r/ActionMovies)",
+        "THR"
       ]
     }
   ],

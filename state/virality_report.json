@@ -1,206 +1,141 @@
 {
-  "scan_time_utc": "2026-12-12T17:56:14Z",
+  "scan_time_utc": "2026-12-13T17:19:17Z",
   "winner": {
-    "topic": "I Am the Danger",
-    "genre": "drama_prestige",
-    "subcategory": "coldest_drama_edits",
+    "topic": "Road House",
+    "genre": "action_thriller",
+    "subcategory": "action_fight_ranking",
     "recommended_format": "edit_ranking",
-    "query_suffix": "coldest edit shorts",
-    "score": 82.0,
+    "query_suffix": "fight scene edit shorts",
+    "score": 82.75,
     "horizons": {
-      "3d": 100.0,
-      "7d": 100.0,
+      "3d": 99.0,
+      "7d": 70.5,
       "30d": 60.0,
       "1y": 0.0
     },
-    "yt_views": 5598087,
-    "yt_hits": 3,
+    "yt_views": 24188964,
+    "yt_hits": 2,
     "reddit_hits": 0,
     "sources": [
+      "Variety",
       "YT-Month",
-      "YT-Today",
-      "YT-Week"
+      "YT-Today"
     ],
-    "headlines": []
+    "headlines": [
+      "‘Road House 2’ Trailer: Jake Gyllenhaal Beats Up Real UFC Fighters in Action Movie Sequel"
+    ]
   },
   "genre_leaderboard": [
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2316.8,
-      "top_topic": "Lethal Weapon",
-      "count": 116
+      "total_score": 1958.0,
+      "top_topic": "Road House",
+      "count": 109
     },
     {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 803.1,
-      "top_topic": "I Am the Danger",
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 818.9,
+      "top_topic": "Ruthless",
       "count": 19
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 687.9,
-      "top_topic": "Edgar Wright",
-      "count": 31
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 591.9,
-      "top_topic": "Mob Boss Rates",
-      "count": 18
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 504.1,
-      "top_topic": "Avengers: Doomsday",
-      "count": 34
+      "total_score": 617.4,
+      "top_topic": "Lee Majors",
+      "count": 26
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 490.7,
+      "total_score": 579.7,
       "top_topic": "Kung Fu Panda",
-      "count": 20
+      "count": 24
     },
     {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 430.5,
-      "top_topic": "Teach You a Lesson",
-      "count": 27
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 233.8,
-      "top_topic": "Remember The Titans",
-      "count": 6
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 218.8,
-      "top_topic": "Changing",
-      "count": 9
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 560.8,
+      "top_topic": "Godzilla",
+      "count": 31
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 101.4,
-      "top_topic": "Studded Fantasy Epic Officially",
-      "count": 16
+      "total_score": 399.9,
+      "top_topic": "Clash",
+      "count": 11
     },
     {
-      "genre": "romance_teen_drama",
-      "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 30.0,
-      "top_topic": "Sendai Website",
-      "count": 2
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 398.6,
+      "top_topic": "Lines",
+      "count": 9
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 379.7,
+      "top_topic": "Midway",
+      "count": 9
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 341.5,
+      "top_topic": "Salman Khan",
+      "count": 17
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 257.9,
+      "top_topic": "Double Vision",
+      "count": 10
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 253.1,
+      "top_topic": "Inspirational Sport Speeches",
+      "count": 7
+    },
+    {
+      "genre": "romance_teen_drama",
+      "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 15.0,
+      "top_topic": "Sendai Website",
+      "count": 1
     }
   ],
   "top_topics": [
     {
-      "topic": "I Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Road House",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 82.0,
+      "query_suffix": "fight scene edit shorts",
+      "score": 82.75,
       "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
+        "3d": 99.0,
+        "7d": 70.5,
         "30d": 60.0,
         "1y": 0.0
       },
-      "yt_views": 5598087,
-      "yt_hits": 3,
+      "yt_views": 24188964,
+      "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
+        "Variety",
         "YT-Month",
-        "YT-Today",
-        "YT-Week"
+        "YT-Today"
       ],
-      "headlines": []
-    },
-    {
-      "topic": "Am the Danger",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 82.0,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 60.0,
-        "1y": 0.0
-      },
-      "yt_views": 5598087,
-      "yt_hits": 3,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Breaking Bad",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 82.0,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 60.0,
-        "1y": 0.0
-      },
-      "yt_views": 5598087,
-      "yt_hits": 3,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Cornered",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 82.0,
-      "horizons": {
-        "3d": 100.0,
-        "7d": 100.0,
-        "30d": 60.0,
-        "1y": 0.0
-      },
-      "yt_views": 5598087,
-      "yt_hits": 3,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
+      "headlines": [
+        "‘Road House 2’ Trailer: Jake Gyllenhaal Beats Up Real UFC Fighters in Action Movie Sequel"
+      ]
     },
     {
       "topic": "Lines",
@@ -215,7 +150,7 @@
         "30d": 54.4,
         "1y": 0.0
       },
-      "yt_views": 1274235,
+      "yt_views": 1275769,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -238,7 +173,7 @@
         "30d": 54.4,
         "1y": 0.0
       },
-      "yt_views": 1274235,
+      "yt_views": 1275769,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -261,7 +196,7 @@
         "30d": 54.4,
         "1y": 0.0
       },
-      "yt_views": 1274235,
+      "yt_views": 1275769,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -284,7 +219,7 @@
         "30d": 54.4,
         "1y": 0.0
       },
-      "yt_views": 1274235,
+      "yt_views": 1275769,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -295,47 +230,46 @@
       "headlines": []
     },
     {
-      "topic": "Lethal Weapon",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "recommended_format": "scene_commentary",
-      "query_suffix": "best scene shorts",
-      "score": 71.94,
+      "topic": "Lee Majors",
+      "genre": "comedy_sitcom",
+      "subcategory": "cast_fandom_memes",
+      "recommended_format": "release_hype",
+      "query_suffix": "cast funny meme shorts",
+      "score": 75.04,
       "horizons": {
-        "3d": 70.2,
-        "7d": 63.8,
-        "30d": 23.5,
+        "3d": 80.3,
+        "7d": 76.4,
+        "30d": 0.0,
         "1y": 0.0
       },
       "yt_views": 0,
       "yt_hits": 0,
-      "reddit_hits": 2,
+      "reddit_hits": 1,
       "sources": [
-        "Deadline",
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)",
-        "THR"
+        "JoBlo",
+        "Reddit-7d(r/television)",
+        "Variety"
       ],
       "headlines": [
-        "Lethal Weapon 1987 (Original Movie)",
-        "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74",
-        "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74"
+        "Lee Majors, the Six Million Dollar Man, passes away at 87",
+        "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
+        "Lee Majors, Iconic Star of The Six Million Dollar Man and The Fall Guy, Dies at 87"
       ]
     },
     {
-      "topic": "Teach You a Lesson",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
+      "topic": "Midway",
+      "genre": "war_historical",
+      "subcategory": "war_epic_battle_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "mass edit shorts",
-      "score": 65.52,
+      "query_suffix": "battle scene edit shorts",
+      "score": 68.56,
       "horizons": {
-        "3d": 88.8,
+        "3d": 96.4,
         "7d": 100.0,
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 625411,
+      "yt_views": 3751897,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -344,136 +278,122 @@
       "headlines": []
     },
     {
-      "topic": "Extraction",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Ruthless",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 57.75,
+      "query_suffix": "coldest edit shorts",
+      "score": 68.24,
       "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 60.0,
+        "3d": 95.6,
+        "7d": 100.0,
+        "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 6437914,
+      "yt_views": 1553970,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
-        "YT-Month",
-        "YT-Today"
+        "YT-Week"
       ],
       "headlines": []
     },
     {
-      "topic": "Guard",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Boss",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 57.75,
+      "query_suffix": "coldest edit shorts",
+      "score": 66.93,
       "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 60.0,
+        "3d": 92.3,
+        "7d": 100.0,
+        "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 6437914,
+      "yt_views": 1285105,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
-        "YT-Month",
-        "YT-Today"
+        "YT-Week"
       ],
       "headlines": []
     },
     {
-      "topic": "Gina",
+      "topic": "Lethal Weapon",
       "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 57.75,
+      "subcategory": "thriller_plot_twist_commentary",
+      "recommended_format": "scene_commentary",
+      "query_suffix": "best scene shorts",
+      "score": 62.06,
       "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 60.0,
+        "3d": 48.0,
+        "7d": 36.0,
+        "30d": 60.3,
         "1y": 0.0
       },
-      "yt_views": 6437914,
-      "yt_hits": 2,
-      "reddit_hits": 0,
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 3,
       "sources": [
-        "YT-Month",
-        "YT-Today"
+        "Deadline",
+        "Reddit-30d(r/ActionMovies)",
+        "THR"
       ],
-      "headlines": []
+      "headlines": [
+        "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74",
+        "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74"
+      ]
     },
     {
-      "topic": "Carano",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 57.75,
+      "topic": "Godzilla",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "recommended_format": "scene_commentary",
+      "query_suffix": "scene edit shorts",
+      "score": 61.3,
       "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 60.0,
+        "3d": 62.1,
+        "7d": 77.7,
+        "30d": 65.7,
         "1y": 0.0
       },
-      "yt_views": 6437914,
-      "yt_hits": 2,
-      "reddit_hits": 0,
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 6,
       "sources": [
-        "YT-Month",
-        "YT-Today"
+        "Reddit-30d(r/GODZILLA)",
+        "Reddit-7d(r/GODZILLA)"
       ],
-      "headlines": []
+      "headlines": [
+        "Aside from Gamera and Ultraman what cross over you wanna see Godzilla with?",
+        "N scale Showa 1974 Godzilla",
+        "Is the Godzilla Earth trilogy worth watching?"
+      ]
     },
     {
-      "topic": "Shagird",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Married",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 57.75,
+      "query_suffix": "coldest edit shorts",
+      "score": 61.06,
       "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 60.0,
+        "3d": 64.4,
+        "7d": 84.4,
+        "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 5467546,
-      "yt_hits": 2,
-      "reddit_hits": 0,
+      "yt_views": 449964,
+      "yt_hits": 1,
+      "reddit_hits": 1,
       "sources": [
-        "YT-Month",
-        "YT-Today"
+        "Reddit-7d(r/KDRAMA)",
+        "YT-Week"
       ],
-      "headlines": []
-    },
-    {
-      "topic": "Patekar",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 57.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 60.0,
-        "1y": 0.0
-      },
-      "yt_views": 5467546,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ],
-      "headlines": []
+      "headlines": [
+        "Ha Jung Woo And Cha Jung Won Get Married + Share Beautiful Wedding Pictorial"
+      ]
     },
     {
       "topic": "Engine",
@@ -488,7 +408,7 @@
         "30d": 60.0,
         "1y": 0.0
       },
-      "yt_views": 4798866,
+      "yt_views": 4801572,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -498,33 +418,110 @@
       "headlines": []
     },
     {
-      "topic": "Suspense",
+      "topic": "Al Leong",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "recommended_format": "edit_ranking",
       "query_suffix": "fight scene edit shorts",
-      "score": 57.55,
+      "score": 53.18,
       "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 59.0,
+        "3d": 48.0,
+        "7d": 36.0,
+        "30d": 15.9,
         "1y": 0.0
       },
-      "yt_views": 2516466,
-      "yt_hits": 2,
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "JoBlo",
+        "Reddit-30d(r/ActionMovies)",
+        "THR"
+      ],
+      "headlines": [
+        "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
+        "Al Leong, Unforgettable Action Heavy From Die Hard, Lethal Weapon, and Big Trouble in Little China, Dead at 74"
+      ]
+    },
+    {
+      "topic": "Die Hard",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 53.18,
+      "horizons": {
+        "3d": 48.0,
+        "7d": 36.0,
+        "30d": 15.9,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "Deadline",
+        "Reddit-30d(r/ActionMovies)",
+        "THR"
+      ],
+      "headlines": [
+        "Al Leong Dies: ‘Lethal Weapon’ And ‘Die Hard’ Villain, Bill & Ted’s Twinkie-Loving Pal Was 74",
+        "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74"
+      ]
+    },
+    {
+      "topic": "Back",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 53.0,
+      "horizons": {
+        "3d": 48.8,
+        "7d": 65.0,
+        "30d": 20.0,
+        "1y": 0.0
+      },
+      "yt_views": 1039525,
+      "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
-        "YT-Month",
-        "YT-Today"
+        "IndieWire",
+        "YT-Week"
       ],
       "headlines": []
     },
     {
-      "topic": "Edgar Wright",
+      "topic": "Six Million Dollar Man",
       "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "subcategory": "cast_fandom_memes",
+      "recommended_format": "release_hype",
+      "query_suffix": "cast funny meme shorts",
+      "score": 50.04,
+      "horizons": {
+        "3d": 56.3,
+        "7d": 58.4,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 0,
+      "yt_hits": 0,
+      "reddit_hits": 1,
+      "sources": [
+        "Reddit-7d(r/television)",
+        "Variety"
+      ],
+      "headlines": [
+        "Lee Majors, the Six Million Dollar Man, passes away at 87",
+        "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87"
+      ]
+    },
+    {
+      "topic": "Clash",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
+      "query_suffix": "epic edit shorts",
       "score": 45.75,
       "horizons": {
         "3d": 75.0,
@@ -532,7 +529,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 11385289,
+      "yt_views": 42022219,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -541,11 +538,11 @@
       "headlines": []
     },
     {
-      "topic": "Visual",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Titans",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "recommended_format": "edit_ranking",
-      "query_suffix": "funny moments edit shorts",
+      "query_suffix": "epic edit shorts",
       "score": 45.75,
       "horizons": {
         "3d": 75.0,
@@ -553,7 +550,28 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 11385289,
+      "yt_views": 42022219,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Medusa",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "epic edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 42022219,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -564,24 +582,44 @@
   ],
   "top_yt_today": [
     {
+      "id": "FY00zwMZsqM",
+      "window": "today",
+      "genre_hint": "fantasy_mythology",
+      "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
+      "channel": "Movieclips",
+      "views": 42022219,
+      "duration": 198.0,
+      "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
+    },
+    {
       "id": "hs3paMLb9Qg",
       "window": "today",
       "genre_hint": "horror_mystery",
       "title": "Ignore It - Short Horror Film ( Award Winning )",
       "channel": "Grimoire Horror",
-      "views": 13967604,
+      "views": 13982808,
       "duration": 394.0,
       "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
     },
     {
-      "id": "3FOzD4Sfgag",
+      "id": "TdtTf-A-GFY",
       "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "Edgar Wright - How to Do Visual Comedy",
-      "channel": "Every Frame a Painting",
-      "views": 11385289,
-      "duration": 480.0,
-      "url": "https://www.youtube.com/watch?v=3FOzD4Sfgag"
+      "genre_hint": "action_thriller",
+      "title": "Road House 2 – Official Teaser | Prime Video",
+      "channel": "Prime Video and IMDb",
+      "views": 12094482,
+      "duration": 99.0,
+      "url": "https://www.youtube.com/watch?v=TdtTf-A-GFY"
+    },
+    {
+      "id": "OFYDiMe8wSo",
+      "window": "today",
+      "genre_hint": "horror_mystery",
+      "title": "\"Double Vision\" | Independent Horror Short Film",
+      "channel": "Isabelle Kiser",
+      "views": 10335642,
+      "duration": 303.0,
+      "url": "https://www.youtube.com/watch?v=OFYDiMe8wSo"
     },
     {
       "id": "EkwdYSn3Uws",
@@ -589,19 +627,9 @@
       "genre_hint": "horror_mystery",
       "title": "Elf recut as a Thriller - Trailer Mix",
       "channel": "CineFix",
-      "views": 9536560,
+      "views": 9537092,
       "duration": 135.0,
       "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
-    },
-    {
-      "id": "SdS15vKWsHo",
-      "window": "today",
-      "genre_hint": "horror_mystery",
-      "title": "The Changing Room - Short Horror Film",
-      "channel": "Grimoire Horror",
-      "views": 5764433,
-      "duration": 266.0,
-      "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
     },
     {
       "id": "hIbcd_Fncvw",
@@ -609,19 +637,9 @@
       "genre_hint": "comedy_sitcom",
       "title": "the office try not to laugh challenge | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 5697617,
+      "views": 5698085,
       "duration": 501.0,
       "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
-    },
-    {
-      "id": "RUF0W3Nk_xE",
-      "window": "today",
-      "genre_hint": "comedy_sitcom",
-      "title": "🎤 Mike's Kindergarten Comedy Fun! | Monsters, Inc. | Disney Kids",
-      "channel": "Disney Kids",
-      "views": 3955430,
-      "duration": 89.0,
-      "url": "https://www.youtube.com/watch?v=RUF0W3Nk_xE"
     },
     {
       "id": "L7wCy1IOwOw",
@@ -629,7 +647,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 3424968,
+      "views": 3427702,
       "duration": 588.0,
       "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
     },
@@ -639,19 +657,9 @@
       "genre_hint": "action_thriller",
       "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
       "channel": "Rotten Tomatoes Coming Soon",
-      "views": 3218957,
+      "views": 3219658,
       "duration": 38.0,
       "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
-    },
-    {
-      "id": "czG9Xh5tGa0",
-      "window": "today",
-      "genre_hint": "action_thriller",
-      "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
-      "channel": "Bollywood Climax",
-      "views": 2733773,
-      "duration": 1036.0,
-      "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
     },
     {
       "id": "e6t7MlE7hj0",
@@ -659,31 +667,51 @@
       "genre_hint": "action_thriller",
       "title": "Rally | An Unreal Engine Action Thriller Short Film",
       "channel": "Santiago Menghini",
-      "views": 2399433,
+      "views": 2400786,
       "duration": 597.0,
       "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
+    },
+    {
+      "id": "sY5dFGjGkSk",
+      "window": "today",
+      "genre_hint": "fantasy_mythology",
+      "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
+      "channel": "Tales Reforged",
+      "views": 1762992,
+      "duration": 192.0,
+      "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
     }
   ],
   "top_yt_week": [
     {
-      "id": "nCqDdsZY7RA",
+      "id": "nTbA7qrEsP0",
       "window": "week",
-      "genre_hint": "action_thriller",
-      "title": "Battleship | The Final Battle in 4K HDR",
-      "channel": "Universal Pictures",
-      "views": 111602603,
-      "duration": 620.0,
-      "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
+      "genre_hint": "animated_cinema",
+      "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
+      "channel": "Ash Edits",
+      "views": 28658758,
+      "duration": 13.0,
+      "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
     },
     {
-      "id": "_HZbkdEggHI",
+      "id": "73NUY_J7DoY",
       "window": "week",
-      "genre_hint": "crime_mafia",
-      "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
-      "channel": "Insider",
-      "views": 16273193,
-      "duration": 503.0,
-      "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
+      "genre_hint": "war_historical",
+      "title": "The Art Of War (Final Battle) | Battleship | All Action",
+      "channel": "All Action",
+      "views": 27281245,
+      "duration": 309.0,
+      "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
+    },
+    {
+      "id": "E8ceh5Nx8YA",
+      "window": "week",
+      "genre_hint": "war_historical",
+      "title": "The Last Stand",
+      "channel": "Nelli",
+      "views": 12513336,
+      "duration": 86.0,
+      "url": "https://www.youtube.com/watch?v=E8ceh5Nx8YA"
     },
     {
       "id": "7fmW9faGDDI",
@@ -691,19 +719,9 @@
       "genre_hint": "animated_cinema",
       "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
       "channel": "Jemartob",
-      "views": 5580692,
+      "views": 5581745,
       "duration": 21.0,
       "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
-    },
-    {
-      "id": "zFW_w-46npE",
-      "window": "week",
-      "genre_hint": "action_thriller",
-      "title": "All the Best FIGHTS from Gladiator 2 🌀 4K",
-      "channel": "Boxoffice Movie Scenes",
-      "views": 5122951,
-      "duration": 602.0,
-      "url": "https://www.youtube.com/watch?v=zFW_w-46npE"
     },
     {
       "id": "k_CxMefC7mA",
@@ -711,7 +729,7 @@
       "genre_hint": "animated_cinema",
       "title": "D E M O N S - [Demon Slayer 4k edit]",
       "channel": "eclips",
-      "views": 4546019,
+      "views": 4546619,
       "duration": 45.0,
       "url": "https://www.youtube.com/watch?v=k_CxMefC7mA"
     },
@@ -721,7 +739,7 @@
       "genre_hint": "world_indian_cinema",
       "title": "That's my girl | Multifemale",
       "channel": "Sofia 소피아",
-      "views": 4403191,
+      "views": 4407693,
       "duration": 205.0,
       "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
     },
@@ -731,9 +749,19 @@
       "genre_hint": "world_indian_cinema",
       "title": "GOD IS A WOMAN | INDIAN MULTIFEMALE EDIT",
       "channel": "Btsly Edits",
-      "views": 3982545,
+      "views": 3983129,
       "duration": 165.0,
       "url": "https://www.youtube.com/watch?v=mb6q7GslMYo"
+    },
+    {
+      "id": "bbvyCahSm9g",
+      "window": "week",
+      "genre_hint": "war_historical",
+      "title": "The Contractor (2022) - Best Combat Scenes",
+      "channel": "Boris Nech",
+      "views": 3509482,
+      "duration": 427.0,
+      "url": "https://www.youtube.com/watch?v=bbvyCahSm9g"
     },
     {
       "id": "gt61WFQ-Uu0",
@@ -741,41 +769,31 @@
       "genre_hint": "animated_cinema",
       "title": "[4K] One Piece「AMV/Edit」(Royalty)",
       "channel": "Jemartob",
-      "views": 3483041,
+      "views": 3484917,
       "duration": 97.0,
       "url": "https://www.youtube.com/watch?v=gt61WFQ-Uu0"
     },
     {
-      "id": "mOwGBeS5QzM",
+      "id": "R7pX4yqihGc",
       "window": "week",
-      "genre_hint": "action_thriller",
-      "title": "Top Gun Maverick | Goosebumps - Travis Scott | 4K 120fps",
-      "channel": "Andrew Gibson YT",
-      "views": 3299784,
-      "duration": 77.0,
-      "url": "https://www.youtube.com/watch?v=mOwGBeS5QzM"
-    },
-    {
-      "id": "bbkfFxQ1Jto",
-      "window": "week",
-      "genre_hint": "sports_underdog",
-      "title": "THE COMEBACK IS PERSONAL.",
-      "channel": "Be Invictus",
-      "views": 2788177,
-      "duration": 1932.0,
-      "url": "https://www.youtube.com/watch?v=bbkfFxQ1Jto"
+      "genre_hint": "war_historical",
+      "title": "Midway (2019) - Destroying the Akagi Scene (7/10) | Movieclips",
+      "channel": "Movieclips",
+      "views": 3191865,
+      "duration": 172.0,
+      "url": "https://www.youtube.com/watch?v=R7pX4yqihGc"
     }
   ],
   "top_yt_month": [
     {
-      "id": "Gm7fYVXxu5o",
+      "id": "TdtTf-A-GFY",
       "window": "month",
       "genre_hint": "action_thriller",
-      "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
-      "channel": "Rotten Tomatoes Coming Soon",
-      "views": 3218957,
-      "duration": 38.0,
-      "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
+      "title": "Road House 2 – Official Teaser | Prime Video",
+      "channel": "Prime Video and IMDb",
+      "views": 12094482,
+      "duration": 99.0,
+      "url": "https://www.youtube.com/watch?v=TdtTf-A-GFY"
     },
     {
       "id": "czG9Xh5tGa0",
@@ -783,9 +801,19 @@
       "genre_hint": "action_thriller",
       "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
       "channel": "Bollywood Climax",
-      "views": 2733773,
+      "views": 2737727,
       "duration": 1036.0,
       "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
+    },
+    {
+      "id": "RmGd3UnxqlM",
+      "window": "month",
+      "genre_hint": "action_thriller",
+      "title": "\"Never Underestimate Me!\" | Retta Thala Action Thriller Climax Scene | Latest South Movie",
+      "channel": "South Hits",
+      "views": 2589121,
+      "duration": 1032.0,
+      "url": "https://www.youtube.com/watch?v=RmGd3UnxqlM"
     },
     {
       "id": "e6t7MlE7hj0",
@@ -793,19 +821,9 @@
       "genre_hint": "action_thriller",
       "title": "Rally | An Unreal Engine Action Thriller Short Film",
       "channel": "Santiago Menghini",
-      "views": 2399433,
+      "views": 2400786,
       "duration": 597.0,
       "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
-    },
-    {
-      "id": "zAjJYkUnTEs",
-      "window": "month",
-      "genre_hint": "drama_prestige",
-      "title": "\"I Am the Danger\" | Cornered | Breaking Bad",
-      "channel": "Breaking Bad & Beyond",
-      "views": 1866029,
-      "duration": 132.0,
-      "url": "https://www.youtube.com/watch?v=zAjJYkUnTEs"
     },
     {
       "id": "FpD9YReYJZQ",
@@ -813,19 +831,9 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1671314,
+      "views": 1689584,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
-    },
-    {
-      "id": "VOJsld2_oeI",
-      "window": "month",
-      "genre_hint": "action_thriller",
-      "title": "JUMPER -  Suspense Thriller Short Film",
-      "channel": "Isaac Carlton",
-      "views": 1258233,
-      "duration": 218.0,
-      "url": "https://www.youtube.com/watch?v=VOJsld2_oeI"
     },
     {
       "id": "x3Nu_6ecS90",
@@ -833,7 +841,7 @@
       "genre_hint": "superhero_scifi",
       "title": "watch this before doomsday..",
       "channel": "Nixx",
-      "views": 467548,
+      "views": 509304,
       "duration": 278.0,
       "url": "https://www.youtube.com/watch?v=x3Nu_6ecS90"
     },
@@ -843,7 +851,7 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
       "channel": "FX Networks",
-      "views": 424745,
+      "views": 425259,
       "duration": 239.0,
       "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
     },
@@ -853,7 +861,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "😎 Jethalal & Babita Ji Funny Moments 😂 | TMKOC Best Comedy Scenes | Taarak Mehta Ka Ooltah Chashmahm",
       "channel": "Star  upsc 01",
-      "views": 155017,
+      "views": 157023,
       "duration": 358.0,
       "url": "https://www.youtube.com/watch?v=JAVJH-udpc0"
     },
@@ -863,101 +871,111 @@
       "genre_hint": "comedy_sitcom",
       "title": "Jethalal Comedy Scenes 🤣 | TMKOC All Funny Moments | Taarak Mehta Ka Ooltah Chashmah #jethalalcomedy",
       "channel": "Star  upsc 01",
-      "views": 70622,
+      "views": 71259,
       "duration": 223.0,
       "url": "https://www.youtube.com/watch?v=uKWVdh4bOfk"
+    },
+    {
+      "id": "8VWIuMM71TQ",
+      "window": "month",
+      "genre_hint": "action_thriller",
+      "title": "BLEEDERS | Dystopian Sci-Fi Short Film",
+      "channel": "ByMosX",
+      "views": 26791,
+      "duration": 517.0,
+      "url": "https://www.youtube.com/watch?v=8VWIuMM71TQ"
     }
   ],
   "top_reddit_week": [
     {
       "sub": "MovieDetails",
       "title": "In Me, Myself & Irene (2000) never noticed the watermelon with a hole in it, inside Charley's hotel room!",
-      "score": 956,
-      "comments": 38,
-      "engagement": 1070,
+      "score": 2594,
+      "comments": 48,
+      "engagement": 2738,
       "days": 7,
       "url": "https://www.reddit.com/r/MovieDetails/comments/1yivk3w/in_me_myself_irene_2000_never_noticed_the/"
     },
     {
-      "sub": "bollywoodmemes",
-      "title": "Obsession Movie In Real life 💀",
-      "score": 634,
-      "comments": 73,
-      "engagement": 853,
+      "sub": "MovieDetails",
+      "title": "Fuller is a genius (Home Alone 2 - 1992)",
+      "score": 971,
+      "comments": 62,
+      "engagement": 1157,
       "days": 7,
-      "url": "https://www.reddit.com/r/bollywoodmemes/comments/1yiyb0b/obsession_movie_in_real_life/"
-    },
-    {
-      "sub": "ActionMovies",
-      "title": "Monica Bellucci in “The Matrix Revolutions” (2003)",
-      "score": 695,
-      "comments": 31,
-      "engagement": 788,
-      "days": 7,
-      "url": "https://www.reddit.com/r/ActionMovies/comments/1yij2oq/monica_bellucci_in_the_matrix_revolutions_2003/"
-    },
-    {
-      "sub": "bollywoodmemes",
-      "title": "Alia Bhatt will give a good performance on this",
-      "score": 623,
-      "comments": 22,
-      "engagement": 689,
-      "days": 7,
-      "url": "https://www.reddit.com/r/bollywoodmemes/comments/1yifqnv/alia_bhatt_will_give_a_good_performance_on_this/"
+      "url": "https://www.reddit.com/r/MovieDetails/comments/1yje1rr/fuller_is_a_genius_home_alone_2_1992/"
     },
     {
       "sub": "television",
-      "title": "Which show are you most excited about for the new season next year?",
-      "score": 51,
-      "comments": 146,
-      "engagement": 489,
+      "title": "Lee Majors, the Six Million Dollar Man, passes away at 87",
+      "score": 361,
+      "comments": 46,
+      "engagement": 499,
       "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1yj256v/which_show_are_you_most_excited_about_for_the_new/"
+      "url": "https://www.reddit.com/r/television/comments/1yju1aq/lee_majors_the_six_million_dollar_man_passes_away/"
     },
     {
-      "sub": "DC_Cinematic",
-      "title": "It is 2018. James Gunn is fired, only to be allowed to finish his trilogy of superhero movies regardless. It is 2026. James Gunn is fired, only to be allowed to finish his trilogy of superhero movies regardless.",
-      "score": 224,
+      "sub": "Monsterverse",
+      "title": "Who would win?",
+      "score": 139,
+      "comments": 87,
+      "engagement": 400,
+      "days": 7,
+      "url": "https://www.reddit.com/r/Monsterverse/comments/1yjvlln/who_would_win/"
+    },
+    {
+      "sub": "horror",
+      "title": "Will we ever see hype around found footage agin?",
+      "score": 32,
+      "comments": 60,
+      "engagement": 212,
+      "days": 7,
+      "url": "https://www.reddit.com/r/horror/comments/1yjsp9e/will_we_ever_see_hype_around_found_footage_agin/"
+    },
+    {
+      "sub": "Monsterverse",
+      "title": "What do you guys think about a \"leaked\" picture of galactic godzilla?",
+      "score": 48,
+      "comments": 52,
+      "engagement": 204,
+      "days": 7,
+      "url": "https://www.reddit.com/r/Monsterverse/comments/1yjwif1/what_do_you_guys_think_about_a_leaked_picture_of/"
+    },
+    {
+      "sub": "television",
+      "title": "TV Show Question of The Day. What is Your Favourite Comedy TV Show?",
+      "score": 0,
+      "comments": 51,
+      "engagement": 153,
+      "days": 7,
+      "url": "https://www.reddit.com/r/television/comments/1yjvtus/tv_show_question_of_the_day_what_is_your/"
+    },
+    {
+      "sub": "MovieDetails",
+      "title": "In The Sopranos (1999-2007) Finale “Made in America.” Two Random Red Lights Appear on Tony Soprano, showing where he most likely got shot.",
+      "score": 0,
+      "comments": 48,
+      "engagement": 144,
+      "days": 7,
+      "url": "https://www.reddit.com/r/MovieDetails/comments/1yiuic8/in_the_sopranos_19992007_finale_made_in_america/"
+    },
+    {
+      "sub": "horror",
+      "title": "Can anyone recommend a horror movie with a crappy IMDB rating (<6), most likely due to poor acting or low production budget, that still effectively frightens you, and who's story/fear factor alone deserves a higher rating?",
+      "score": 10,
+      "comments": 38,
+      "engagement": 124,
+      "days": 7,
+      "url": "https://www.reddit.com/r/horror/comments/1yju5ls/can_anyone_recommend_a_horror_movie_with_a_crappy/"
+    },
+    {
+      "sub": "Monsterverse",
+      "title": "Honestly, The start of the trailer felt like we were returning to the tone of the original 2 films, then the end made it feel like its yet another TNE...",
+      "score": 0,
       "comments": 40,
-      "engagement": 344,
+      "engagement": 120,
       "days": 7,
-      "url": "https://www.reddit.com/r/DC_Cinematic/comments/1yj26lb/it_is_2018_james_gunn_is_fired_only_to_be_allowed/"
-    },
-    {
-      "sub": "DC_Cinematic",
-      "title": "Clayface FEELS like it should've been in the Reevesverse",
-      "score": 120,
-      "comments": 43,
-      "engagement": 249,
-      "days": 7,
-      "url": "https://www.reddit.com/r/DC_Cinematic/comments/1yj4pij/clayface_feels_like_it_shouldve_been_in_the/"
-    },
-    {
-      "sub": "television",
-      "title": "It'll be a damn shame if Scrubs doesn't get renewed",
-      "score": 152,
-      "comments": 31,
-      "engagement": 245,
-      "days": 7,
-      "url": "https://www.reddit.com/r/television/comments/1yiwzza/itll_be_a_damn_shame_if_scrubs_doesnt_get_renewed/"
-    },
-    {
-      "sub": "TrueFilm",
-      "title": "My favorite shot of Wolf of Wallstreet is when the FBI agent is on the subway just looking around. I always have a mixed reaction and I’m curious how others feel.",
-      "score": 71,
-      "comments": 37,
-      "engagement": 182,
-      "days": 7,
-      "url": "https://www.reddit.com/r/TrueFilm/comments/1yikhta/my_favorite_shot_of_wolf_of_wallstreet_is_when/"
-    },
-    {
-      "sub": "bollywoodmemes",
-      "title": "World’s One and Only Celebrity To Lose an iPhone 17 Pro Max and get Upgraded with 18 Pro Max !!",
-      "score": 145,
-      "comments": 9,
-      "engagement": 172,
-      "days": 7,
-      "url": "https://www.reddit.com/r/bollywoodmemes/comments/1yikjcx/worlds_one_and_only_celebrity_to_lose_an_iphone/"
+      "url": "https://www.reddit.com/r/Monsterverse/comments/1yjwk1g/honestly_the_start_of_the_trailer_felt_like_we/"
     }
   ]
 }
