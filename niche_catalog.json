@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-13T17:19:17Z",
+  "last_3day_sync_utc": "2026-12-14T18:55:06Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,101 +28,89 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1958.0,
-      "top_topic": "Road House",
-      "count": 109
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 818.9,
-      "top_topic": "Ruthless",
-      "count": 19
+      "total_score": 1324.3,
+      "top_topic": "Shraddha Kapoor",
+      "count": 85
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 617.4,
-      "top_topic": "Lee Majors",
-      "count": 26
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 579.7,
-      "top_topic": "Kung Fu Panda",
-      "count": 24
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 560.8,
-      "top_topic": "Godzilla",
-      "count": 31
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 399.9,
-      "top_topic": "Clash",
-      "count": 11
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 398.6,
-      "top_topic": "Lines",
-      "count": 9
-    },
-    {
-      "genre": "war_historical",
-      "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 379.7,
-      "top_topic": "Midway",
-      "count": 9
+      "total_score": 579.6,
+      "top_topic": "Kindergarten Comedy Fun",
+      "count": 21
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 341.5,
+      "total_score": 517.2,
       "top_topic": "Salman Khan",
-      "count": 17
+      "count": 21
     },
     {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 257.9,
-      "top_topic": "Double Vision",
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 502.3,
+      "top_topic": "Mob Boss Rates",
+      "count": 16
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 470.9,
+      "top_topic": "Clash",
+      "count": 15
+    },
+    {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 413.6,
+      "top_topic": "Lines",
       "count": 10
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 253.1,
-      "top_topic": "Inspirational Sport Speeches",
+      "total_score": 352.1,
+      "top_topic": "Anger",
+      "count": 12
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 317.6,
+      "top_topic": "Kung Fu Panda",
+      "count": 11
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 289.5,
+      "top_topic": "Double Vision",
+      "count": 10
+    },
+    {
+      "genre": "war_historical",
+      "label": "War Epics, Battles & Historical Biopics",
+      "total_score": 253.4,
+      "top_topic": "Battleship",
       "count": 7
+    },
+    {
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 190.9,
+      "top_topic": "Spaceballs 2: The New One",
+      "count": 23
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 15.0,
+      "total_score": 30.0,
       "top_topic": "Sendai Website",
-      "count": 1
+      "count": 2
     }
   ],
   "live_3day_top_topics": [
-    {
-      "topic": "Road House",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 82.75,
-      "sources": [
-        "Variety",
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
     {
       "topic": "Lines",
       "genre": "drama_prestige",
@@ -172,114 +160,116 @@
       ]
     },
     {
-      "topic": "Lee Majors",
-      "genre": "comedy_sitcom",
-      "subcategory": "cast_fandom_memes",
-      "format": "release_hype",
-      "score": 75.04,
-      "sources": [
-        "JoBlo",
-        "Reddit-7d(r/television)",
-        "Variety"
-      ]
-    },
-    {
-      "topic": "Midway",
+      "topic": "Battleship",
       "genre": "war_historical",
       "subcategory": "war_epic_battle_ranking",
       "format": "edit_ranking",
-      "score": 68.56,
+      "score": 69.0,
       "sources": [
         "YT-Week"
       ]
     },
     {
-      "topic": "Ruthless",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
+      "topic": "Salman Khan",
+      "genre": "world_indian_cinema",
+      "subcategory": "global_cinema_hype",
+      "format": "release_hype",
+      "score": 68.31,
+      "sources": [
+        "Hindustan Times",
+        "Reddit-7d(r/bollywood)",
+        "The Times of India"
+      ]
+    },
+    {
+      "topic": "Teach You a Lesson",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
       "format": "edit_ranking",
-      "score": 68.24,
+      "score": 65.54,
       "sources": [
         "YT-Week"
       ]
     },
     {
-      "topic": "Boss",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
+      "topic": "Episodes",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
       "format": "edit_ranking",
-      "score": 66.93,
+      "score": 45.89,
       "sources": [
-        "YT-Week"
+        "Reddit-30d(r/KDRAMA)",
+        "Reddit-7d(r/KDRAMA)"
       ]
     },
     {
-      "topic": "Lethal Weapon",
-      "genre": "action_thriller",
-      "subcategory": "thriller_plot_twist_commentary",
-      "format": "scene_commentary",
-      "score": 62.06,
-      "sources": [
-        "Deadline",
-        "Reddit-30d(r/ActionMovies)",
-        "THR"
-      ]
-    },
-    {
-      "topic": "Godzilla",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 61.3,
-      "sources": [
-        "Reddit-30d(r/GODZILLA)",
-        "Reddit-7d(r/GODZILLA)"
-      ]
-    },
-    {
-      "topic": "Married",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
+      "topic": "Clash",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 61.06,
+      "score": 45.75,
       "sources": [
-        "Reddit-7d(r/KDRAMA)",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Engine",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 57.75,
-      "sources": [
-        "YT-Month",
         "YT-Today"
       ]
     },
     {
-      "topic": "Al Leong",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Titans",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 53.18,
+      "score": 45.75,
       "sources": [
-        "JoBlo",
-        "Reddit-30d(r/ActionMovies)",
-        "THR"
+        "YT-Today"
       ]
     },
     {
-      "topic": "Die Hard",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Medusa",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 53.18,
+      "score": 45.75,
       "sources": [
-        "Deadline",
-        "Reddit-30d(r/ActionMovies)",
-        "THR"
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Lair",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Double Vision",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Independent",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Changing",
+      "genre": "horror_mystery",
+      "subcategory": "horror_scariest_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
       ]
     }
   ],
