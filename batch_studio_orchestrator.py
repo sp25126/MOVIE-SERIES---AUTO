@@ -166,18 +166,41 @@ def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
     out_path = cat_dir / f"{vid}.mp4"
 
     if not out_path.exists() or out_path.stat().st_size < 500_000:
-        cmd = [
-            "yt-dlp",
-            *_get_yt_cookies_args(),
-            "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best",
-            "--merge-output-format", "mp4",
-            "-o", str(out_path),
-            f"https://www.youtube.com/watch?v={vid}"
+        url = f"https://www.youtube.com/watch?v={vid}"
+        cookies_args = _get_yt_cookies_args()
+        strategies = [
+            ["yt-dlp", *cookies_args, "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best", "--merge-output-format", "mp4", "-o", str(out_path), url],
+            ["yt-dlp", *cookies_args, "--extractor-args", "youtube:player_client=tv,android_vr,web_embedded", "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best", "--merge-output-format", "mp4", "-o", str(out_path), url],
         ]
-        try:
-            subprocess.run(cmd, check=True, timeout=90)
-        except Exception as e:
-            logger.warning(f"Failed to download {vid}: {e}")
+        downloaded = False
+        last_err = ""
+        for cmd in strategies:
+            try:
+                proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)
+                if proc.returncode == 0 and out_path.exists() and out_path.stat().st_size >= 500_000:
+                    downloaded = True
+                    break
+                err_lines = [l for l in (proc.stderr or "").splitlines() if "ERROR:" in l]
+                if err_lines:
+                    last_err = err_lines[-1]
+            except Exception as e:
+                last_err = str(e)
+
+        # Fallback to pytubefix (bypasses yt-dlp bot-checks on Colab when PO-token / Android client works)
+        if not downloaded:
+            try:
+                from pytubefix import YouTube
+                yt = YouTube(url, client="WEB")
+                stream = yt.streams.filter(progressive=True, file_extension="mp4").order_by("resolution").desc().first()
+                if stream:
+                    stream.download(output_path=str(cat_dir), filename=f"{vid}.mp4")
+                    if out_path.exists() and out_path.stat().st_size >= 500_000:
+                        downloaded = True
+            except Exception as pe:
+                last_err = f"{last_err} | pytubefix: {pe}"
+
+        if not downloaded:
+            logger.warning(f"Failed to download {vid}: {last_err[:180]}")
             return None
 
     # Vision QA: Check dimensions, fps, duration, and white pixel density

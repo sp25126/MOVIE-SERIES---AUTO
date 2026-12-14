@@ -70,13 +70,27 @@ if os.path.exists("/content") or os.path.exists("/kaggle"):
         subprocess.run(["git", "-C", str(repo_dir), "reset", "-q", "--hard", "origin/main"], check=False)
     os.chdir(str(repo_dir))
 
-# 1c. System packages
+# 1c. System packages + cloudflared
 if not shutil.which("ffmpeg") or not shutil.which("node"):
     print("   Installing ffmpeg, fonts & system tools...")
     subprocess.run("apt-get update -qq && apt-get install -y -qq ffmpeg nodejs fonts-dejavu-core fonts-liberation >/dev/null 2>&1", shell=True)
+if not shutil.which("cloudflared") and os.path.exists("/content"):
+    subprocess.run("curl -sL https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -o /usr/local/bin/cloudflared && chmod +x /usr/local/bin/cloudflared", shell=True)
 
-# 1d. Python packages
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--upgrade", "yt-dlp", "opencv-python-headless", "pillow", "librosa", "soundfile", "pyyaml", "google-api-python-client", "google-auth-oauthlib"], check=False)
+# 1d. Python packages + bgutil PO-Token provider
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--upgrade", "yt-dlp", "pytubefix", "bgutil-ytdlp-pot-provider", "opencv-python-headless", "pillow", "librosa", "soundfile", "pyyaml", "google-api-python-client", "google-auth-oauthlib"], check=False)
+
+# 1d-2. Start bgutil PO-Token server on 127.0.0.1:4416 (prevents YouTube bot-blocks on Colab)
+if os.path.exists("/content") and shutil.which("node"):
+    pot_dir = pathlib.Path("/content/bgutil-ytdlp-pot-provider")
+    if not pot_dir.exists():
+        subprocess.run(["git", "clone", "-q", "--single-branch", "--branch", "1.2.2", "https://github.com/Brainicism/bgutil-ytdlp-pot-provider.git", str(pot_dir)], check=False)
+        if (pot_dir / "server").exists():
+            subprocess.run("cd /content/bgutil-ytdlp-pot-provider/server && npm ci --silent && npx tsc", shell=True, check=False)
+    pot_entry = pot_dir / "server" / "build" / "main.js"
+    if pot_entry.exists():
+        subprocess.Popen(["node", str(pot_entry)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        print("   🔑 PO-Token server started on 127.0.0.1:4416")
 
 # 1e. Configure NVENC encoder
 res_enc = subprocess.run(["ffmpeg", "-hide_banner", "-encoders"], capture_output=True, text=True)
@@ -166,6 +180,12 @@ if MOUNT_GOOGLE_DRIVE and os.path.exists("/content"):
             pathlib.Path("config").mkdir(parents=True, exist_ok=True)
             shutil.copy(drive_cookies, "config/cookies.txt")
             print(f"   🍪 Synced YouTube cookies.txt from Google Drive ({drive_cookies.stat().st_size} bytes)")
+        for _cred_name in ("youtube_token.json", "client_secret.json"):
+            _dc = drive_studio / "config" / _cred_name
+            if _dc.exists() and not pathlib.Path("config", _cred_name).exists():
+                pathlib.Path("config").mkdir(parents=True, exist_ok=True)
+                shutil.copy(_dc, pathlib.Path("config", _cred_name))
+                print(f"   🔑 Synced {_cred_name} from Google Drive")
     except Exception as e:
         print(f"   ⚠️  Drive mount skipped ({e}). Using local session storage.")
 
