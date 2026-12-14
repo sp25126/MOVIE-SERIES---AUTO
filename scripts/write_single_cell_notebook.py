@@ -80,7 +80,7 @@ if not shutil.which("cloudflared") and os.path.exists("/content"):
 # 1d. Python packages + bgutil PO-Token provider
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--upgrade", "yt-dlp", "pytubefix", "bgutil-ytdlp-pot-provider", "opencv-python-headless", "pillow", "librosa", "soundfile", "pyyaml", "google-api-python-client", "google-auth-oauthlib"], check=False)
 
-# 1d-2. Start bgutil PO-Token server on 127.0.0.1:4416 (prevents YouTube bot-blocks on Colab)
+# 1d-2. Start bgutil PO-Token server & Ollama Dual-LLM on Colab
 if os.path.exists("/content") and shutil.which("node"):
     pot_dir = pathlib.Path("/content/bgutil-ytdlp-pot-provider")
     if not pot_dir.exists():
@@ -91,6 +91,18 @@ if os.path.exists("/content") and shutil.which("node"):
     if pot_entry.exists():
         subprocess.Popen(["node", str(pot_entry)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         print("   🔑 PO-Token server started on 127.0.0.1:4416")
+
+if os.path.exists("/content") and DUAL_MODEL_HARVESTER and gpu_ok:
+    _ol = shutil.which("ollama")
+    if not _ol:
+        subprocess.run("apt-get install -y -qq zstd pciutils >/dev/null 2>&1; curl -fsSL https://ollama.com/install.sh | sh >/dev/null 2>&1", shell=True, check=False)
+        _ol = shutil.which("ollama") or ("/usr/local/bin/ollama" if os.path.exists("/usr/local/bin/ollama") else None)
+    if _ol:
+        subprocess.Popen([_ol, "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        time.sleep(2)
+        subprocess.run([_ol, "pull", "qwen2.5vl:7b"], check=False)
+        subprocess.run([_ol, "pull", "minicpm-v:8b"], check=False)
+        print("   🧠 Dual-LLM Vision Models Ready (qwen2.5vl:7b + minicpm-v:8b)")
 
 # 1e. Configure NVENC encoder
 res_enc = subprocess.run(["ffmpeg", "-hide_banner", "-encoders"], capture_output=True, text=True)

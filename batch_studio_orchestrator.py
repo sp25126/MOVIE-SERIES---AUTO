@@ -155,42 +155,108 @@ def scout_youtube_candidates(
         except Exception as e:
             logger.warning(f"Error executing scout query '{q}': {e}")
 
+    # Source B: TikTok Public (TikWM) — zero YouTube datacenter IP bot-block on Colab!
+    try:
+        from clip_harvester import scout_tiktok_videos
+        for q in queries[:2]:
+            clean_q = q.replace("#shorts", "").strip()
+            tt_cands = scout_tiktok_videos(clean_q, count=12) or []
+            for tc in tt_cands:
+                tid = str(tc.get("id") or "")
+                if not tid or tid in seen or is_clip_used(tid, history):
+                    continue
+                dur = float(tc.get("duration") or 0)
+                views = int(tc.get("views") or tc.get("play_count") or 0)
+                title = tc.get("title") or ""
+                creator = tc.get("creator") or tc.get("author") or "TikTok Editor"
+                dl_url = tc.get("play_url") or tc.get("url") or ""
+                if not dl_url or not (min_dur <= dur <= max_dur) or views < min_views:
+                    continue
+                tl = title.lower()
+                if any(b in tl for b in banned):
+                    continue
+                if required_terms and not any(r.lower() in tl for r in required_terms):
+                    continue
+                if is_creator_recent(creator, category, history):
+                    continue
+                try:
+                    from copyright_guardian import detect_blocked_song_in_metadata
+                    if category != "song_trends" and detect_blocked_song_in_metadata({"title": title}):
+                        continue
+                except Exception:
+                    pass
+                seen.add(tid)
+                results.append({
+                    "id": tid,
+                    "title": title,
+                    "duration": dur,
+                    "views": views,
+                    "creator": creator,
+                    "url": dl_url,
+                    "platform": "tiktok"
+                })
+    except Exception as e:
+        logger.warning(f"TikTok scout note: {e}")
+
     # Sort descending by view count
     results.sort(key=lambda x: x["views"], reverse=True)
     return results
 
 
-def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
+def download_and_verify_clip(vid: str, category: str, url: Optional[str] = None, topic: str = "", title: str = "") -> Optional[dict]:
     cat_dir = INPUT_DIR / category
     cat_dir.mkdir(parents=True, exist_ok=True)
     out_path = cat_dir / f"{vid}.mp4"
 
     if not out_path.exists() or out_path.stat().st_size < 500_000:
-        url = f"https://www.youtube.com/watch?v={vid}"
-        cookies_args = _get_yt_cookies_args()
-        strategies = [
-            ["yt-dlp", *cookies_args, "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best", "--merge-output-format", "mp4", "-o", str(out_path), url],
-            ["yt-dlp", *cookies_args, "--extractor-args", "youtube:player_client=tv,android_vr,web_embedded", "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best", "--merge-output-format", "mp4", "-o", str(out_path), url],
-        ]
+        dl_url = url or f"https://www.youtube.com/watch?v={vid}"
         downloaded = False
         last_err = ""
-        for cmd in strategies:
+
+        # Direct HTTP / social download for TikTok / non-YouTube URLs
+        if "youtube.com" not in dl_url and "youtu.be" not in dl_url:
             try:
-                proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)
-                if proc.returncode == 0 and out_path.exists() and out_path.stat().st_size >= 500_000:
+                import urllib.request
+                req = urllib.request.Request(dl_url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=45) as resp, open(out_path, "wb") as f:
+                    f.write(resp.read())
+                if out_path.exists() and out_path.stat().st_size >= 500_000:
                     downloaded = True
-                    break
-                err_lines = [l for l in (proc.stderr or "").splitlines() if "ERROR:" in l]
-                if err_lines:
-                    last_err = err_lines[-1]
             except Exception as e:
-                last_err = str(e)
+                last_err = f"direct_http: {e}"
+            if not downloaded:
+                try:
+                    from universal_downloader import download_video
+                    res_p = download_video(dl_url, out_path)
+                    if res_p and pathlib.Path(res_p).exists() and pathlib.Path(res_p).stat().st_size >= 500_000:
+                        downloaded = True
+                except Exception as e:
+                    last_err = f"{last_err} | universal_dl: {e}"
+
+        # YouTube multi-strategy download
+        if not downloaded:
+            cookies_args = _get_yt_cookies_args()
+            strategies = [
+                ["yt-dlp", *cookies_args, "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best", "--merge-output-format", "mp4", "-o", str(out_path), dl_url],
+                ["yt-dlp", *cookies_args, "--extractor-args", "youtube:player_client=tv,android_vr,web_embedded", "-f", "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best", "--merge-output-format", "mp4", "-o", str(out_path), dl_url],
+            ]
+            for cmd in strategies:
+                try:
+                    proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)
+                    if proc.returncode == 0 and out_path.exists() and out_path.stat().st_size >= 500_000:
+                        downloaded = True
+                        break
+                    err_lines = [l for l in (proc.stderr or "").splitlines() if "ERROR:" in l]
+                    if err_lines:
+                        last_err = err_lines[-1]
+                except Exception as e:
+                    last_err = str(e)
 
         # Fallback to pytubefix (bypasses yt-dlp bot-checks on Colab when PO-token / Android client works)
-        if not downloaded:
+        if not downloaded and ("youtube.com" in dl_url or "youtu.be" in dl_url):
             try:
                 from pytubefix import YouTube
-                yt = YouTube(url, client="WEB")
+                yt = YouTube(dl_url, client="WEB")
                 stream = yt.streams.filter(progressive=True, file_extension="mp4").order_by("resolution").desc().first()
                 if stream:
                     stream.download(output_path=str(cat_dir), filename=f"{vid}.mp4")
@@ -233,7 +299,9 @@ def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
             logger.warning(f"Rejecting {vid}: High average white fraction ({avg_white:.1%})")
             return None
 
-        return {
+        clip_info = {
+            "id": vid,
+            "title": title or vid,
             "local_path": str(out_path),
             "width": w,
             "height": h,
@@ -241,6 +309,25 @@ def download_and_verify_clip(vid: str, category: str) -> Optional[dict]:
             "duration": dur,
             "avg_white": avg_white
         }
+
+        # Side-by-side Dual-LLM Verification (tests each downloaded clip immediately)
+        if topic and os.environ.get("DUAL_MODEL_HARVESTER", "1") in ("1", "true", "True"):
+            try:
+                from llm_director import curate_and_rank_clips
+                checked = curate_and_rank_clips(
+                    topic=topic,
+                    candidates=[clip_info],
+                    target_count=1,
+                    format_type="edit_ranking",
+                )
+                if not checked:
+                    logger.warning(f"🧠 [LLM Side-by-Side Reject] {vid} ({title[:40]}) rejected for '{topic}'")
+                    return None
+                logger.info(f"🧠 [LLM Side-by-Side Pass] {vid} verified for '{topic}'")
+            except Exception as le:
+                logger.debug(f"LLM side-by-side check note ({vid}): {le}")
+
+        return clip_info
     except Exception as e:
         logger.warning(f"Error during vision QA for {vid}: {e}")
         return None
@@ -641,7 +728,7 @@ def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 0.
         for c in candidates:
             if len(verified_clips) >= 5:
                 break
-            vinfo = download_and_verify_clip(c["id"], "cinema")
+            vinfo = download_and_verify_clip(c["id"], "cinema", url=c.get("url"), topic=cand_topic, title=c.get("title", ""))
             if vinfo:
                 vinfo["views"] = c["views"]
                 vinfo["creator"] = c["creator"]
@@ -731,7 +818,7 @@ def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float 
         for c in candidates:
             if len(verified_clips) >= 5:
                 break
-            vinfo = download_and_verify_clip(c["id"], "tv_series")
+            vinfo = download_and_verify_clip(c["id"], "tv_series", url=c.get("url"), topic=cand_topic, title=c.get("title", ""))
             if vinfo:
                 vinfo["views"] = c["views"]
                 vinfo["creator"] = c["creator"]
@@ -820,7 +907,7 @@ def produce_mentalist_short(clip_dur: float = 0.0, full_uncut: bool = True, auto
     for c in candidates:
         if len(verified_clips) >= 3:
             break
-        vinfo = download_and_verify_clip(c["id"], "mentalist")
+        vinfo = download_and_verify_clip(c["id"], "mentalist", url=c.get("url"), topic=topic, title=c.get("title", ""))
         if vinfo:
             vinfo["views"] = c["views"]
             vinfo["creator"] = c["creator"]
@@ -898,7 +985,7 @@ def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float =
         for c in candidates:
             if len(verified_clips) >= 5:
                 break
-            vinfo = download_and_verify_clip(c["id"], "song_trends")
+            vinfo = download_and_verify_clip(c["id"], "song_trends", url=c.get("url"), topic=cand_song, title=c.get("title", ""))
             if vinfo:
                 vinfo["views"] = c["views"]
                 vinfo["creator"] = c["creator"]
