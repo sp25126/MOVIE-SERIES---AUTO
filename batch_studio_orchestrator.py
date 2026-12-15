@@ -217,13 +217,26 @@ def download_and_verify_clip(vid: str, category: str, url: Optional[str] = None,
         if "youtube.com" not in dl_url and "youtu.be" not in dl_url:
             try:
                 import urllib.request
-                req = urllib.request.Request(dl_url, headers={"User-Agent": "Mozilla/5.0"})
+                req = urllib.request.Request(
+                    dl_url,
+                    headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Referer": "https://www.tikwm.com/"},
+                )
                 with urllib.request.urlopen(req, timeout=45) as resp, open(out_path, "wb") as f:
                     f.write(resp.read())
                 if out_path.exists() and out_path.stat().st_size >= 500_000:
                     downloaded = True
             except Exception as e:
                 last_err = f"direct_http: {e}"
+            if not downloaded:
+                try:
+                    proc = subprocess.run(
+                        ["yt-dlp", "-o", str(out_path), dl_url],
+                        capture_output=True, text=True, timeout=60,
+                    )
+                    if proc.returncode == 0 and out_path.exists() and out_path.stat().st_size >= 500_000:
+                        downloaded = True
+                except Exception as e:
+                    last_err = f"{last_err} | ytdlp_social: {e}"
             if not downloaded:
                 try:
                     from universal_downloader import download_video
@@ -313,19 +326,21 @@ def download_and_verify_clip(vid: str, category: str, url: Optional[str] = None,
         # Side-by-side Dual-LLM Verification (tests each downloaded clip immediately)
         if topic and os.environ.get("DUAL_MODEL_HARVESTER", "1") in ("1", "true", "True"):
             try:
+                import shutil
                 from llm_director import curate_and_rank_clips
                 checked = curate_and_rank_clips(
-                    topic=topic,
                     candidates=[clip_info],
+                    topic=topic,
                     target_count=1,
-                    format_type="edit_ranking",
+                    use_local_model=bool(shutil.which("ollama")),
+                    api_key=os.environ.get("GEMINI_API_KEY"),
                 )
                 if not checked:
                     logger.warning(f"🧠 [LLM Side-by-Side Reject] {vid} ({title[:40]}) rejected for '{topic}'")
                     return None
                 logger.info(f"🧠 [LLM Side-by-Side Pass] {vid} verified for '{topic}'")
             except Exception as le:
-                logger.debug(f"LLM side-by-side check note ({vid}): {le}")
+                logger.warning(f"LLM side-by-side check note ({vid}): {le}")
 
         return clip_info
     except Exception as e:
@@ -608,12 +623,14 @@ def _dual_model_curate(topic: str, verified_clips: List[dict], need: int = 3) ->
     if os.environ.get("DUAL_MODEL_HARVESTER", "1") not in ("1", "true", "True") or len(verified_clips) <= need:
         return verified_clips[:need]
     try:
+        import shutil
         from llm_director import curate_and_rank_clips
         curated = curate_and_rank_clips(
-            topic=topic,
             candidates=verified_clips,
+            topic=topic,
             target_count=need,
-            format_type="edit_ranking",
+            use_local_model=bool(shutil.which("ollama")),
+            api_key=os.environ.get("GEMINI_API_KEY"),
         )
         if curated and len(curated) >= need:
             logger.info(f"🧠 [Dual-Model Harvester] Selected {len(curated)}/{len(verified_clips)} verified clips for '{topic}'")
