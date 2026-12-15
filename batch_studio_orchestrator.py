@@ -613,6 +613,74 @@ def book_schedule_and_metadata(
     return meta
 
 
+def _dual_llm_select_candidates(topic: str, candidates: List[dict], need: int = 5) -> List[dict]:
+    """
+    LLM-First Pre-Download Selector:
+      Sends harvested candidate metadata (title, creator, views, duration, platform) to the Dual LLM
+      (Ollama qwen2.5vl:7b / minicpm-v:8b or Gemini) BEFORE downloading any video, so only relevant
+      clips are downloaded (zero mindless downloading).
+    """
+    if not candidates or os.environ.get("DUAL_MODEL_HARVESTER", "1") not in ("1", "true", "True"):
+        return candidates[:need]
+
+    pool = candidates[:20]
+    prompt_lines = [
+        f"You are an elite YouTube Shorts video curator for topic: '{topic}'.",
+        f"Pick the best {need} authentic fan edits from the list below that strictly match '{topic}'.",
+        "Reject tutorials, CapCut templates, car edits, gameplay, interviews, memes, or unrelated shows.",
+        "Return ONLY a JSON array of selected 0-based indices, e.g. [0, 2, 4, 5, 7].",
+        "",
+    ]
+    for idx, c in enumerate(pool):
+        prompt_lines.append(
+            f"[{idx}] {c.get('title', '')[:80]} | creator={c.get('creator', '')} | views={c.get('views', 0)} | dur={c.get('duration', 0)}s | src={c.get('platform', 'yt')}"
+        )
+    prompt = "\n".join(prompt_lines)
+
+    import re, shutil, urllib.request
+    selected_indices: List[int] = []
+
+    # 1. Try Gemini API if available
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if api_key:
+        try:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+            body = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode("utf-8")
+            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf-8", errors="replace"))
+            txt = data["candidates"][0]["content"]["parts"][0]["text"]
+            m = re.search(r"\[[\d,\s]+\]", txt)
+            if m:
+                selected_indices = [int(i) for i in json.loads(m.group(0)) if 0 <= int(i) < len(pool)]
+        except Exception as e:
+            logger.debug(f"Gemini pre-select note: {e}")
+
+    # 2. Try local Ollama (qwen2.5vl:7b / minicpm-v:8b) if Gemini didn't select
+    if not selected_indices and shutil.which("ollama"):
+        for model_name in ("qwen2.5vl:7b", "minicpm-v:8b", "qwen2.5vl:3b"):
+            try:
+                body = json.dumps({"model": model_name, "prompt": prompt, "stream": False}).encode("utf-8")
+                req = urllib.request.Request("http://127.0.0.1:11434/api/generate", data=body, headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    txt = json.loads(resp.read().decode("utf-8", errors="replace")).get("response", "")
+                m = re.search(r"\[[\d,\s]+\]", txt)
+                if m:
+                    selected_indices = [int(i) for i in json.loads(m.group(0)) if 0 <= int(i) < len(pool)]
+                    if selected_indices:
+                        logger.info(f"🧠 [Dual-LLM Pre-Select ({model_name})] Picked indices {selected_indices} for '{topic}' before downloading!")
+                        break
+            except Exception:
+                continue
+
+    if selected_indices:
+        chosen = [pool[i] for i in selected_indices]
+        # Append remaining pool items only as silent fallback if chosen downloads fail
+        rest = [c for idx, c in enumerate(pool) if idx not in selected_indices]
+        return chosen + rest[:3]
+    return candidates
+
+
 def _dual_model_curate(topic: str, verified_clips: List[dict], need: int = 3) -> List[dict]:
     """
     Dual-Model Harvester Gate:
@@ -741,6 +809,7 @@ def produce_cinema_short(movie_title: Optional[str] = None, clip_dur: float = 0.
         ]
         candidates = scout_youtube_candidates(queries, category="cinema", min_views=30000)
         logger.info(f"Found {len(candidates)} candidate cinema edits for '{cand_topic}'")
+        candidates = _dual_llm_select_candidates(cand_topic, candidates, need=5)
         verified_clips = []
         for c in candidates:
             if len(verified_clips) >= 5:
@@ -831,6 +900,7 @@ def produce_tv_series_short(series_title: Optional[str] = None, clip_dur: float 
         )
         logger.info(f"Found {len(candidates)} candidate TV edits for '{cand_topic}'")
 
+        candidates = _dual_llm_select_candidates(cand_topic, candidates, need=5)
         verified_clips = []
         for c in candidates:
             if len(verified_clips) >= 5:
@@ -919,6 +989,7 @@ def produce_mentalist_short(clip_dur: float = 0.0, full_uncut: bool = True, auto
         required_terms=["patrick", "jane", "mentalist", "red john"]
     )
     logger.info(f"Found {len(candidates)} candidate Mentalist edits")
+    candidates = _dual_llm_select_candidates(topic, candidates, need=5)
 
     verified_clips = []
     for c in candidates:
@@ -998,6 +1069,7 @@ def produce_song_trend_short(song_title: Optional[str] = None, clip_dur: float =
         candidates = scout_youtube_candidates(queries, category="song_trends", min_views=40000)
         logger.info(f"Found {len(candidates)} candidate song edits for '{cand_song}'")
 
+        candidates = _dual_llm_select_candidates(cand_song, candidates, need=5)
         verified_clips = []
         for c in candidates:
             if len(verified_clips) >= 5:

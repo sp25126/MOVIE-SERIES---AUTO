@@ -57,7 +57,7 @@ except Exception:
 if not gpu_ok:
     print("   ℹ️  Running in CPU Mode (multi-threaded libx264).")
 
-# 1b. Sync GitHub Repository into /content/otaku
+# 1b. Sync GitHub Repository into /content/otaku & START MCP BRIDGE FIRST
 REPO_URL = "https://github.com/sp25126/MOVIE-SERIES---AUTO.git"
 if os.path.exists("/content") or os.path.exists("/kaggle"):
     repo_dir = pathlib.Path("/content/otaku")
@@ -69,6 +69,19 @@ if os.path.exists("/content") or os.path.exists("/kaggle"):
         subprocess.run(["git", "-C", str(repo_dir), "fetch", "-q", "origin"], check=False)
         subprocess.run(["git", "-C", str(repo_dir), "reset", "-q", "--hard", "origin/main"], check=False)
     os.chdir(str(repo_dir))
+
+if not shutil.which("cloudflared") and (os.path.exists("/content") or os.path.exists("/kaggle")):
+    subprocess.run("curl -sL https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -o /usr/local/bin/cloudflared && chmod +x /usr/local/bin/cloudflared", shell=True)
+
+if ENABLE_IDE_BRIDGE:
+    try:
+        if os.getcwd() not in sys.path:
+            sys.path.insert(0, os.getcwd())
+        import colab_bridge
+        colab_bridge.start_bridge_in_background()
+        time.sleep(2)
+    except Exception as e:
+        print(f"   Bridge start note: {e}")
 
 # 1c. System packages + cloudflared
 if not shutil.which("ffmpeg") or not shutil.which("node"):
@@ -317,16 +330,9 @@ if CHECK_BLOCKED_VIDEOS:
         print(f"      - {b['url']} | {b['title']} (blocked in {b['blockedRegionsCount']} regions)")
 
 # ==============================================================================
-# PHASE 7: IDE BRIDGE & AUTO-DISCONNECT
+# PHASE 7: SESSION TEARDOWN & AUTO-DISCONNECT
 # ==============================================================================
-print("\\n⚡ [7/7] Automation Bridge & Session Teardown:")
-if ENABLE_IDE_BRIDGE:
-    try:
-        import colab_bridge
-        colab_bridge.start_bridge_in_background()
-        print("   🌐 Antigravity Colab Bridge active.")
-    except Exception as e:
-        print(f"   Bridge note: {e}")
+print("\\n⚡ [7/7] Session Teardown:")
 
 if AUTO_DISCONNECT_AFTER_BATCH and len(rendered_videos) > 0:
     print("   💤 Auto-disconnect enabled. Unassigning GPU runtime in 10s...")
