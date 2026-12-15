@@ -162,6 +162,25 @@ if not os.environ.get("YT_COOKIES_TXT") and not pathlib.Path("config/cookies.txt
         pathlib.Path("config").mkdir(parents=True, exist_ok=True)
         pathlib.Path("config/cookies.txt").write_text(os.environ["YT_COOKIES_TXT"], encoding="utf-8")
 
+# Interactive 1-click upload in Colab if cookies.txt is still missing
+if os.path.exists("/content") and not pathlib.Path("config/cookies.txt").exists():
+    _dc_check = pathlib.Path(DRIVE_STUDIO_DIR) / "config" / "cookies.txt"
+    if not _dc_check.exists():
+        try:
+            from google.colab import files
+            print("   🍪 Upload config/cookies.txt once (auto-saves to Google Drive for future runs):")
+            uploaded = files.upload()
+            for fname, data in uploaded.items():
+                pathlib.Path("config").mkdir(parents=True, exist_ok=True)
+                pathlib.Path("config/cookies.txt").write_bytes(data)
+                if MOUNT_GOOGLE_DRIVE and pathlib.Path("/content/drive/MyDrive").exists():
+                    _dc_check.parent.mkdir(parents=True, exist_ok=True)
+                    _dc_check.write_bytes(data)
+                    print(f"   ☁️ Saved {fname} to Google Drive ({_dc_check})")
+                break
+        except Exception:
+            pass
+
 # ==============================================================================
 # PHASE 2: PERSISTENT MEMORY & STATE MERGE
 # ==============================================================================
