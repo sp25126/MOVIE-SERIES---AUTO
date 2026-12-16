@@ -1,12 +1,41 @@
 {
-  "scan_time_utc": "2026-12-15T22:53:10Z",
+  "scan_time_utc": "2026-12-16T14:08:35Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Lines",
-      "lead_genre": "drama_prestige",
-      "lead_score": 80.89,
+      "lead_winner": "Doomsday",
+      "lead_genre": "superhero_scifi",
+      "lead_score": 85.69,
       "top_candidates": [
+        {
+          "topic": "Doomsday",
+          "genre": "superhero_scifi",
+          "subcategory": "superhero_spoiler_commentary",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "scene edit shorts",
+          "score": 85.69,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 28.5,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 4,
+          "sources": [
+            "JoBlo",
+            "Reddit-30d(r/DC_Cinematic)",
+            "Reddit-7d(r/marvelstudios)",
+            "Reddit-7d(r/television)"
+          ],
+          "headlines": [
+            "Avengers: Doomsday Review Megathread",
+            "Avengers: Doomsday International Release Discussion Thread",
+            "100+ reviews after its premiere and Avengers: Doomsday is still stuck at 50% on Rotten Tomatoes",
+            "Avengers: Doomsday Review – Robert Downey Jr. Delivers, but Is Marvel’s Biggest Movie Too Overstuffed?"
+          ]
+        },
         {
           "topic": "Lines",
           "genre": "drama_prestige",
@@ -20,7 +49,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1278762,
+          "yt_views": 1279848,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -43,7 +72,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1278762,
+          "yt_views": 1279848,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -66,7 +95,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1278762,
+          "yt_views": 1279848,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -89,7 +118,7 @@
             "30d": 54.4,
             "1y": 0.0
           },
-          "yt_views": 1278762,
+          "yt_views": 1279848,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -112,7 +141,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3531376,
+          "yt_views": 3533298,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -125,30 +154,31 @@
           ]
         },
         {
-          "topic": "Doomsday",
+          "topic": "Avengers",
           "genre": "superhero_scifi",
-          "subcategory": "scifi_release_hype",
-          "recommended_format": "release_hype",
-          "query_suffix": "trailer edit shorts",
-          "score": 76.34,
+          "subcategory": "superhero_spoiler_commentary",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "scene edit shorts",
+          "score": 80.0,
           "horizons": {
-            "3d": 82.0,
-            "7d": 78.5,
+            "3d": 100.0,
+            "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
           "yt_views": 0,
           "yt_hits": 0,
-          "reddit_hits": 1,
+          "reddit_hits": 4,
           "sources": [
             "JoBlo",
             "Reddit-7d(r/marvelstudios)",
-            "THR"
+            "Reddit-7d(r/television)"
           ],
           "headlines": [
+            "Avengers: Doomsday Review Megathread",
             "Avengers: Doomsday International Release Discussion Thread",
-            "‘Avengers’ Stars Give a ‘Doomsday’ Explainer for Gwyneth Paltrow (and Other Confused MCU Fans)",
-            "Robert Downey Jr. receives star on Hollywood Walk of Fame ahead of Doomsday release"
+            "How big would The Avengers have been if it dropped in 2002?",
+            "100+ reviews after its premiere and Avengers: Doomsday is still stuck at 50% on Rotten Tomatoes"
           ]
         },
         {
@@ -164,7 +194,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3531376,
+          "yt_views": 3533298,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -186,7 +216,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3531376,
+          "yt_views": 3533298,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -208,30 +238,8 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3531376,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Dumb and Dumber",
-          "genre": "comedy_sitcom",
-          "subcategory": "funniest_character_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "funny moments edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 2465704,
-          "yt_hits": 2,
+          "yt_views": 3578032,
+          "yt_hits": 4,
           "reddit_hits": 0,
           "sources": [
             "YT-Today",
@@ -247,7 +255,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5699228,
+          "views": 5699548,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
         },
@@ -257,49 +265,59 @@
           "genre_hint": "comedy_sitcom",
           "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 3433442,
+          "views": 3435020,
           "duration": 588.0,
           "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
         },
         {
-          "id": "sY5dFGjGkSk",
+          "id": "Gm7fYVXxu5o",
           "window": "today",
-          "genre_hint": "fantasy_mythology",
-          "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
-          "channel": "Tales Reforged",
-          "views": 1765688,
-          "duration": 192.0,
-          "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
+          "genre_hint": "action_thriller",
+          "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
+          "channel": "Rotten Tomatoes Coming Soon",
+          "views": 3221150,
+          "duration": 38.0,
+          "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
         },
         {
-          "id": "FpD9YReYJZQ",
+          "id": "czG9Xh5tGa0",
           "window": "today",
-          "genre_hint": "drama_prestige",
-          "title": "The Coldest Advice ever given to MAN 👨 ",
-          "channel": "King Ben",
-          "views": 1733646,
-          "duration": 75.0,
-          "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
+          "genre_hint": "action_thriller",
+          "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
+          "channel": "Bollywood Climax",
+          "views": 2749130,
+          "duration": 1036.0,
+          "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
         },
         {
-          "id": "QKCeYncAAGo",
+          "id": "e6t7MlE7hj0",
           "window": "today",
-          "genre_hint": "comedy_sitcom",
-          "title": "Dumb and Dumber | Best Moments | ClipZone: Comedy Callbacks",
-          "channel": "ClipZone: Comedy Callbacks",
-          "views": 1232852,
-          "duration": 512.0,
-          "url": "https://www.youtube.com/watch?v=QKCeYncAAGo"
+          "genre_hint": "action_thriller",
+          "title": "Rally | An Unreal Engine Action Thriller Short Film",
+          "channel": "Santiago Menghini",
+          "views": 2405398,
+          "duration": 597.0,
+          "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
         }
       ],
       "top_yt_week": [
+        {
+          "id": "nCqDdsZY7RA",
+          "window": "week",
+          "genre_hint": "war_historical",
+          "title": "Battleship | The Final Battle in 4K HDR",
+          "channel": "Universal Pictures",
+          "views": 111692499,
+          "duration": 620.0,
+          "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
+        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28662541,
+          "views": 28663634,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
@@ -309,19 +327,9 @@
           "genre_hint": "war_historical",
           "title": "The Art Of War (Final Battle) | Battleship | All Action",
           "channel": "All Action",
-          "views": 27284974,
+          "views": 27285937,
           "duration": 309.0,
           "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
-        },
-        {
-          "id": "MwpmqMnngRk",
-          "window": "week",
-          "genre_hint": "crime_mafia",
-          "title": "Mafia Meeting - SNL",
-          "channel": "Saturday Night Live",
-          "views": 19713661,
-          "duration": 254.0,
-          "url": "https://www.youtube.com/watch?v=MwpmqMnngRk"
         },
         {
           "id": "_HZbkdEggHI",
@@ -329,19 +337,19 @@
           "genre_hint": "crime_mafia",
           "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
           "channel": "Insider",
-          "views": 16275948,
+          "views": 16276413,
           "duration": 503.0,
           "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         },
         {
-          "id": "Jz7ZWKumqfQ",
+          "id": "yr9qNF0B-W4",
           "window": "week",
-          "genre_hint": "war_historical",
-          "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
-          "channel": "Movieclips",
-          "views": 6797757,
-          "duration": 163.0,
-          "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
+          "genre_hint": "world_indian_cinema",
+          "title": "Hey mama |  Korean multifemale",
+          "channel": "karinaluv",
+          "views": 10989415,
+          "duration": 194.0,
+          "url": "https://www.youtube.com/watch?v=yr9qNF0B-W4"
         }
       ],
       "top_yt_month": [
@@ -351,7 +359,7 @@
           "genre_hint": "action_thriller",
           "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
           "channel": "Rotten Tomatoes Coming Soon",
-          "views": 3220916,
+          "views": 3221150,
           "duration": 38.0,
           "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
         },
@@ -361,7 +369,7 @@
           "genre_hint": "action_thriller",
           "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
           "channel": "Bollywood Climax",
-          "views": 2747432,
+          "views": 2749130,
           "duration": 1036.0,
           "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
         },
@@ -371,7 +379,7 @@
           "genre_hint": "action_thriller",
           "title": "Rally | An Unreal Engine Action Thriller Short Film",
           "channel": "Santiago Menghini",
-          "views": 2404320,
+          "views": 2405398,
           "duration": 597.0,
           "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
         },
@@ -381,7 +389,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1733646,
+          "views": 1745912,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -391,7 +399,7 @@
           "genre_hint": "action_thriller",
           "title": "JUMPER -  Suspense Thriller Short Film",
           "channel": "Isaac Carlton",
-          "views": 1260624,
+          "views": 1261046,
           "duration": 218.0,
           "url": "https://www.youtube.com/watch?v=VOJsld2_oeI"
         }
@@ -400,86 +408,86 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1794.5,
-          "top_topic": "Kdrama",
-          "count": 107
-        },
-        {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 855.1,
-          "top_topic": "Doomsday",
-          "count": 51
-        },
-        {
-          "genre": "drama_prestige",
-          "label": "Prestige Drama & Biopics",
-          "total_score": 745.4,
-          "top_topic": "Lines",
-          "count": 25
-        },
-        {
-          "genre": "world_indian_cinema",
-          "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 572.6,
-          "top_topic": "Teach You a Lesson",
-          "count": 30
+          "total_score": 1990.9,
+          "top_topic": "Extraction",
+          "count": 101
         },
         {
           "genre": "comedy_sitcom",
           "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 517.9,
-          "top_topic": "Dumb and Dumber",
-          "count": 18
+          "total_score": 832.3,
+          "top_topic": "Arrested Development",
+          "count": 31
         },
         {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 502.5,
-          "top_topic": "Terror",
-          "count": 13
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 714.0,
+          "top_topic": "Doomsday",
+          "count": 37
+        },
+        {
+          "genre": "drama_prestige",
+          "label": "Prestige Drama & Biopics",
+          "total_score": 618.9,
+          "top_topic": "Lines",
+          "count": 19
         },
         {
           "genre": "crime_mafia",
           "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 484.8,
-          "top_topic": "Mafia Meeting",
-          "count": 14
+          "total_score": 466.7,
+          "top_topic": "Mob Boss Rates",
+          "count": 13
+        },
+        {
+          "genre": "world_indian_cinema",
+          "label": "Indian Cinema, K-Drama & Global Hits",
+          "total_score": 462.1,
+          "top_topic": "Teach You a Lesson",
+          "count": 21
+        },
+        {
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 415.1,
+          "top_topic": "Terror",
+          "count": 11
         },
         {
           "genre": "animated_cinema",
           "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 338.4,
-          "top_topic": "Christopher Nolan",
+          "total_score": 406.9,
+          "top_topic": "Kung Fu Panda",
+          "count": 13
+        },
+        {
+          "genre": "war_historical",
+          "label": "War Epics, Battles & Historical Biopics",
+          "total_score": 298.4,
+          "top_topic": "Battleship",
           "count": 10
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 331.1,
-          "top_topic": "Remember The Titans",
-          "count": 9
-        },
-        {
-          "genre": "war_historical",
-          "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 322.4,
-          "top_topic": "Battleship",
-          "count": 12
+          "total_score": 292.1,
+          "top_topic": "Anger",
+          "count": 8
         },
         {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 270.2,
-          "top_topic": "Adult Swim Yule Log",
-          "count": 14
+          "total_score": 47.6,
+          "top_topic": "Alma Katsu",
+          "count": 4
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 75.0,
+          "total_score": 15.0,
           "top_topic": "Sendai Website",
-          "count": 5
+          "count": 1
         }
       ]
     },
@@ -575,7 +583,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Lines",
+    "cinema_leader": "Doomsday",
     "tv_series_leader": "Suits",
     "mentalist_episode": 10,
     "song_trend_leader": "N/A"

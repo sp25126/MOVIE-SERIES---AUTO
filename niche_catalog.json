@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-15T22:53:10Z",
+  "last_3day_sync_utc": "2026-12-16T14:08:35Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,89 +28,102 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1794.5,
-      "top_topic": "Kdrama",
-      "count": 107
-    },
-    {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 855.1,
-      "top_topic": "Doomsday",
-      "count": 51
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 745.4,
-      "top_topic": "Lines",
-      "count": 25
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 572.6,
-      "top_topic": "Teach You a Lesson",
-      "count": 30
+      "total_score": 1990.9,
+      "top_topic": "Extraction",
+      "count": 101
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 517.9,
-      "top_topic": "Dumb and Dumber",
-      "count": 18
+      "total_score": 832.3,
+      "top_topic": "Arrested Development",
+      "count": 31
     },
     {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 502.5,
-      "top_topic": "Terror",
-      "count": 13
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 714.0,
+      "top_topic": "Doomsday",
+      "count": 37
+    },
+    {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 618.9,
+      "top_topic": "Lines",
+      "count": 19
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 484.8,
-      "top_topic": "Mafia Meeting",
-      "count": 14
+      "total_score": 466.7,
+      "top_topic": "Mob Boss Rates",
+      "count": 13
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 462.1,
+      "top_topic": "Teach You a Lesson",
+      "count": 21
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 415.1,
+      "top_topic": "Terror",
+      "count": 11
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 338.4,
-      "top_topic": "Christopher Nolan",
+      "total_score": 406.9,
+      "top_topic": "Kung Fu Panda",
+      "count": 13
+    },
+    {
+      "genre": "war_historical",
+      "label": "War Epics, Battles & Historical Biopics",
+      "total_score": 298.4,
+      "top_topic": "Battleship",
       "count": 10
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 331.1,
-      "top_topic": "Remember The Titans",
-      "count": 9
-    },
-    {
-      "genre": "war_historical",
-      "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 322.4,
-      "top_topic": "Battleship",
-      "count": 12
+      "total_score": 292.1,
+      "top_topic": "Anger",
+      "count": 8
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 270.2,
-      "top_topic": "Adult Swim Yule Log",
-      "count": 14
+      "total_score": 47.6,
+      "top_topic": "Alma Katsu",
+      "count": 4
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 75.0,
+      "total_score": 15.0,
       "top_topic": "Sendai Website",
-      "count": 5
+      "count": 1
     }
   ],
   "live_3day_top_topics": [
+    {
+      "topic": "Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 85.69,
+      "sources": [
+        "JoBlo",
+        "Reddit-30d(r/DC_Cinematic)",
+        "Reddit-7d(r/marvelstudios)",
+        "Reddit-7d(r/television)"
+      ]
+    },
     {
       "topic": "Lines",
       "genre": "drama_prestige",
@@ -172,15 +185,15 @@
       ]
     },
     {
-      "topic": "Doomsday",
+      "topic": "Avengers",
       "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
-      "format": "release_hype",
-      "score": 76.34,
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 80.0,
       "sources": [
         "JoBlo",
         "Reddit-7d(r/marvelstudios)",
-        "THR"
+        "Reddit-7d(r/television)"
       ]
     },
     {
@@ -217,69 +230,57 @@
       ]
     },
     {
-      "topic": "Dumb and Dumber",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Battleship",
+      "genre": "war_historical",
+      "subcategory": "war_epic_battle_ranking",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 69.0,
       "sources": [
-        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Callbacks",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 70.0,
+      "topic": "Avengers: Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "format": "release_hype",
+      "score": 66.22,
       "sources": [
-        "YT-Today",
+        "Deadline",
+        "Reddit-7d(r/marvelstudios)",
+        "THR"
+      ]
+    },
+    {
+      "topic": "Teach You a Lesson",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
+      "format": "edit_ranking",
+      "score": 65.55,
+      "sources": [
         "YT-Week"
       ]
     },
     {
-      "topic": "Arrested Development",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Seedance",
+      "topic": "True Myth",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 64.28,
       "sources": [
         "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Astra",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Extraction",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 57.75,
       "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Chosen",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
+        "YT-Month",
+        "YT-Today"
       ]
     }
   ],
