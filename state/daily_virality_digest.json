@@ -1,11 +1,11 @@
 {
-  "scan_time_utc": "2026-12-16T14:08:35Z",
+  "scan_time_utc": "2026-12-17T09:30:57Z",
   "categories": {
     "cinema": {
       "status": "success",
       "lead_winner": "Doomsday",
       "lead_genre": "superhero_scifi",
-      "lead_score": 85.69,
+      "lead_score": 90.0,
       "top_candidates": [
         {
           "topic": "Doomsday",
@@ -13,27 +13,54 @@
           "subcategory": "superhero_spoiler_commentary",
           "recommended_format": "scene_commentary",
           "query_suffix": "scene edit shorts",
-          "score": 85.69,
+          "score": 90.0,
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 28.5,
+            "30d": 0.0,
             "1y": 0.0
           },
           "yt_views": 0,
           "yt_hits": 0,
-          "reddit_hits": 4,
+          "reddit_hits": 5,
           "sources": [
-            "JoBlo",
-            "Reddit-30d(r/DC_Cinematic)",
+            "Collider",
             "Reddit-7d(r/marvelstudios)",
-            "Reddit-7d(r/television)"
+            "THR"
           ],
           "headlines": [
-            "Avengers: Doomsday Review Megathread",
             "Avengers: Doomsday International Release Discussion Thread",
-            "100+ reviews after its premiere and Avengers: Doomsday is still stuck at 50% on Rotten Tomatoes",
-            "Avengers: Doomsday Review – Robert Downey Jr. Delivers, but Is Marvel’s Biggest Movie Too Overstuffed?"
+            "Avengers: Doomsday Review Megathread",
+            "The Russo Brothers most recent post regarding Avengers: Doomsday.",
+            "Avengers: Doomsday International Release Discussion Thread Vol 2"
+          ]
+        },
+        {
+          "topic": "Avengers",
+          "genre": "superhero_scifi",
+          "subcategory": "superhero_spoiler_commentary",
+          "recommended_format": "scene_commentary",
+          "query_suffix": "scene edit shorts",
+          "score": 82.14,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 10.7,
+            "1y": 0.0
+          },
+          "yt_views": 0,
+          "yt_hits": 0,
+          "reddit_hits": 7,
+          "sources": [
+            "JoBlo",
+            "Reddit-30d(r/ActionMovies)",
+            "Reddit-7d(r/marvelstudios)"
+          ],
+          "headlines": [
+            "Avengers: Doomsday International Release Discussion Thread",
+            "Avengers: Doomsday Review Megathread",
+            "The Russo Brothers most recent post regarding Avengers: Doomsday.",
+            "Avengers: Doomsday International Release Discussion Thread Vol 2"
           ]
         },
         {
@@ -46,10 +73,10 @@
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 54.4,
+            "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1279848,
+          "yt_views": 1281246,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -69,10 +96,10 @@
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 54.4,
+            "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1279848,
+          "yt_views": 1281246,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -92,10 +119,10 @@
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 54.4,
+            "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1279848,
+          "yt_views": 1281246,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -115,10 +142,10 @@
           "horizons": {
             "3d": 100.0,
             "7d": 100.0,
-            "30d": 54.4,
+            "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1279848,
+          "yt_views": 1281246,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -129,60 +156,32 @@
           "headlines": []
         },
         {
-          "topic": "Terror",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
+          "topic": "Battleship",
+          "genre": "war_historical",
+          "subcategory": "war_epic_battle_ranking",
           "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 80.0,
+          "query_suffix": "battle scene edit shorts",
+          "score": 71.42,
           "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
+            "3d": 71.5,
+            "7d": 93.4,
+            "30d": 24.0,
             "1y": 0.0
           },
-          "yt_views": 3533298,
-          "yt_hits": 2,
-          "reddit_hits": 0,
+          "yt_views": 27287382,
+          "yt_hits": 1,
+          "reddit_hits": 2,
           "sources": [
-            "JoBlo",
-            "YT-Today",
+            "Reddit-30d(r/ActionMovies)",
+            "Reddit-7d(r/ActionMovies)",
             "YT-Week"
           ],
           "headlines": [
-            "The Terror Season 4 to adapt Alma Katsu’s Donner Party horror novel The Hunger"
+            "Battleship is an Underrated Movie"
           ]
         },
         {
-          "topic": "Avengers",
-          "genre": "superhero_scifi",
-          "subcategory": "superhero_spoiler_commentary",
-          "recommended_format": "scene_commentary",
-          "query_suffix": "scene edit shorts",
-          "score": 80.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 0,
-          "yt_hits": 0,
-          "reddit_hits": 4,
-          "sources": [
-            "JoBlo",
-            "Reddit-7d(r/marvelstudios)",
-            "Reddit-7d(r/television)"
-          ],
-          "headlines": [
-            "Avengers: Doomsday Review Megathread",
-            "Avengers: Doomsday International Release Discussion Thread",
-            "How big would The Avengers have been if it dropped in 2002?",
-            "100+ reviews after its premiere and Avengers: Doomsday is still stuck at 50% on Rotten Tomatoes"
-          ]
-        },
-        {
-          "topic": "Ancalagon the Black",
+          "topic": "Clash",
           "genre": "fantasy_mythology",
           "subcategory": "mythology_epic_edits",
           "recommended_format": "edit_ranking",
@@ -194,7 +193,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3533298,
+          "yt_views": 84063840,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -204,7 +203,7 @@
           "headlines": []
         },
         {
-          "topic": "Morgoth",
+          "topic": "Titans",
           "genre": "fantasy_mythology",
           "subcategory": "mythology_epic_edits",
           "recommended_format": "edit_ranking",
@@ -216,7 +215,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3533298,
+          "yt_views": 84063840,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -226,7 +225,7 @@
           "headlines": []
         },
         {
-          "topic": "Cinematic",
+          "topic": "Medusa",
           "genre": "fantasy_mythology",
           "subcategory": "mythology_epic_edits",
           "recommended_format": "edit_ranking",
@@ -238,8 +237,8 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3578032,
-          "yt_hits": 4,
+          "yt_views": 84063840,
+          "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
             "YT-Today",
@@ -250,66 +249,66 @@
       ],
       "top_yt_today": [
         {
+          "id": "FY00zwMZsqM",
+          "window": "today",
+          "genre_hint": "fantasy_mythology",
+          "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
+          "channel": "Movieclips",
+          "views": 42031920,
+          "duration": 198.0,
+          "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
+        },
+        {
+          "id": "B0yDySwOBWU",
+          "window": "today",
+          "genre_hint": "action_thriller",
+          "title": "WOUNDED | Full Action Thriller Movie | Mädchen Amick, Graham Greene, Adrian Pasdar",
+          "channel": "The Cinematics Movies",
+          "views": 17848375,
+          "duration": 5907.0,
+          "url": "https://www.youtube.com/watch?v=B0yDySwOBWU"
+        },
+        {
+          "id": "hs3paMLb9Qg",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "Ignore It - Short Horror Film ( Award Winning )",
+          "channel": "Grimoire Horror",
+          "views": 14022257,
+          "duration": 394.0,
+          "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
+        },
+        {
+          "id": "EkwdYSn3Uws",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "Elf recut as a Thriller - Trailer Mix",
+          "channel": "CineFix",
+          "views": 9539099,
+          "duration": 135.0,
+          "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
+        },
+        {
           "id": "hIbcd_Fncvw",
           "window": "today",
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5699548,
+          "views": 5700071,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
-        },
-        {
-          "id": "L7wCy1IOwOw",
-          "window": "today",
-          "genre_hint": "comedy_sitcom",
-          "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
-          "channel": "Comedy Bites",
-          "views": 3435020,
-          "duration": 588.0,
-          "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
-        },
-        {
-          "id": "Gm7fYVXxu5o",
-          "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
-          "channel": "Rotten Tomatoes Coming Soon",
-          "views": 3221150,
-          "duration": 38.0,
-          "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
-        },
-        {
-          "id": "czG9Xh5tGa0",
-          "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
-          "channel": "Bollywood Climax",
-          "views": 2749130,
-          "duration": 1036.0,
-          "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
-        },
-        {
-          "id": "e6t7MlE7hj0",
-          "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "Rally | An Unreal Engine Action Thriller Short Film",
-          "channel": "Santiago Menghini",
-          "views": 2405398,
-          "duration": 597.0,
-          "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
         }
       ],
       "top_yt_week": [
         {
-          "id": "nCqDdsZY7RA",
+          "id": "FY00zwMZsqM",
           "window": "week",
-          "genre_hint": "war_historical",
-          "title": "Battleship | The Final Battle in 4K HDR",
-          "channel": "Universal Pictures",
-          "views": 111692499,
-          "duration": 620.0,
-          "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
+          "genre_hint": "fantasy_mythology",
+          "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
+          "channel": "Movieclips",
+          "views": 42031920,
+          "duration": 198.0,
+          "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
         },
         {
           "id": "nTbA7qrEsP0",
@@ -317,7 +316,7 @@
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28663634,
+          "views": 28664982,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
@@ -327,7 +326,7 @@
           "genre_hint": "war_historical",
           "title": "The Art Of War (Final Battle) | Battleship | All Action",
           "channel": "All Action",
-          "views": 27285937,
+          "views": 27287382,
           "duration": 309.0,
           "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
         },
@@ -337,41 +336,41 @@
           "genre_hint": "crime_mafia",
           "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
           "channel": "Insider",
-          "views": 16276413,
+          "views": 16277149,
           "duration": 503.0,
           "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         },
         {
-          "id": "yr9qNF0B-W4",
+          "id": "Jz7ZWKumqfQ",
           "window": "week",
-          "genre_hint": "world_indian_cinema",
-          "title": "Hey mama |  Korean multifemale",
-          "channel": "karinaluv",
-          "views": 10989415,
-          "duration": 194.0,
-          "url": "https://www.youtube.com/watch?v=yr9qNF0B-W4"
+          "genre_hint": "war_historical",
+          "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
+          "channel": "Movieclips",
+          "views": 6798272,
+          "duration": 163.0,
+          "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
         }
       ],
       "top_yt_month": [
+        {
+          "id": "B0yDySwOBWU",
+          "window": "month",
+          "genre_hint": "action_thriller",
+          "title": "WOUNDED | Full Action Thriller Movie | Mädchen Amick, Graham Greene, Adrian Pasdar",
+          "channel": "The Cinematics Movies",
+          "views": 17848375,
+          "duration": 5907.0,
+          "url": "https://www.youtube.com/watch?v=B0yDySwOBWU"
+        },
         {
           "id": "Gm7fYVXxu5o",
           "window": "month",
           "genre_hint": "action_thriller",
           "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
           "channel": "Rotten Tomatoes Coming Soon",
-          "views": 3221150,
+          "views": 3221540,
           "duration": 38.0,
           "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
-        },
-        {
-          "id": "czG9Xh5tGa0",
-          "window": "month",
-          "genre_hint": "action_thriller",
-          "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
-          "channel": "Bollywood Climax",
-          "views": 2749130,
-          "duration": 1036.0,
-          "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
         },
         {
           "id": "e6t7MlE7hj0",
@@ -379,7 +378,7 @@
           "genre_hint": "action_thriller",
           "title": "Rally | An Unreal Engine Action Thriller Short Film",
           "channel": "Santiago Menghini",
-          "views": 2405398,
+          "views": 2406582,
           "duration": 597.0,
           "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
         },
@@ -389,7 +388,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1745912,
+          "views": 1759561,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -399,7 +398,7 @@
           "genre_hint": "action_thriller",
           "title": "JUMPER -  Suspense Thriller Short Film",
           "channel": "Isaac Carlton",
-          "views": 1261046,
+          "views": 1261558,
           "duration": 218.0,
           "url": "https://www.youtube.com/watch?v=VOJsld2_oeI"
         }
@@ -408,86 +407,86 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1990.9,
-          "top_topic": "Extraction",
-          "count": 101
-        },
-        {
-          "genre": "comedy_sitcom",
-          "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 832.3,
-          "top_topic": "Arrested Development",
-          "count": 31
+          "total_score": 1957.3,
+          "top_topic": "Graham Greene",
+          "count": 99
         },
         {
           "genre": "superhero_scifi",
           "label": "Superhero & Sci-Fi",
-          "total_score": 714.0,
+          "total_score": 792.9,
           "top_topic": "Doomsday",
-          "count": 37
+          "count": 32
+        },
+        {
+          "genre": "world_indian_cinema",
+          "label": "Indian Cinema, K-Drama & Global Hits",
+          "total_score": 716.3,
+          "top_topic": "YEON SI EUN",
+          "count": 32
+        },
+        {
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 701.4,
+          "top_topic": "Clash",
+          "count": 14
         },
         {
           "genre": "drama_prestige",
           "label": "Prestige Drama & Biopics",
-          "total_score": 618.9,
+          "total_score": 557.6,
           "top_topic": "Lines",
           "count": 19
         },
         {
           "genre": "crime_mafia",
           "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 466.7,
+          "total_score": 556.2,
           "top_topic": "Mob Boss Rates",
-          "count": 13
+          "count": 15
         },
         {
-          "genre": "world_indian_cinema",
-          "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 462.1,
-          "top_topic": "Teach You a Lesson",
-          "count": 21
-        },
-        {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 415.1,
-          "top_topic": "Terror",
-          "count": 11
+          "genre": "comedy_sitcom",
+          "label": "Comedy, Sitcoms & Cast Memes",
+          "total_score": 454.2,
+          "top_topic": "Arrested Development",
+          "count": 22
         },
         {
           "genre": "animated_cinema",
           "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 406.9,
+          "total_score": 309.0,
           "top_topic": "Kung Fu Panda",
-          "count": 13
-        },
-        {
-          "genre": "war_historical",
-          "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 298.4,
-          "top_topic": "Battleship",
-          "count": 10
+          "count": 11
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 292.1,
-          "top_topic": "Anger",
+          "total_score": 297.8,
+          "top_topic": "Weight",
+          "count": 8
+        },
+        {
+          "genre": "war_historical",
+          "label": "War Epics, Battles & Historical Biopics",
+          "total_score": 278.2,
+          "top_topic": "Battleship",
           "count": 8
         },
         {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 47.6,
-          "top_topic": "Alma Katsu",
-          "count": 4
+          "total_score": 177.2,
+          "top_topic": "Drink the Tap Water",
+          "count": 9
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 15.0,
-          "top_topic": "Sendai Website",
-          "count": 1
+          "total_score": 45.0,
+          "top_topic": "Javier Bardem",
+          "count": 3
         }
       ]
     },

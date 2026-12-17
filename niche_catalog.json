@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-16T14:08:35Z",
+  "last_3day_sync_utc": "2026-12-17T09:30:57Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,86 +28,86 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1990.9,
-      "top_topic": "Extraction",
-      "count": 101
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 832.3,
-      "top_topic": "Arrested Development",
-      "count": 31
+      "total_score": 1957.3,
+      "top_topic": "Graham Greene",
+      "count": 99
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 714.0,
+      "total_score": 792.9,
       "top_topic": "Doomsday",
-      "count": 37
+      "count": 32
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 716.3,
+      "top_topic": "YEON SI EUN",
+      "count": 32
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 701.4,
+      "top_topic": "Clash",
+      "count": 14
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 618.9,
+      "total_score": 557.6,
       "top_topic": "Lines",
       "count": 19
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 466.7,
+      "total_score": 556.2,
       "top_topic": "Mob Boss Rates",
-      "count": 13
+      "count": 15
     },
     {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 462.1,
-      "top_topic": "Teach You a Lesson",
-      "count": 21
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 415.1,
-      "top_topic": "Terror",
-      "count": 11
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 454.2,
+      "top_topic": "Arrested Development",
+      "count": 22
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 406.9,
+      "total_score": 309.0,
       "top_topic": "Kung Fu Panda",
-      "count": 13
-    },
-    {
-      "genre": "war_historical",
-      "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 298.4,
-      "top_topic": "Battleship",
-      "count": 10
+      "count": 11
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 292.1,
-      "top_topic": "Anger",
+      "total_score": 297.8,
+      "top_topic": "Weight",
+      "count": 8
+    },
+    {
+      "genre": "war_historical",
+      "label": "War Epics, Battles & Historical Biopics",
+      "total_score": 278.2,
+      "top_topic": "Battleship",
       "count": 8
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 47.6,
-      "top_topic": "Alma Katsu",
-      "count": 4
+      "total_score": 177.2,
+      "top_topic": "Drink the Tap Water",
+      "count": 9
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 15.0,
-      "top_topic": "Sendai Website",
-      "count": 1
+      "total_score": 45.0,
+      "top_topic": "Javier Bardem",
+      "count": 3
     }
   ],
   "live_3day_top_topics": [
@@ -116,12 +116,23 @@
       "genre": "superhero_scifi",
       "subcategory": "superhero_spoiler_commentary",
       "format": "scene_commentary",
-      "score": 85.69,
+      "score": 90.0,
+      "sources": [
+        "Collider",
+        "Reddit-7d(r/marvelstudios)",
+        "THR"
+      ]
+    },
+    {
+      "topic": "Avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 82.14,
       "sources": [
         "JoBlo",
-        "Reddit-30d(r/DC_Cinematic)",
-        "Reddit-7d(r/marvelstudios)",
-        "Reddit-7d(r/television)"
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/marvelstudios)"
       ]
     },
     {
@@ -173,31 +184,74 @@
       ]
     },
     {
-      "topic": "Terror",
+      "topic": "Battleship",
+      "genre": "war_historical",
+      "subcategory": "war_epic_battle_ranking",
+      "format": "edit_ranking",
+      "score": 71.42,
+      "sources": [
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/ActionMovies)",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Clash",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 80.0,
+      "score": 70.0,
       "sources": [
-        "JoBlo",
         "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 80.0,
+      "topic": "Titans",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
       "sources": [
-        "JoBlo",
-        "Reddit-7d(r/marvelstudios)",
-        "Reddit-7d(r/television)"
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Medusa",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Lair",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
       ]
     },
     {
       "topic": "Ancalagon the Black",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Terror",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
@@ -227,60 +281,6 @@
       "sources": [
         "YT-Today",
         "YT-Week"
-      ]
-    },
-    {
-      "topic": "Battleship",
-      "genre": "war_historical",
-      "subcategory": "war_epic_battle_ranking",
-      "format": "edit_ranking",
-      "score": 69.0,
-      "sources": [
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Avengers: Doomsday",
-      "genre": "superhero_scifi",
-      "subcategory": "scifi_release_hype",
-      "format": "release_hype",
-      "score": 66.22,
-      "sources": [
-        "Deadline",
-        "Reddit-7d(r/marvelstudios)",
-        "THR"
-      ]
-    },
-    {
-      "topic": "Teach You a Lesson",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 65.55,
-      "sources": [
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "True Myth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 64.28,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Extraction",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 57.75,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
       ]
     }
   ],
