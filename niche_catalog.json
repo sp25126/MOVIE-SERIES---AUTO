@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-17T09:30:57Z",
+  "last_3day_sync_utc": "2026-12-18T09:21:34Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,156 +28,123 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1957.3,
-      "top_topic": "Graham Greene",
-      "count": 99
+      "total_score": 1505.7,
+      "top_topic": "AVENGERS DOOMSDAY",
+      "count": 65
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 792.9,
-      "top_topic": "Doomsday",
-      "count": 32
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 716.3,
-      "top_topic": "YEON SI EUN",
-      "count": 32
+      "total_score": 1317.1,
+      "top_topic": "avengers",
+      "count": 55
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 701.4,
+      "total_score": 670.3,
       "top_topic": "Clash",
-      "count": 14
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 557.6,
-      "top_topic": "Lines",
-      "count": 19
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 556.2,
-      "top_topic": "Mob Boss Rates",
-      "count": 15
+      "count": 16
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 454.2,
+      "total_score": 636.9,
       "top_topic": "Arrested Development",
-      "count": 22
+      "count": 25
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 517.2,
+      "top_topic": "Mob Boss Rates",
+      "count": 14
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 309.0,
-      "top_topic": "Kung Fu Panda",
-      "count": 11
+      "total_score": 462.4,
+      "top_topic": "Christopher Nolan",
+      "count": 15
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 452.4,
+      "top_topic": "Teach You a Lesson",
+      "count": 22
+    },
+    {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 438.1,
+      "top_topic": "Lines",
+      "count": 14
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 297.8,
-      "top_topic": "Weight",
-      "count": 8
+      "total_score": 407.4,
+      "top_topic": "Anger",
+      "count": 13
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 278.2,
+      "total_score": 380.3,
       "top_topic": "Battleship",
-      "count": 8
+      "count": 10
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 177.2,
-      "top_topic": "Drink the Tap Water",
-      "count": 9
+      "total_score": 208.6,
+      "top_topic": "Changing",
+      "count": 7
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 45.0,
-      "top_topic": "Javier Bardem",
-      "count": 3
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
     }
   ],
   "live_3day_top_topics": [
     {
-      "topic": "Doomsday",
+      "topic": "avengers",
       "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 90.0,
-      "sources": [
-        "Collider",
-        "Reddit-7d(r/marvelstudios)",
-        "THR"
-      ]
-    },
-    {
-      "topic": "Avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 82.14,
+      "subcategory": "superhero_edit_ranking",
+      "format": "edit_ranking",
+      "score": 100.56,
       "sources": [
         "JoBlo",
         "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/marvelstudios)"
+        "Reddit-7d(r/marvelstudios)",
+        "YT-Month"
       ]
     },
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 80.89,
+      "score": 98.27,
       "sources": [
+        "JoBlo",
+        "Reddit-7d(r/marvelstudios)",
         "YT-Month",
-        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "AVENGERS DOOMSDAY",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 80.89,
+      "score": 92.0,
       "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.89,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.89,
-      "sources": [
+        "Deadline",
         "YT-Month",
         "YT-Today",
         "YT-Week"
@@ -276,6 +243,39 @@
       "topic": "Cinematic",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
       "score": 70.0,
       "sources": [
