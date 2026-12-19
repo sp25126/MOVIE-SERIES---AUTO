@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-18T09:21:34Z",
+  "last_3day_sync_utc": "2026-12-19T09:00:17Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,79 +28,79 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1505.7,
+      "total_score": 1753.3,
       "top_topic": "AVENGERS DOOMSDAY",
-      "count": 65
+      "count": 100
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 1317.1,
+      "total_score": 1397.5,
       "top_topic": "avengers",
-      "count": 55
+      "count": 59
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 670.3,
-      "top_topic": "Clash",
-      "count": 16
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 636.9,
-      "top_topic": "Arrested Development",
-      "count": 25
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 517.2,
-      "top_topic": "Mob Boss Rates",
-      "count": 14
-    },
-    {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 462.4,
-      "top_topic": "Christopher Nolan",
-      "count": 15
+      "total_score": 605.3,
+      "top_topic": "Ancalagon the Black",
+      "count": 20
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 452.4,
+      "total_score": 566.1,
       "top_topic": "Teach You a Lesson",
-      "count": 22
+      "count": 27
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 553.0,
+      "top_topic": "Godfather",
+      "count": 14
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 409.1,
+      "top_topic": "Arrested Development",
+      "count": 18
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 438.1,
+      "total_score": 379.7,
       "top_topic": "Lines",
-      "count": 14
+      "count": 7
     },
     {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 407.4,
-      "top_topic": "Anger",
-      "count": 13
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 234.0,
+      "top_topic": "Kung Fu Panda",
+      "count": 6
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 380.3,
+      "total_score": 208.4,
       "top_topic": "Battleship",
-      "count": 10
+      "count": 5
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 195.0,
+      "top_topic": "Coach Riley Speech",
+      "count": 5
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 208.6,
+      "total_score": 193.6,
       "top_topic": "Changing",
-      "count": 7
+      "count": 6
     },
     {
       "genre": "romance_teen_drama",
@@ -116,12 +116,12 @@
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 100.56,
+      "score": 100.58,
       "sources": [
-        "JoBlo",
+        "Deadline",
+        "Patch",
         "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/marvelstudios)",
-        "YT-Month"
+        "Reddit-7d(r/marvelstudios)"
       ]
     },
     {
@@ -129,9 +129,9 @@
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 98.27,
+      "score": 98.3,
       "sources": [
-        "JoBlo",
+        "Deadline",
         "Reddit-7d(r/marvelstudios)",
         "YT-Month",
         "YT-Week"
@@ -142,68 +142,83 @@
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 92.0,
+      "score": 90.0,
       "sources": [
-        "Deadline",
+        "The Ringer",
+        "Variety",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.89,
+      "sources": [
         "YT-Month",
         "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Battleship",
-      "genre": "war_historical",
-      "subcategory": "war_epic_battle_ranking",
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 71.42,
+      "score": 80.89,
       "sources": [
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/ActionMovies)",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Clash",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
+        "YT-Month",
         "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Titans",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 80.89,
       "sources": [
+        "YT-Month",
         "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Medusa",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 80.89,
       "sources": [
+        "YT-Month",
         "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Lair",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
+      "topic": "International",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_spoiler_commentary",
+      "format": "scene_commentary",
+      "score": 80.0,
       "sources": [
-        "YT-Today",
-        "YT-Week"
+        "Reddit-7d(r/marvelstudios)",
+        "THR"
+      ]
+    },
+    {
+      "topic": "Secret Wars",
+      "genre": "superhero_scifi",
+      "subcategory": "scifi_release_hype",
+      "format": "release_hype",
+      "score": 78.08,
+      "sources": [
+        "Deadline",
+        "JoBlo",
+        "Reddit-7d(r/marvelstudios)"
       ]
     },
     {
@@ -251,9 +266,9 @@
       ]
     },
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Seedance",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
       "score": 70.0,
       "sources": [
@@ -262,20 +277,9 @@
       ]
     },
     {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 70.0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Astra",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
       "score": 70.0,
       "sources": [
