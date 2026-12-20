@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-19T09:00:17Z",
+  "last_3day_sync_utc": "2026-12-20T09:11:55Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,113 +28,113 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1753.3,
+      "total_score": 1768.0,
       "top_topic": "AVENGERS DOOMSDAY",
       "count": 100
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 1397.5,
-      "top_topic": "avengers",
-      "count": 59
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 605.3,
-      "top_topic": "Ancalagon the Black",
-      "count": 20
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 566.1,
-      "top_topic": "Teach You a Lesson",
-      "count": 27
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 553.0,
-      "top_topic": "Godfather",
-      "count": 14
+      "total_score": 1626.2,
+      "top_topic": "Doomsday",
+      "count": 73
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 409.1,
+      "total_score": 801.4,
       "top_topic": "Arrested Development",
-      "count": 18
+      "count": 26
     },
     {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 379.7,
-      "top_topic": "Lines",
-      "count": 7
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 613.0,
+      "top_topic": "Lost",
+      "count": 16
+    },
+    {
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 611.7,
+      "top_topic": "Cinematic",
+      "count": 19
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 474.6,
+      "top_topic": "Teach You a Lesson",
+      "count": 26
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 234.0,
+      "total_score": 392.4,
       "top_topic": "Kung Fu Panda",
-      "count": 6
+      "count": 12
+    },
+    {
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 371.2,
+      "top_topic": "Lines",
+      "count": 13
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 208.4,
+      "total_score": 365.4,
       "top_topic": "Battleship",
-      "count": 5
+      "count": 9
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 195.0,
-      "top_topic": "Coach Riley Speech",
-      "count": 5
+      "total_score": 269.4,
+      "top_topic": "Coach Carter",
+      "count": 7
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 193.6,
-      "top_topic": "Changing",
-      "count": 6
+      "total_score": 156.7,
+      "top_topic": "Christmas",
+      "count": 7
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 99.0,
+      "top_topic": "Dune: Part Three",
+      "count": 4
     }
   ],
   "live_3day_top_topics": [
-    {
-      "topic": "avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 100.58,
-      "sources": [
-        "Deadline",
-        "Patch",
-        "Reddit-30d(r/ActionMovies)",
-        "Reddit-7d(r/marvelstudios)"
-      ]
-    },
     {
       "topic": "Doomsday",
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 98.3,
+      "score": 110.0,
       "sources": [
-        "Deadline",
+        "JoBlo",
         "Reddit-7d(r/marvelstudios)",
         "YT-Month",
         "YT-Week"
+      ]
+    },
+    {
+      "topic": "Avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "format": "edit_ranking",
+      "score": 110.0,
+      "sources": [
+        "JoBlo",
+        "Patch",
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/marvelstudios)"
       ]
     },
     {
@@ -142,71 +142,11 @@
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 90.0,
+      "score": 86.55,
       "sources": [
+        "Deadline",
         "The Ringer",
-        "Variety",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.89,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.89,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.89,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.89,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "International",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_spoiler_commentary",
-      "format": "scene_commentary",
-      "score": 80.0,
-      "sources": [
-        "Reddit-7d(r/marvelstudios)",
-        "THR"
+        "YT-Today"
       ]
     },
     {
@@ -222,9 +162,21 @@
       ]
     },
     {
-      "topic": "Ancalagon the Black",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Battleship",
+      "genre": "war_historical",
+      "subcategory": "war_epic_battle_ranking",
+      "format": "edit_ranking",
+      "score": 71.42,
+      "sources": [
+        "Reddit-30d(r/ActionMovies)",
+        "Reddit-7d(r/ActionMovies)",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Arrested Development",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
       "score": 70.0,
       "sources": [
@@ -233,9 +185,9 @@
       ]
     },
     {
-      "topic": "Terror",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Aaryan Kelvin",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
       "score": 70.0,
       "sources": [
@@ -244,9 +196,42 @@
       ]
     },
     {
-      "topic": "Morgoth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Like",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Editing",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Course",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Chosen",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
       "score": 70.0,
       "sources": [
@@ -266,24 +251,32 @@
       ]
     },
     {
-      "topic": "Seedance",
+      "topic": "Clash",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 69.0,
       "sources": [
-        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Astra",
+      "topic": "Titans",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 69.0,
       "sources": [
-        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Teach You a Lesson",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
+      "format": "edit_ranking",
+      "score": 65.58,
+      "sources": [
         "YT-Week"
       ]
     }
