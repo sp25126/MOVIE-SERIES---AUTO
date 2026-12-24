@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-23T09:46:12Z",
+  "last_3day_sync_utc": "2026-12-24T10:01:35Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,58 +28,51 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 935.0,
+      "total_score": 1424.9,
       "top_topic": "Clint Eastwood",
-      "count": 58
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 645.9,
-      "top_topic": "Lines",
-      "count": 14
+      "count": 69
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 526.4,
-      "top_topic": "thor",
-      "count": 25
+      "total_score": 863.5,
+      "top_topic": "doomsday",
+      "count": 34
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 507.6,
+      "total_score": 557.1,
       "top_topic": "Goodfellas",
       "count": 14
     },
     {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 436.6,
-      "top_topic": "Villain",
-      "count": 11
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 288.5,
-      "top_topic": "Christmas",
-      "count": 11
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 493.4,
+      "top_topic": "Lines",
+      "count": 17
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 286.6,
-      "top_topic": "True Myth",
-      "count": 13
+      "total_score": 390.4,
+      "top_topic": "Ancalagon the Black",
+      "count": 10
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 306.0,
+      "top_topic": "Heated Rivalry",
+      "count": 9
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 258.6,
+      "total_score": 234.0,
       "top_topic": "Kung Fu Panda",
-      "count": 7
+      "count": 6
     },
     {
       "genre": "war_historical",
@@ -91,16 +84,23 @@
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 184.8,
+      "total_score": 192.7,
       "top_topic": "Arrested Development",
-      "count": 7
+      "count": 11
     },
     {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 177.0,
-      "top_topic": "Coach Carter",
-      "count": 7
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 177.6,
+      "top_topic": "Kamli",
+      "count": 5
+    },
+    {
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 173.3,
+      "top_topic": "Christmas",
+      "count": 9
     },
     {
       "genre": "romance_teen_drama",
@@ -112,57 +112,47 @@
   ],
   "live_3day_top_topics": [
     {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 80.89,
+      "score": 102.0,
       "sources": [
+        "Substack",
+        "THR",
         "YT-Month",
-        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "Avengers Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 80.89,
+      "score": 100.7,
       "sources": [
+        "IndieWire",
+        "The Walt Disney Company",
         "YT-Month",
-        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
+      "topic": "avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 80.89,
+      "score": 92.0,
       "sources": [
+        "JoBlo",
         "YT-Month",
-        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 80.89,
-      "sources": [
-        "YT-Month",
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Arrested Development",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Ancalagon the Black",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
       "score": 70.0,
       "sources": [
@@ -171,9 +161,31 @@
       ]
     },
     {
-      "topic": "Chosen",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
+      "topic": "Terror",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Morgoth",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
+      "format": "edit_ranking",
+      "score": 70.0,
+      "sources": [
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Cinematic",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
       "score": 70.0,
       "sources": [
@@ -186,45 +198,11 @@
       "genre": "horror_mystery",
       "subcategory": "horror_scariest_ranking",
       "format": "edit_ranking",
-      "score": 65.42,
+      "score": 65.47,
       "sources": [
         "Collider",
         "VICE",
-        "YT-Month",
-        "nbcuniversal media"
-      ]
-    },
-    {
-      "topic": "Villain",
-      "genre": "world_indian_cinema",
-      "subcategory": "indian_cinema_mass_edits",
-      "format": "edit_ranking",
-      "score": 64.0,
-      "sources": [
-        "Bloody Disgusting",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "thor",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 59.09,
-      "sources": [
-        "JoBlo",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Doomsday",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 59.09,
-      "sources": [
-        "Substack",
-        "YT-Week"
+        "YT-Month"
       ]
     },
     {
@@ -232,50 +210,77 @@
       "genre": "crime_mafia",
       "subcategory": "crime_coldest_boss_ranking",
       "format": "edit_ranking",
-      "score": 48.92,
+      "score": 63.92,
       "sources": [
         "VICE",
         "YT-Week"
       ]
     },
     {
-      "topic": "Changing",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Room",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
-      "format": "edit_ranking",
-      "score": 45.75,
-      "sources": [
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Jack Nicholson",
+      "topic": "Lines",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 45.75,
+      "score": 56.64,
       "sources": [
+        "YT-Month",
         "YT-Today"
       ]
     },
     {
-      "topic": "Rob Reiner",
+      "topic": "Deadliest",
       "genre": "drama_prestige",
       "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 45.75,
+      "score": 56.64,
       "sources": [
+        "YT-Month",
         "YT-Today"
+      ]
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 56.64,
+      "sources": [
+        "YT-Month",
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 56.64,
+      "sources": [
+        "YT-Month",
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Clint Eastwood",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 54.0,
+      "sources": [
+        "Deadline",
+        "THR",
+        "The New York Times"
+      ]
+    },
+    {
+      "topic": "drdoom",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "format": "edit_ranking",
+      "score": 51.0,
+      "sources": [
+        "YT-Month",
+        "YT-Week"
       ]
     }
   ],
