@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-24T10:01:35Z",
+  "last_3day_sync_utc": "2026-12-25T10:07:51Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,83 +28,83 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1424.9,
+      "total_score": 1237.9,
       "top_topic": "Clint Eastwood",
-      "count": 69
+      "count": 63
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 863.5,
-      "top_topic": "doomsday",
-      "count": 34
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 557.1,
-      "top_topic": "Goodfellas",
-      "count": 14
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 493.4,
-      "top_topic": "Lines",
-      "count": 17
+      "total_score": 725.0,
+      "top_topic": "avengers",
+      "count": 20
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 390.4,
+      "total_score": 545.3,
       "top_topic": "Ancalagon the Black",
+      "count": 12
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 397.0,
+      "top_topic": "Teach You a Lesson",
       "count": 10
     },
     {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 306.0,
-      "top_topic": "Heated Rivalry",
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 383.6,
+      "top_topic": "Lines",
+      "count": 8
+    },
+    {
+      "genre": "war_historical",
+      "label": "War Epics, Battles & Historical Biopics",
+      "total_score": 378.6,
+      "top_topic": "Captions",
       "count": 9
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 234.0,
+      "total_score": 226.0,
       "top_topic": "Kung Fu Panda",
       "count": 6
     },
     {
-      "genre": "war_historical",
-      "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 193.6,
-      "top_topic": "Battleship",
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 195.0,
+      "top_topic": "Anger",
       "count": 5
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 192.7,
+      "total_score": 147.7,
       "top_topic": "Arrested Development",
-      "count": 11
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 177.6,
-      "top_topic": "Kamli",
-      "count": 5
+      "count": 8
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 173.3,
+      "total_score": 143.3,
       "top_topic": "Christmas",
-      "count": 9
+      "count": 7
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 30.0,
+      "top_topic": "Crispin Glover Infiltrates Suburbia",
+      "count": 2
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
@@ -112,14 +112,27 @@
   ],
   "live_3day_top_topics": [
     {
+      "topic": "avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "format": "edit_ranking",
+      "score": 104.7,
+      "sources": [
+        "JoBlo",
+        "WSYR",
+        "YT-Month",
+        "YT-Week"
+      ]
+    },
+    {
       "topic": "doomsday",
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 102.0,
+      "score": 100.7,
       "sources": [
-        "Substack",
         "THR",
+        "The Hollywood Reporter",
         "YT-Month",
         "YT-Week"
       ]
@@ -131,21 +144,57 @@
       "format": "edit_ranking",
       "score": 100.7,
       "sources": [
-        "IndieWire",
+        "ABC7 Los Angeles",
         "The Walt Disney Company",
         "YT-Month",
         "YT-Week"
       ]
     },
     {
-      "topic": "avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "format": "edit_ranking",
-      "score": 92.0,
+      "score": 80.9,
       "sources": [
-        "JoBlo",
         "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.9,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.9,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "format": "edit_ranking",
+      "score": 80.9,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
         "YT-Week"
       ]
     },
@@ -194,92 +243,46 @@
       ]
     },
     {
+      "topic": "Captions",
+      "genre": "war_historical",
+      "subcategory": "war_epic_battle_ranking",
+      "format": "edit_ranking",
+      "score": 68.0,
+      "sources": [
+        "Sweety High",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Teach You a Lesson",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
+      "format": "edit_ranking",
+      "score": 65.63,
+      "sources": [
+        "YT-Week"
+      ]
+    },
+    {
       "topic": "Christmas",
       "genre": "horror_mystery",
       "subcategory": "horror_scariest_ranking",
       "format": "edit_ranking",
-      "score": 65.47,
+      "score": 65.53,
       "sources": [
-        "Collider",
+        "JoBlo",
         "VICE",
         "YT-Month"
       ]
     },
     {
-      "topic": "Goodfellas",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
+      "topic": "True Myth",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 63.92,
+      "score": 64.28,
       "sources": [
-        "VICE",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 56.64,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 56.64,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 56.64,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "format": "edit_ranking",
-      "score": 56.64,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ]
-    },
-    {
-      "topic": "Clint Eastwood",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 54.0,
-      "sources": [
-        "Deadline",
-        "THR",
-        "The New York Times"
-      ]
-    },
-    {
-      "topic": "drdoom",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 51.0,
-      "sources": [
-        "YT-Month",
+        "YT-Today",
         "YT-Week"
       ]
     }

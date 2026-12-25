@@ -1,113 +1,113 @@
 {
-  "scan_time_utc": "2026-12-24T10:01:35Z",
+  "scan_time_utc": "2026-12-25T10:07:51Z",
   "winner": {
-    "topic": "doomsday",
+    "topic": "avengers",
     "genre": "superhero_scifi",
     "subcategory": "superhero_edit_ranking",
     "recommended_format": "edit_ranking",
     "query_suffix": "edit shorts",
-    "score": 102.0,
+    "score": 104.7,
     "horizons": {
-      "3d": 100.0,
+      "3d": 96.8,
       "7d": 100.0,
-      "30d": 60.0,
+      "30d": 80.0,
       "1y": 0.0
     },
-    "yt_views": 3355427,
-    "yt_hits": 3,
+    "yt_views": 3267762,
+    "yt_hits": 2,
     "reddit_hits": 0,
     "sources": [
-      "Substack",
-      "THR",
+      "JoBlo",
+      "WSYR",
       "YT-Month",
       "YT-Week"
     ],
     "headlines": [
-      "Doomsday delusions",
-      "Theater Employee Who Re-Created the ‘Doomsday’ Post-Credits Scene Reveals Backstory of Viral Video (Exclusive)"
+      "Independent Cortland movie theater gets international attention with recreated ‘Avengers’ end credits scene",
+      "Christmas Box Office Predictions: Avengers: Doomsday to dominate the holiday weekend with $120 million"
     ]
   },
   "genre_leaderboard": [
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1424.9,
+      "total_score": 1237.9,
       "top_topic": "Clint Eastwood",
-      "count": 69
+      "count": 63
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 863.5,
-      "top_topic": "doomsday",
-      "count": 34
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 557.1,
-      "top_topic": "Goodfellas",
-      "count": 14
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 493.4,
-      "top_topic": "Lines",
-      "count": 17
+      "total_score": 725.0,
+      "top_topic": "avengers",
+      "count": 20
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 390.4,
+      "total_score": 545.3,
       "top_topic": "Ancalagon the Black",
+      "count": 12
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 397.0,
+      "top_topic": "Teach You a Lesson",
       "count": 10
     },
     {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 306.0,
-      "top_topic": "Heated Rivalry",
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 383.6,
+      "top_topic": "Lines",
+      "count": 8
+    },
+    {
+      "genre": "war_historical",
+      "label": "War Epics, Battles & Historical Biopics",
+      "total_score": 378.6,
+      "top_topic": "Captions",
       "count": 9
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 234.0,
+      "total_score": 226.0,
       "top_topic": "Kung Fu Panda",
       "count": 6
     },
     {
-      "genre": "war_historical",
-      "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 193.6,
-      "top_topic": "Battleship",
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 195.0,
+      "top_topic": "Anger",
       "count": 5
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 192.7,
+      "total_score": 147.7,
       "top_topic": "Arrested Development",
-      "count": 11
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 177.6,
-      "top_topic": "Kamli",
-      "count": 5
+      "count": 8
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 173.3,
+      "total_score": 143.3,
       "top_topic": "Christmas",
-      "count": 9
+      "count": 7
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 30.0,
+      "top_topic": "Crispin Glover Infiltrates Suburbia",
+      "count": 2
+    },
+    {
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
@@ -115,30 +115,56 @@
   ],
   "top_topics": [
     {
+      "topic": "avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "edit shorts",
+      "score": 104.7,
+      "horizons": {
+        "3d": 96.8,
+        "7d": 100.0,
+        "30d": 80.0,
+        "1y": 0.0
+      },
+      "yt_views": 3267762,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "JoBlo",
+        "WSYR",
+        "YT-Month",
+        "YT-Week"
+      ],
+      "headlines": [
+        "Independent Cortland movie theater gets international attention with recreated ‘Avengers’ end credits scene",
+        "Christmas Box Office Predictions: Avengers: Doomsday to dominate the holiday weekend with $120 million"
+      ]
+    },
+    {
       "topic": "doomsday",
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "recommended_format": "edit_ranking",
       "query_suffix": "edit shorts",
-      "score": 102.0,
+      "score": 100.7,
       "horizons": {
-        "3d": 100.0,
+        "3d": 96.8,
         "7d": 100.0,
         "30d": 60.0,
         "1y": 0.0
       },
-      "yt_views": 3355427,
-      "yt_hits": 3,
+      "yt_views": 3267762,
+      "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
-        "Substack",
         "THR",
+        "The Hollywood Reporter",
         "YT-Month",
         "YT-Week"
       ],
       "headlines": [
-        "Doomsday delusions",
-        "Theater Employee Who Re-Created the ‘Doomsday’ Post-Credits Scene Reveals Backstory of Viral Video (Exclusive)"
+        "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win"
       ]
     },
     {
@@ -154,45 +180,111 @@
         "30d": 60.0,
         "1y": 0.0
       },
-      "yt_views": 3213326,
+      "yt_views": 3267762,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
-        "IndieWire",
+        "ABC7 Los Angeles",
         "The Walt Disney Company",
         "YT-Month",
         "YT-Week"
       ],
       "headlines": [
         "‘Avengers: Doomsday’ Surpasses $1 Billion at the Global Box Office in Just Six Days",
-        "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion"
+        "'Avengers: Doomsday' breaks box office records"
       ]
     },
     {
-      "topic": "avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
+      "topic": "Lines",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
       "recommended_format": "edit_ranking",
-      "query_suffix": "edit shorts",
-      "score": 92.0,
+      "query_suffix": "coldest edit shorts",
+      "score": 80.9,
       "horizons": {
         "3d": 100.0,
         "7d": 100.0,
-        "30d": 60.0,
+        "30d": 54.5,
         "1y": 0.0
       },
-      "yt_views": 3355427,
+      "yt_views": 1289310,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
-        "JoBlo",
         "YT-Month",
+        "YT-Today",
         "YT-Week"
       ],
-      "headlines": [
-        "Avengers: Doomsday directors defend the film: “People forget these are kids’ movies”",
-        "Avengers: Doomsday Cut Rumors Debunked by the Russos, Leaving Big Questions for Secret Wars"
-      ]
+      "headlines": []
+    },
+    {
+      "topic": "Deadliest",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.9,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.5,
+        "1y": 0.0
+      },
+      "yt_views": 1289310,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Comebacks",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.9,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.5,
+        "1y": 0.0
+      },
+      "yt_views": 1289310,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Justified",
+      "genre": "drama_prestige",
+      "subcategory": "coldest_drama_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "coldest edit shorts",
+      "score": 80.9,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 54.5,
+        "1y": 0.0
+      },
+      "yt_views": 1289310,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
     },
     {
       "topic": "Ancalagon the Black",
@@ -207,7 +299,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3549630,
+      "yt_views": 3551564,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -229,7 +321,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3549630,
+      "yt_views": 3551564,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -251,7 +343,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3549630,
+      "yt_views": 3551564,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -273,11 +365,56 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3571997,
-      "yt_hits": 3,
+      "yt_views": 3596298,
+      "yt_hits": 4,
       "reddit_hits": 0,
       "sources": [
         "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Captions",
+      "genre": "war_historical",
+      "subcategory": "war_epic_battle_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "battle scene edit shorts",
+      "score": 68.0,
+      "horizons": {
+        "3d": 72.8,
+        "7d": 83.0,
+        "30d": 20.0,
+        "1y": 0.0
+      },
+      "yt_views": 23035046,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "Sweety High",
+        "YT-Week"
+      ],
+      "headlines": [
+        "39 Quotes From the Sunrise on the Reaping Movie to Use as Instagram Captions"
+      ]
+    },
+    {
+      "topic": "Teach You a Lesson",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "mass edit shorts",
+      "score": 65.63,
+      "horizons": {
+        "3d": 89.1,
+        "7d": 100.0,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 645857,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
         "YT-Week"
       ],
       "headlines": []
@@ -288,135 +425,45 @@
       "subcategory": "horror_scariest_ranking",
       "recommended_format": "edit_ranking",
       "query_suffix": "scary scene edit shorts",
-      "score": 65.47,
+      "score": 65.53,
       "horizons": {
         "3d": 48.0,
         "7d": 36.0,
-        "30d": 77.4,
+        "30d": 77.6,
         "1y": 0.0
       },
-      "yt_views": 851867,
+      "yt_views": 910121,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
-        "Collider",
+        "JoBlo",
         "VICE",
         "YT-Month"
       ],
       "headlines": [
-        "Johnny Depp’s Very Dark Christmas Movie Suffers a Box Office Blow Ahead of Digital Release",
-        "Is ‘Goodfellas’ a Christmas Movie? The Viral Internet Theory, Explained."
+        "Is ‘Goodfellas’ a Christmas Movie? The Viral Internet Theory, Explained.",
+        "The Best Christmas Horror Movies: From Gremlins to Black Christmas!"
       ]
     },
     {
-      "topic": "Goodfellas",
-      "genre": "crime_mafia",
-      "subcategory": "crime_coldest_boss_ranking",
+      "topic": "True Myth",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 63.92,
+      "query_suffix": "epic edit shorts",
+      "score": 64.28,
       "horizons": {
-        "3d": 67.6,
-        "7d": 76.2,
-        "30d": 20.0,
+        "3d": 94.1,
+        "7d": 88.7,
+        "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 184279,
-      "yt_hits": 1,
+      "yt_views": 44734,
+      "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
-        "VICE",
+        "YT-Today",
         "YT-Week"
-      ],
-      "headlines": [
-        "Is ‘Goodfellas’ a Christmas Movie? The Viral Internet Theory, Explained."
-      ]
-    },
-    {
-      "topic": "Lines",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 56.64,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 54.5,
-        "1y": 0.0
-      },
-      "yt_views": 858788,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Deadliest",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 56.64,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 54.5,
-        "1y": 0.0
-      },
-      "yt_views": 858788,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Comebacks",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 56.64,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 54.5,
-        "1y": 0.0
-      },
-      "yt_views": 858788,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Justified",
-      "genre": "drama_prestige",
-      "subcategory": "coldest_drama_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "coldest edit shorts",
-      "score": 56.64,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 54.5,
-        "1y": 0.0
-      },
-      "yt_views": 858788,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Month",
-        "YT-Today"
       ],
       "headlines": []
     },
@@ -437,13 +484,13 @@
       "yt_hits": 0,
       "reddit_hits": 0,
       "sources": [
-        "Deadline",
-        "THR",
-        "The New York Times"
+        "ABC7 Bay Area",
+        "Collider",
+        "THR"
       ],
       "headlines": [
-        "Clint Eastwood’s Cause Of Death Confirmed",
-        "Clint Eastwood’s Film Philosophy Explained: “Bird Shot vs. Rifle”"
+        "Clint Eastwood’s Film Philosophy Explained: “Bird Shot vs. Rifle”",
+        "2 Years Later, Clint Eastwood’s Final Movie 'Juror #2' Is Still a Masterpiece"
       ]
     },
     {
@@ -459,7 +506,29 @@
         "30d": 60.0,
         "1y": 0.0
       },
-      "yt_views": 3213326,
+      "yt_views": 3267762,
+      "yt_hits": 2,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "AVENGERS MEMESDAY",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "edit shorts",
+      "score": 49.87,
+      "horizons": {
+        "3d": 48.3,
+        "7d": 64.3,
+        "30d": 56.3,
+        "1y": 0.0
+      },
+      "yt_views": 1328512,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -481,7 +550,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 18062893,
+      "yt_views": 18091823,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -502,70 +571,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 18062893,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Amick",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 18062893,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Shagird",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 2775643,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Patekar",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 45.75,
-      "horizons": {
-        "3d": 75.0,
-        "7d": 52.5,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 2775643,
+      "yt_views": 18091823,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -581,7 +587,7 @@
       "genre_hint": "action_thriller",
       "title": "WOUNDED | Full Action Thriller Movie | Mädchen Amick, Graham Greene, Adrian Pasdar",
       "channel": "The Cinematics Movies",
-      "views": 18062893,
+      "views": 18091823,
       "duration": 5907.0,
       "url": "https://www.youtube.com/watch?v=B0yDySwOBWU"
     },
@@ -591,7 +597,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "the office try not to laugh challenge | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 5703684,
+      "views": 5704248,
       "duration": 501.0,
       "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
     },
@@ -601,7 +607,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 3449161,
+      "views": 3450518,
       "duration": 588.0,
       "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
     },
@@ -611,7 +617,7 @@
       "genre_hint": "action_thriller",
       "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
       "channel": "Bollywood Climax",
-      "views": 2775643,
+      "views": 2778416,
       "duration": 1036.0,
       "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
     },
@@ -621,7 +627,7 @@
       "genre_hint": "action_thriller",
       "title": "Rally | An Unreal Engine Action Thriller Short Film",
       "channel": "Santiago Menghini",
-      "views": 2412794,
+      "views": 2413368,
       "duration": 597.0,
       "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
     },
@@ -631,7 +637,7 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1807405,
+      "views": 1814818,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
     },
@@ -641,7 +647,7 @@
       "genre_hint": "fantasy_mythology",
       "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
       "channel": "Tales Reforged",
-      "views": 1774815,
+      "views": 1775782,
       "duration": 192.0,
       "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
     },
@@ -651,7 +657,7 @@
       "genre_hint": "action_thriller",
       "title": "RAMBO vs. PREDATOR: Part 2 – The Battle Begins [Action Movie]",
       "channel": "MONUMENTAL",
-      "views": 1631509,
+      "views": 1767957,
       "duration": 812.0,
       "url": "https://www.youtube.com/watch?v=GMqy41xNL6g"
     },
@@ -661,7 +667,7 @@
       "genre_hint": "action_thriller",
       "title": "JUMPER -  Suspense Thriller Short Film",
       "channel": "Isaac Carlton",
-      "views": 1265935,
+      "views": 1266537,
       "duration": 218.0,
       "url": "https://www.youtube.com/watch?v=VOJsld2_oeI"
     },
@@ -671,19 +677,29 @@
       "genre_hint": "comedy_sitcom",
       "title": "Arrested Development being the funniest sitcom ever (best clips compilation)",
       "channel": "edward bluth",
-      "views": 1148949,
+      "views": 1150051,
       "duration": 794.0,
       "url": "https://www.youtube.com/watch?v=ZFdbh7oeQrU"
     }
   ],
   "top_yt_week": [
     {
+      "id": "FY00zwMZsqM",
+      "window": "week",
+      "genre_hint": "fantasy_mythology",
+      "title": "Clash of the Titans (2010) - Medusa's Lair Scene (6/10) | Movieclips",
+      "channel": "Movieclips",
+      "views": 42049217,
+      "duration": 198.0,
+      "url": "https://www.youtube.com/watch?v=FY00zwMZsqM"
+    },
+    {
       "id": "nTbA7qrEsP0",
       "window": "week",
       "genre_hint": "animated_cinema",
       "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
       "channel": "Ash Edits",
-      "views": 28677205,
+      "views": 28678919,
       "duration": 13.0,
       "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
     },
@@ -693,19 +709,19 @@
       "genre_hint": "war_historical",
       "title": "The Art Of War (Final Battle) | Battleship | All Action",
       "channel": "All Action",
-      "views": 27298518,
+      "views": 27300247,
       "duration": 309.0,
       "url": "https://www.youtube.com/watch?v=73NUY_J7DoY"
     },
     {
-      "id": "_HZbkdEggHI",
+      "id": "0Xc4ckTTQN0",
       "window": "week",
-      "genre_hint": "crime_mafia",
-      "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
-      "channel": "Insider",
-      "views": 16282364,
-      "duration": 503.0,
-      "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
+      "genre_hint": "war_historical",
+      "title": "Skirmish With A Tiger Tank | Fury | CineStream | With Captions",
+      "channel": "CineClips",
+      "views": 23035046,
+      "duration": 498.0,
+      "url": "https://www.youtube.com/watch?v=0Xc4ckTTQN0"
     },
     {
       "id": "Jz7ZWKumqfQ",
@@ -713,7 +729,7 @@
       "genre_hint": "war_historical",
       "title": "Epic (1/3) Movie CLIP - War for the Forest (2013) HD",
       "channel": "Movieclips",
-      "views": 6800914,
+      "views": 6801363,
       "duration": 163.0,
       "url": "https://www.youtube.com/watch?v=Jz7ZWKumqfQ"
     },
@@ -723,7 +739,7 @@
       "genre_hint": "sports_underdog",
       "title": "RED",
       "channel": "Ritzy Animation",
-      "views": 6239847,
+      "views": 6243410,
       "duration": 170.0,
       "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
     },
@@ -733,19 +749,9 @@
       "genre_hint": "animated_cinema",
       "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
       "channel": "Jemartob",
-      "views": 5591255,
+      "views": 5592285,
       "duration": 21.0,
       "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
-    },
-    {
-      "id": "k_CxMefC7mA",
-      "window": "week",
-      "genre_hint": "animated_cinema",
-      "title": "D E M O N S - [Demon Slayer 4k edit]",
-      "channel": "eclips",
-      "views": 4552614,
-      "duration": 45.0,
-      "url": "https://www.youtube.com/watch?v=k_CxMefC7mA"
     },
     {
       "id": "sLzgkUT7thU",
@@ -753,29 +759,29 @@
       "genre_hint": "world_indian_cinema",
       "title": "That's my girl | Multifemale",
       "channel": "Sofia 소피아",
-      "views": 4456550,
+      "views": 4461364,
       "duration": 205.0,
       "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
     },
     {
-      "id": "ItIKgDBw400",
+      "id": "gt61WFQ-Uu0",
       "window": "week",
-      "genre_hint": "world_indian_cinema",
-      "title": "Kamli || multifemale || korean mix || women fight special👊||",
-      "channel": "Korean theater trend",
-      "views": 4269642,
-      "duration": 222.0,
-      "url": "https://www.youtube.com/watch?v=ItIKgDBw400"
+      "genre_hint": "animated_cinema",
+      "title": "[4K] One Piece「AMV/Edit」(Royalty)",
+      "channel": "Jemartob",
+      "views": 3503770,
+      "duration": 97.0,
+      "url": "https://www.youtube.com/watch?v=gt61WFQ-Uu0"
     },
     {
-      "id": "mb6q7GslMYo",
+      "id": "FpD9YReYJZQ",
       "window": "week",
-      "genre_hint": "world_indian_cinema",
-      "title": "GOD IS A WOMAN | INDIAN MULTIFEMALE EDIT",
-      "channel": "Btsly Edits",
-      "views": 3990228,
-      "duration": 165.0,
-      "url": "https://www.youtube.com/watch?v=mb6q7GslMYo"
+      "genre_hint": "drama_prestige",
+      "title": "The Coldest Advice ever given to MAN 👨 ",
+      "channel": "King Ben",
+      "views": 1814818,
+      "duration": 75.0,
+      "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
     }
   ],
   "top_yt_month": [
@@ -785,7 +791,7 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1807405,
+      "views": 1814841,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
     },
@@ -795,7 +801,7 @@
       "genre_hint": "superhero_scifi",
       "title": "Avengers Doomsday full movie | Fight Scene | Marvel Studio #doomsday #drdoom #avengers",
       "channel": "Hidden Explanation Room",
-      "views": 1606663,
+      "views": 1633881,
       "duration": 8918.0,
       "url": "https://www.youtube.com/watch?v=pfMEat9Kxjs"
     },
@@ -805,9 +811,19 @@
       "genre_hint": "horror_mystery",
       "title": "SANTA (2026) | Christmas Horror Short Film",
       "channel": "Jiya Kapur Films",
-      "views": 851867,
+      "views": 910121,
       "duration": 1225.0,
       "url": "https://www.youtube.com/watch?v=YOLGDURrpv8"
+    },
+    {
+      "id": "u-KZg2Wx1jQ",
+      "window": "month",
+      "genre_hint": "superhero_scifi",
+      "title": "MEMESDAY OF AVENGERS WAS STARTED | AVENGERS MEMESDAY | ",
+      "channel": "ABHAY CINEX",
+      "views": 664518,
+      "duration": 105.0,
+      "url": "https://www.youtube.com/watch?v=u-KZg2Wx1jQ"
     },
     {
       "id": "_O0FmrKHXWg",
@@ -815,7 +831,7 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
       "channel": "FX Networks",
-      "views": 429394,
+      "views": 429770,
       "duration": 239.0,
       "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
     },
@@ -825,7 +841,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "😎 Jethalal & Babita Ji Funny Moments 😂 | TMKOC Best Comedy Scenes | Taarak Mehta Ka Ooltah Chashmahm",
       "channel": "Star  upsc 01",
-      "views": 182636,
+      "views": 185017,
       "duration": 358.0,
       "url": "https://www.youtube.com/watch?v=JAVJH-udpc0"
     },
@@ -835,19 +851,9 @@
       "genre_hint": "horror_mystery",
       "title": "1968-la Moodappatta Andha Kinaru! | PALAYA KINARU | Tamil Horror Thriller Short AI Movie",
       "channel": "Cinema AI Tamil",
-      "views": 40388,
+      "views": 41216,
       "duration": 1078.0,
       "url": "https://www.youtube.com/watch?v=gSjm_iQYrbs"
-    },
-    {
-      "id": "7lkHYRrMw4M",
-      "window": "month",
-      "genre_hint": "superhero_scifi",
-      "title": "Man of steel x Aathiram from \"Scene\" | Hendry Cavill | Zack Snyder |Sushinshyam | Surya | Superman ",
-      "channel": "Arthur Murugun",
-      "views": 22382,
-      "duration": 112.0,
-      "url": "https://www.youtube.com/watch?v=7lkHYRrMw4M"
     }
   ],
   "top_reddit_week": []
