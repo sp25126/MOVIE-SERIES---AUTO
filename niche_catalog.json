@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-26T09:39:02Z",
+  "last_3day_sync_utc": "2026-12-27T09:59:34Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,79 +28,65 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1270.9,
+      "total_score": 1500.6,
       "top_topic": "Graham Greene",
-      "count": 67
+      "count": 89
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 869.0,
-      "top_topic": "avengers",
-      "count": 26
-    },
-    {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 533.6,
-      "top_topic": "Lines",
-      "count": 18
+      "total_score": 991.6,
+      "top_topic": "Avengers",
+      "count": 37
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 409.6,
+      "total_score": 439.9,
       "top_topic": "Shah Rukh Khan",
-      "count": 14
+      "count": 16
     },
     {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 356.3,
-      "top_topic": "Home Alone",
-      "count": 11
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 413.6,
+      "top_topic": "Lines",
+      "count": 10
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 299.1,
+      "total_score": 385.5,
       "top_topic": "Cinematic",
-      "count": 10
-    },
-    {
-      "genre": "horror_mystery",
-      "label": "Horror & Psychological Mystery",
-      "total_score": 264.7,
-      "top_topic": "Christmas",
-      "count": 7
+      "count": 11
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 259.0,
+      "total_score": 259.2,
       "top_topic": "Kung Fu Panda",
       "count": 7
     },
     {
       "genre": "sports_underdog",
       "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 206.7,
-      "top_topic": "Coach Carter",
-      "count": 6
+      "total_score": 225.0,
+      "top_topic": "Kobe Bryant",
+      "count": 7
     },
     {
-      "genre": "war_historical",
-      "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 193.6,
-      "top_topic": "Battleship",
-      "count": 5
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 203.9,
+      "top_topic": "Arrested Development",
+      "count": 9
     },
     {
-      "genre": "romance_teen_drama",
-      "label": "Romance, Heartbreak & Teen Series",
-      "total_score": 55.0,
-      "top_topic": "Following Dad Clint",
-      "count": 2
+      "genre": "horror_mystery",
+      "label": "Horror & Psychological Mystery",
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
     },
     {
       "genre": "crime_mafia",
@@ -108,58 +94,45 @@
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
+    },
+    {
+      "genre": "romance_teen_drama",
+      "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
+    },
+    {
+      "genre": "war_historical",
+      "label": "War Epics, Battles & Historical Biopics",
+      "total_score": 0.0,
+      "top_topic": "",
+      "count": 0
     }
   ],
   "live_3day_top_topics": [
     {
-      "topic": "avengers",
+      "topic": "Avengers",
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 106.0,
+      "score": 100.0,
       "sources": [
-        "JoBlo",
         "WSYR",
         "YT-Month",
         "YT-Week"
       ]
     },
     {
-      "topic": "doomsday",
+      "topic": "Doomsday",
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 102.0,
+      "score": 90.2,
       "sources": [
-        "THR",
-        "The Hollywood Reporter",
+        "Deadline",
         "YT-Month",
         "YT-Week"
-      ]
-    },
-    {
-      "topic": "Avengers Doomsday",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 100.7,
-      "sources": [
-        "TODAY.com",
-        "The Walt Disney Company",
-        "YT-Month",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Home Alone",
-      "genre": "comedy_sitcom",
-      "subcategory": "funniest_character_ranking",
-      "format": "edit_ranking",
-      "score": 86.55,
-      "sources": [
-        "THR",
-        "Variety",
-        "YT-Today"
       ]
     },
     {
@@ -211,47 +184,37 @@
       ]
     },
     {
-      "topic": "Christmas",
-      "genre": "horror_mystery",
-      "subcategory": "horror_scariest_ranking",
-      "format": "edit_ranking",
-      "score": 65.58,
-      "sources": [
-        "Collider",
-        "VICE",
-        "YT-Month"
-      ]
-    },
-    {
       "topic": "Cinematic",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 63.92,
+      "score": 70.0,
       "sources": [
+        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "drdoom",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
+      "topic": "True Myth",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 51.0,
+      "score": 64.28,
       "sources": [
-        "YT-Month",
+        "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "AVENGERS MEMESDAY",
+      "topic": "Avengers Doomsday",
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 50.14,
+      "score": 62.0,
       "sources": [
-        "YT-Month",
-        "YT-Week"
+        "KTLA",
+        "The Walt Disney Company",
+        "YT-Month"
       ]
     },
     {
@@ -278,6 +241,36 @@
       "topic": "Amick",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Engine",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Begins",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Ancalagon the Black",
+      "genre": "fantasy_mythology",
+      "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
       "score": 45.75,
       "sources": [
