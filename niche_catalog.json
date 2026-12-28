@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-27T09:59:34Z",
+  "last_3day_sync_utc": "2026-12-28T11:05:38Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,50 +28,50 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1500.6,
+      "total_score": 1410.0,
       "top_topic": "Graham Greene",
-      "count": 89
+      "count": 80
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 991.6,
+      "total_score": 923.4,
       "top_topic": "Avengers",
       "count": 37
     },
     {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 439.9,
-      "top_topic": "Shah Rukh Khan",
-      "count": 16
-    },
-    {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 413.6,
+      "total_score": 473.6,
       "top_topic": "Lines",
-      "count": 10
+      "count": 14
     },
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 385.5,
+      "total_score": 445.9,
       "top_topic": "Cinematic",
-      "count": 11
+      "count": 14
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 386.9,
+      "top_topic": "Villain",
+      "count": 10
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 265.0,
+      "top_topic": "Stop Acting",
+      "count": 8
     },
     {
       "genre": "animated_cinema",
       "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
       "total_score": 259.2,
       "top_topic": "Kung Fu Panda",
-      "count": 7
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 225.0,
-      "top_topic": "Kobe Bryant",
       "count": 7
     },
     {
@@ -82,22 +82,22 @@
       "count": 9
     },
     {
+      "genre": "romance_teen_drama",
+      "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 30.0,
+      "top_topic": "Billie Lourd Remembers Mom",
+      "count": 2
+    },
+    {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
+      "total_score": 15.0,
+      "top_topic": "Indie Breakouts",
+      "count": 1
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
-    },
-    {
-      "genre": "romance_teen_drama",
-      "label": "Romance, Heartbreak & Teen Series",
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
@@ -116,8 +116,9 @@
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 100.0,
+      "score": 104.27,
       "sources": [
+        "ScreenRant",
         "WSYR",
         "YT-Month",
         "YT-Week"
@@ -128,9 +129,10 @@
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 90.2,
+      "score": 100.27,
       "sources": [
         "Deadline",
+        "THR",
         "YT-Month",
         "YT-Week"
       ]
@@ -188,20 +190,18 @@
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
       "format": "edit_ranking",
-      "score": 70.0,
+      "score": 67.95,
       "sources": [
-        "YT-Today",
-        "YT-Week"
+        "YT-Today"
       ]
     },
     {
-      "topic": "True Myth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
+      "topic": "Villain",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
       "format": "edit_ranking",
-      "score": 64.28,
+      "score": 67.57,
       "sources": [
-        "YT-Today",
         "YT-Week"
       ]
     },
@@ -210,10 +210,10 @@
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 62.0,
+      "score": 66.0,
       "sources": [
-        "KTLA",
         "The Walt Disney Company",
+        "Variety",
         "YT-Month"
       ]
     },
