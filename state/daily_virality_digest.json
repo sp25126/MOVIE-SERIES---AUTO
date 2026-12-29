@@ -1,64 +1,36 @@
 {
-  "scan_time_utc": "2026-12-28T11:05:38Z",
+  "scan_time_utc": "2026-12-29T10:42:00Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Avengers",
+      "lead_winner": "Doomsday",
       "lead_genre": "superhero_scifi",
-      "lead_score": 104.27,
+      "lead_score": 90.32,
       "top_candidates": [
-        {
-          "topic": "Avengers",
-          "genre": "superhero_scifi",
-          "subcategory": "superhero_edit_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "edit shorts",
-          "score": 104.27,
-          "horizons": {
-            "3d": 95.8,
-            "7d": 99.8,
-            "30d": 80.0,
-            "1y": 0.0
-          },
-          "yt_views": 2338267,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "ScreenRant",
-            "WSYR",
-            "YT-Month",
-            "YT-Week"
-          ],
-          "headlines": [
-            "From Avengers: Secret Wars To Frozen 3, These 2027 Blockbusters Could Make Box Office History",
-            "Independent Cortland movie theater gets international attention with recreated ‘Avengers’ end credits scene"
-          ]
-        },
         {
           "topic": "Doomsday",
           "genre": "superhero_scifi",
           "subcategory": "superhero_edit_ranking",
           "recommended_format": "edit_ranking",
           "query_suffix": "edit shorts",
-          "score": 100.27,
+          "score": 90.32,
           "horizons": {
-            "3d": 95.8,
-            "7d": 99.8,
+            "3d": 95.9,
+            "7d": 99.9,
             "30d": 60.0,
             "1y": 0.0
           },
-          "yt_views": 2338267,
+          "yt_views": 2366221,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
-            "Deadline",
             "THR",
             "YT-Month",
             "YT-Week"
           ],
           "headlines": [
-            "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
-            "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally"
+            "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
+            "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews"
           ]
         },
         {
@@ -74,7 +46,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1292661,
+          "yt_views": 1293879,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -97,7 +69,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1292661,
+          "yt_views": 1293879,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -120,7 +92,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1292661,
+          "yt_views": 1293879,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -143,11 +115,102 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1292661,
+          "yt_views": 1293879,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
             "YT-Month",
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Avengers",
+          "genre": "superhero_scifi",
+          "subcategory": "superhero_edit_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "edit shorts",
+          "score": 79.32,
+          "horizons": {
+            "3d": 71.9,
+            "7d": 81.9,
+            "30d": 80.0,
+            "1y": 0.0
+          },
+          "yt_views": 2366221,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "WSYR",
+            "YT-Month",
+            "YT-Week"
+          ],
+          "headlines": [
+            "Independent Cortland movie theater gets international attention with recreated ‘Avengers’ end credits scene"
+          ]
+        },
+        {
+          "topic": "Ancalagon the Black",
+          "genre": "fantasy_mythology",
+          "subcategory": "mythology_epic_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "epic edit shorts",
+          "score": 70.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 3559666,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Terror",
+          "genre": "fantasy_mythology",
+          "subcategory": "mythology_epic_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "epic edit shorts",
+          "score": 70.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 3559666,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Morgoth",
+          "genre": "fantasy_mythology",
+          "subcategory": "mythology_epic_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "epic edit shorts",
+          "score": 70.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 3559666,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
             "YT-Today",
             "YT-Week"
           ],
@@ -159,86 +222,19 @@
           "subcategory": "mythology_epic_edits",
           "recommended_format": "edit_ranking",
           "query_suffix": "epic edit shorts",
-          "score": 67.95,
+          "score": 70.0,
           "horizons": {
             "3d": 100.0,
-            "7d": 93.2,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 1801325,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Villain",
-          "genre": "world_indian_cinema",
-          "subcategory": "indian_cinema_mass_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "mass edit shorts",
-          "score": 67.57,
-          "horizons": {
-            "3d": 93.9,
             "7d": 100.0,
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 1372438,
-          "yt_hits": 2,
+          "yt_views": 3604400,
+          "yt_hits": 4,
           "reddit_hits": 0,
           "sources": [
+            "YT-Today",
             "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Avengers Doomsday",
-          "genre": "superhero_scifi",
-          "subcategory": "superhero_edit_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "edit shorts",
-          "score": 66.0,
-          "horizons": {
-            "3d": 48.0,
-            "7d": 36.0,
-            "30d": 80.0,
-            "1y": 0.0
-          },
-          "yt_views": 1747101,
-          "yt_hits": 1,
-          "reddit_hits": 0,
-          "sources": [
-            "The Walt Disney Company",
-            "Variety",
-            "YT-Month"
-          ],
-          "headlines": [
-            "‘Avengers: Doomsday’ Surpasses $1 Billion at the Global Box Office in Just Six Days",
-            "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’"
-          ]
-        },
-        {
-          "topic": "Graham Greene",
-          "genre": "action_thriller",
-          "subcategory": "action_fight_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "fight scene edit shorts",
-          "score": 45.75,
-          "horizons": {
-            "3d": 75.0,
-            "7d": 52.5,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 18212764,
-          "yt_hits": 1,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today"
           ],
           "headlines": []
         }
@@ -250,9 +246,39 @@
           "genre_hint": "action_thriller",
           "title": "WOUNDED | Full Action Thriller Movie | Mädchen Amick, Graham Greene, Adrian Pasdar",
           "channel": "The Cinematics Movies",
-          "views": 18212764,
+          "views": 18247033,
           "duration": 5907.0,
           "url": "https://www.youtube.com/watch?v=B0yDySwOBWU"
+        },
+        {
+          "id": "hs3paMLb9Qg",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "Ignore It - Short Horror Film ( Award Winning )",
+          "channel": "Grimoire Horror",
+          "views": 14198330,
+          "duration": 394.0,
+          "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
+        },
+        {
+          "id": "EkwdYSn3Uws",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "Elf recut as a Thriller - Trailer Mix",
+          "channel": "CineFix",
+          "views": 9636833,
+          "duration": 135.0,
+          "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
+        },
+        {
+          "id": "SdS15vKWsHo",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "The Changing Room - Short Horror Film",
+          "channel": "Grimoire Horror",
+          "views": 5805753,
+          "duration": 266.0,
+          "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
         },
         {
           "id": "hIbcd_Fncvw",
@@ -260,59 +286,19 @@
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5705981,
+          "views": 5706974,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
-        },
-        {
-          "id": "L7wCy1IOwOw",
-          "window": "today",
-          "genre_hint": "comedy_sitcom",
-          "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
-          "channel": "Comedy Bites",
-          "views": 3454767,
-          "duration": 588.0,
-          "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
-        },
-        {
-          "id": "e6t7MlE7hj0",
-          "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "Rally | An Unreal Engine Action Thriller Short Film",
-          "channel": "Santiago Menghini",
-          "views": 2415287,
-          "duration": 597.0,
-          "url": "https://www.youtube.com/watch?v=e6t7MlE7hj0"
-        },
-        {
-          "id": "GMqy41xNL6g",
-          "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "RAMBO vs. PREDATOR: Part 2 – The Battle Begins [Action Movie]",
-          "channel": "MONUMENTAL",
-          "views": 2209170,
-          "duration": 812.0,
-          "url": "https://www.youtube.com/watch?v=GMqy41xNL6g"
         }
       ],
       "top_yt_week": [
-        {
-          "id": "J3N5HewglNs",
-          "window": "week",
-          "genre_hint": "sports_underdog",
-          "title": "MVP | Animation Short Film inspired by Kobe Bryant",
-          "channel": "Fumi Studio",
-          "views": 240089198,
-          "duration": 230.0,
-          "url": "https://www.youtube.com/watch?v=J3N5HewglNs"
-        },
         {
           "id": "nTbA7qrEsP0",
           "window": "week",
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28684997,
+          "views": 28686819,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
@@ -322,7 +308,7 @@
           "genre_hint": "sports_underdog",
           "title": "Rocky (8/10) Movie CLIP - Training Montage (1976) HD",
           "channel": "Movieclips",
-          "views": 8647377,
+          "views": 8652779,
           "duration": 194.0,
           "url": "https://www.youtube.com/watch?v=_YYmfM2TfUA"
         },
@@ -332,7 +318,7 @@
           "genre_hint": "sports_underdog",
           "title": "RED",
           "channel": "Ritzy Animation",
-          "views": 6252112,
+          "views": 6254487,
           "duration": 170.0,
           "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
         },
@@ -342,9 +328,19 @@
           "genre_hint": "animated_cinema",
           "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
           "channel": "Jemartob",
-          "views": 5594890,
+          "views": 5595712,
           "duration": 21.0,
           "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
+        },
+        {
+          "id": "sLzgkUT7thU",
+          "window": "week",
+          "genre_hint": "world_indian_cinema",
+          "title": "That's my girl | Multifemale",
+          "channel": "Sofia 소피아",
+          "views": 4479750,
+          "duration": 205.0,
+          "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
         }
       ],
       "top_yt_month": [
@@ -354,7 +350,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1830350,
+          "views": 1833422,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -364,7 +360,7 @@
           "genre_hint": "superhero_scifi",
           "title": "Avengers Doomsday full movie | Fight Scene | Marvel Studio #doomsday #drdoom #avengers",
           "channel": "Hidden Explanation Room",
-          "views": 1747101,
+          "views": 1764671,
           "duration": 8918.0,
           "url": "https://www.youtube.com/watch?v=pfMEat9Kxjs"
         },
@@ -374,7 +370,7 @@
           "genre_hint": "superhero_scifi",
           "title": "MEMESDAY OF AVENGERS WAS STARTED | AVENGERS MEMESDAY | ",
           "channel": "ABHAY CINEX",
-          "views": 800481,
+          "views": 855371,
           "duration": 105.0,
           "url": "https://www.youtube.com/watch?v=u-KZg2Wx1jQ"
         },
@@ -384,102 +380,92 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 430887,
+          "views": 431293,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
-        },
-        {
-          "id": "JAVJH-udpc0",
-          "window": "month",
-          "genre_hint": "comedy_sitcom",
-          "title": "😎 Jethalal & Babita Ji Funny Moments 😂 | TMKOC Best Comedy Scenes | Taarak Mehta Ka Ooltah Chashmahm",
-          "channel": "Star  upsc 01",
-          "views": 192252,
-          "duration": 358.0,
-          "url": "https://www.youtube.com/watch?v=JAVJH-udpc0"
         }
       ],
       "genre_leaderboard": [
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1410.0,
+          "total_score": 1329.3,
           "top_topic": "Graham Greene",
-          "count": 80
+          "count": 73
         },
         {
           "genre": "superhero_scifi",
           "label": "Superhero & Sci-Fi",
-          "total_score": 923.4,
-          "top_topic": "Avengers",
-          "count": 37
+          "total_score": 578.7,
+          "top_topic": "Doomsday",
+          "count": 21
         },
         {
           "genre": "drama_prestige",
           "label": "Prestige Drama & Biopics",
-          "total_score": 473.6,
+          "total_score": 383.6,
           "top_topic": "Lines",
-          "count": 14
+          "count": 8
         },
         {
           "genre": "fantasy_mythology",
           "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 445.9,
-          "top_topic": "Cinematic",
-          "count": 14
+          "total_score": 344.3,
+          "top_topic": "Ancalagon the Black",
+          "count": 5
         },
         {
-          "genre": "world_indian_cinema",
-          "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 386.9,
-          "top_topic": "Villain",
-          "count": 10
+          "genre": "horror_mystery",
+          "label": "Horror & Psychological Mystery",
+          "total_score": 330.1,
+          "top_topic": "Changing",
+          "count": 9
         },
         {
           "genre": "sports_underdog",
           "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 265.0,
-          "top_topic": "Stop Acting",
+          "total_score": 300.0,
+          "top_topic": "Training Montage",
+          "count": 12
+        },
+        {
+          "genre": "world_indian_cinema",
+          "label": "Indian Cinema, K-Drama & Global Hits",
+          "total_score": 295.9,
+          "top_topic": "Shah Rukh Khan",
           "count": 8
         },
         {
           "genre": "animated_cinema",
           "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 259.2,
+          "total_score": 259.4,
           "top_topic": "Kung Fu Panda",
           "count": 7
         },
         {
           "genre": "comedy_sitcom",
           "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 203.9,
+          "total_score": 208.1,
           "top_topic": "Arrested Development",
-          "count": 9
+          "count": 8
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
           "total_score": 30.0,
-          "top_topic": "Billie Lourd Remembers Mom",
+          "top_topic": "Vanessa Paradis",
           "count": 2
-        },
-        {
-          "genre": "horror_mystery",
-          "label": "Horror & Psychological Mystery",
-          "total_score": 15.0,
-          "top_topic": "Indie Breakouts",
-          "count": 1
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 0.0,
-          "top_topic": "",
-          "count": 0
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
+          "total_score": 30.0,
+          "top_topic": "Transforms Sandra",
+          "count": 2
+        },
+        {
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
           "total_score": 0.0,
           "top_topic": "",
           "count": 0
@@ -578,7 +564,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Avengers",
+    "cinema_leader": "Doomsday",
     "tv_series_leader": "Suits",
     "mentalist_episode": 10,
     "song_trend_leader": "N/A"
