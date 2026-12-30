@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-29T10:42:00Z",
+  "last_3day_sync_utc": "2026-12-30T10:29:26Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,16 +28,16 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 1329.3,
-      "top_topic": "Graham Greene",
-      "count": 73
+      "total_score": 2160.3,
+      "top_topic": "Travis Scott",
+      "count": 106
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 578.7,
-      "top_topic": "Doomsday",
-      "count": 21
+      "total_score": 777.6,
+      "top_topic": "Avengers",
+      "count": 31
     },
     {
       "genre": "drama_prestige",
@@ -49,62 +49,62 @@
     {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 344.3,
+      "total_score": 374.3,
       "top_topic": "Ancalagon the Black",
+      "count": 7
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 283.0,
+      "top_topic": "Training Montage",
+      "count": 10
+    },
+    {
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+      "total_score": 277.0,
+      "top_topic": "Demon Slayer",
+      "count": 6
+    },
+    {
+      "genre": "comedy_sitcom",
+      "label": "Comedy, Sitcoms & Cast Memes",
+      "total_score": 273.4,
+      "top_topic": "Arrested Development",
       "count": 5
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 330.1,
-      "top_topic": "Changing",
-      "count": 9
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 300.0,
-      "top_topic": "Training Montage",
-      "count": 12
+      "total_score": 267.5,
+      "top_topic": "CLOSING TIME",
+      "count": 7
     },
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 295.9,
-      "top_topic": "Shah Rukh Khan",
-      "count": 8
+      "total_score": 211.3,
+      "top_topic": "Teach You a Lesson",
+      "count": 5
     },
     {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 259.4,
-      "top_topic": "Kung Fu Panda",
-      "count": 7
-    },
-    {
-      "genre": "comedy_sitcom",
-      "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 208.1,
-      "top_topic": "Arrested Development",
-      "count": 8
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 39.0,
+      "top_topic": "Corleone",
+      "count": 1
     },
     {
       "genre": "romance_teen_drama",
       "label": "Romance, Heartbreak & Teen Series",
       "total_score": 30.0,
-      "top_topic": "Vanessa Paradis",
+      "top_topic": "Up Festivals In",
       "count": 2
     },
     {
       "genre": "war_historical",
       "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 30.0,
-      "top_topic": "Transforms Sandra",
-      "count": 2
-    },
-    {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
@@ -112,14 +112,39 @@
   ],
   "live_3day_top_topics": [
     {
+      "topic": "Avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "format": "edit_ranking",
+      "score": 92.37,
+      "sources": [
+        "JoBlo",
+        "WSYR",
+        "YT-Week"
+      ]
+    },
+    {
       "topic": "Doomsday",
       "genre": "superhero_scifi",
       "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 90.32,
+      "score": 88.37,
       "sources": [
+        "JoBlo",
         "THR",
-        "YT-Month",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Demon Slayer",
+      "genre": "animated_cinema",
+      "subcategory": "animated_peak_edit_ranking",
+      "format": "edit_ranking",
+      "score": 82.0,
+      "sources": [
+        "IMDb",
+        "The Japan Times",
+        "Variety",
         "YT-Week"
       ]
     },
@@ -172,18 +197,6 @@
       ]
     },
     {
-      "topic": "Avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 79.32,
-      "sources": [
-        "WSYR",
-        "YT-Month",
-        "YT-Week"
-      ]
-    },
-    {
       "topic": "Ancalagon the Black",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
@@ -228,56 +241,46 @@
       ]
     },
     {
-      "topic": "Avengers Doomsday",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
+      "topic": "Arrested Development",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
-      "score": 66.0,
-      "sources": [
-        "The Walt Disney Company",
-        "Variety",
-        "YT-Month"
-      ]
-    },
-    {
-      "topic": "True Myth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 64.28,
+      "score": 70.0,
       "sources": [
         "YT-Today",
         "YT-Week"
       ]
     },
     {
-      "topic": "Graham Greene",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Chosen",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
       "format": "edit_ranking",
-      "score": 45.75,
+      "score": 70.0,
       "sources": [
-        "YT-Today"
+        "YT-Today",
+        "YT-Week"
       ]
     },
     {
-      "topic": "Adrian Pasdar",
+      "topic": "Travis Scott",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 45.75,
+      "score": 70.0,
       "sources": [
-        "YT-Today"
+        "YT-Today",
+        "YT-Week"
       ]
     },
     {
-      "topic": "Amick",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
+      "topic": "Teach You a Lesson",
+      "genre": "world_indian_cinema",
+      "subcategory": "indian_cinema_mass_edits",
       "format": "edit_ranking",
-      "score": 45.75,
+      "score": 65.68,
       "sources": [
-        "YT-Today"
+        "YT-Week"
       ]
     }
   ],

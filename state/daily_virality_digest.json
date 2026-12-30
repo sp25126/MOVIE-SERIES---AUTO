@@ -1,36 +1,88 @@
 {
-  "scan_time_utc": "2026-12-29T10:42:00Z",
+  "scan_time_utc": "2026-12-30T10:29:26Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Doomsday",
+      "lead_winner": "Avengers",
       "lead_genre": "superhero_scifi",
-      "lead_score": 90.32,
+      "lead_score": 92.37,
       "top_candidates": [
+        {
+          "topic": "Avengers",
+          "genre": "superhero_scifi",
+          "subcategory": "superhero_edit_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "edit shorts",
+          "score": 92.37,
+          "horizons": {
+            "3d": 96.0,
+            "7d": 99.9,
+            "30d": 20.0,
+            "1y": 0.0
+          },
+          "yt_views": 610277,
+          "yt_hits": 1,
+          "reddit_hits": 0,
+          "sources": [
+            "JoBlo",
+            "WSYR",
+            "YT-Week"
+          ],
+          "headlines": [
+            "Independent Cortland movie theater gets international attention with recreated ‘Avengers’ end credits scene",
+            "Avengers: Doomsday director’s commentary coming to theaters"
+          ]
+        },
         {
           "topic": "Doomsday",
           "genre": "superhero_scifi",
           "subcategory": "superhero_edit_ranking",
           "recommended_format": "edit_ranking",
           "query_suffix": "edit shorts",
-          "score": 90.32,
+          "score": 88.37,
           "horizons": {
-            "3d": 95.9,
+            "3d": 96.0,
             "7d": 99.9,
-            "30d": 60.0,
+            "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 2366221,
-          "yt_hits": 2,
+          "yt_views": 610277,
+          "yt_hits": 1,
           "reddit_hits": 0,
           "sources": [
+            "JoBlo",
             "THR",
-            "YT-Month",
             "YT-Week"
           ],
           "headlines": [
             "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
-            "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews"
+            "Avengers: Doomsday director’s commentary coming to theaters"
+          ]
+        },
+        {
+          "topic": "Demon Slayer",
+          "genre": "animated_cinema",
+          "subcategory": "animated_peak_edit_ranking",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "edit 4k shorts",
+          "score": 82.0,
+          "horizons": {
+            "3d": 72.8,
+            "7d": 83.0,
+            "30d": 40.0,
+            "1y": 0.0
+          },
+          "yt_views": 4556045,
+          "yt_hits": 1,
+          "reddit_hits": 0,
+          "sources": [
+            "IMDb",
+            "The Japan Times",
+            "Variety",
+            "YT-Week"
+          ],
+          "headlines": [
+            "Sony Takes Down Viral AI-Generated ‘Demon Slayer’ Fan Movie Following Copyright Complaint"
           ]
         },
         {
@@ -46,7 +98,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1293879,
+          "yt_views": 1294946,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -69,7 +121,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1293879,
+          "yt_views": 1294946,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -92,7 +144,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1293879,
+          "yt_views": 1294946,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -115,7 +167,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1293879,
+          "yt_views": 1294946,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -124,31 +176,6 @@
             "YT-Week"
           ],
           "headlines": []
-        },
-        {
-          "topic": "Avengers",
-          "genre": "superhero_scifi",
-          "subcategory": "superhero_edit_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "edit shorts",
-          "score": 79.32,
-          "horizons": {
-            "3d": 71.9,
-            "7d": 81.9,
-            "30d": 80.0,
-            "1y": 0.0
-          },
-          "yt_views": 2366221,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "WSYR",
-            "YT-Month",
-            "YT-Week"
-          ],
-          "headlines": [
-            "Independent Cortland movie theater gets international attention with recreated ‘Avengers’ end credits scene"
-          ]
         },
         {
           "topic": "Ancalagon the Black",
@@ -163,7 +190,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3559666,
+          "yt_views": 3561494,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -185,7 +212,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3559666,
+          "yt_views": 3561494,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -207,30 +234,8 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3559666,
+          "yt_views": 3561494,
           "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "YT-Today",
-            "YT-Week"
-          ],
-          "headlines": []
-        },
-        {
-          "topic": "Cinematic",
-          "genre": "fantasy_mythology",
-          "subcategory": "mythology_epic_edits",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "epic edit shorts",
-          "score": 70.0,
-          "horizons": {
-            "3d": 100.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 3604400,
-          "yt_hits": 4,
           "reddit_hits": 0,
           "sources": [
             "YT-Today",
@@ -241,54 +246,54 @@
       ],
       "top_yt_today": [
         {
-          "id": "B0yDySwOBWU",
-          "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "WOUNDED | Full Action Thriller Movie | Mädchen Amick, Graham Greene, Adrian Pasdar",
-          "channel": "The Cinematics Movies",
-          "views": 18247033,
-          "duration": 5907.0,
-          "url": "https://www.youtube.com/watch?v=B0yDySwOBWU"
-        },
-        {
-          "id": "hs3paMLb9Qg",
-          "window": "today",
-          "genre_hint": "horror_mystery",
-          "title": "Ignore It - Short Horror Film ( Award Winning )",
-          "channel": "Grimoire Horror",
-          "views": 14198330,
-          "duration": 394.0,
-          "url": "https://www.youtube.com/watch?v=hs3paMLb9Qg"
-        },
-        {
-          "id": "EkwdYSn3Uws",
-          "window": "today",
-          "genre_hint": "horror_mystery",
-          "title": "Elf recut as a Thriller - Trailer Mix",
-          "channel": "CineFix",
-          "views": 9636833,
-          "duration": 135.0,
-          "url": "https://www.youtube.com/watch?v=EkwdYSn3Uws"
-        },
-        {
-          "id": "SdS15vKWsHo",
-          "window": "today",
-          "genre_hint": "horror_mystery",
-          "title": "The Changing Room - Short Horror Film",
-          "channel": "Grimoire Horror",
-          "views": 5805753,
-          "duration": 266.0,
-          "url": "https://www.youtube.com/watch?v=SdS15vKWsHo"
-        },
-        {
           "id": "hIbcd_Fncvw",
           "window": "today",
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5706974,
+          "views": 5707710,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
+        },
+        {
+          "id": "L7wCy1IOwOw",
+          "window": "today",
+          "genre_hint": "comedy_sitcom",
+          "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
+          "channel": "Comedy Bites",
+          "views": 3457412,
+          "duration": 588.0,
+          "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
+        },
+        {
+          "id": "xm6NjBngIx0",
+          "window": "today",
+          "genre_hint": "horror_mystery",
+          "title": "CLOSING TIME - Horror Short Film",
+          "channel": "Spencer Keller",
+          "views": 3233171,
+          "duration": 469.0,
+          "url": "https://www.youtube.com/watch?v=xm6NjBngIx0"
+        },
+        {
+          "id": "Gm7fYVXxu5o",
+          "window": "today",
+          "genre_hint": "action_thriller",
+          "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
+          "channel": "Rotten Tomatoes Coming Soon",
+          "views": 3228869,
+          "duration": 38.0,
+          "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
+        },
+        {
+          "id": "FpD9YReYJZQ",
+          "window": "today",
+          "genre_hint": "drama_prestige",
+          "title": "The Coldest Advice ever given to MAN 👨 ",
+          "channel": "King Ben",
+          "views": 1836376,
+          "duration": 75.0,
+          "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         }
       ],
       "top_yt_week": [
@@ -298,9 +303,29 @@
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28686819,
+          "views": 28688853,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
+        },
+        {
+          "id": "GQvo6P0squA",
+          "window": "week",
+          "genre_hint": "action_thriller",
+          "title": "Hardin and Tessa Lake Scene | After (2019) | Movie Clip 4K",
+          "channel": "VVS Films",
+          "views": 22361844,
+          "duration": 297.0,
+          "url": "https://www.youtube.com/watch?v=GQvo6P0squA"
+        },
+        {
+          "id": "4v1fSOmZ7Yw",
+          "window": "week",
+          "genre_hint": "action_thriller",
+          "title": "Challengers (2024) 4K - Are We Talking About Tennis? (4/10) | Movieclips",
+          "channel": "Movieclips",
+          "views": 10191932,
+          "duration": 189.0,
+          "url": "https://www.youtube.com/watch?v=4v1fSOmZ7Yw"
         },
         {
           "id": "_YYmfM2TfUA",
@@ -308,39 +333,19 @@
           "genre_hint": "sports_underdog",
           "title": "Rocky (8/10) Movie CLIP - Training Montage (1976) HD",
           "channel": "Movieclips",
-          "views": 8652779,
+          "views": 8658468,
           "duration": 194.0,
           "url": "https://www.youtube.com/watch?v=_YYmfM2TfUA"
         },
         {
-          "id": "7Kf2ozcdk3o",
+          "id": "tTAmxz0p16k",
           "window": "week",
           "genre_hint": "sports_underdog",
-          "title": "RED",
-          "channel": "Ritzy Animation",
-          "views": 6254487,
-          "duration": 170.0,
-          "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
-        },
-        {
-          "id": "7fmW9faGDDI",
-          "window": "week",
-          "genre_hint": "animated_cinema",
-          "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
-          "channel": "Jemartob",
-          "views": 5595712,
-          "duration": 21.0,
-          "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
-        },
-        {
-          "id": "sLzgkUT7thU",
-          "window": "week",
-          "genre_hint": "world_indian_cinema",
-          "title": "That's my girl | Multifemale",
-          "channel": "Sofia 소피아",
-          "views": 4479750,
-          "duration": 205.0,
-          "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
+          "title": "Creed III Training Montage Scene",
+          "channel": "The Wizard",
+          "views": 6627602,
+          "duration": 292.0,
+          "url": "https://www.youtube.com/watch?v=tTAmxz0p16k"
         }
       ],
       "top_yt_month": [
@@ -350,19 +355,9 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1833422,
+          "views": 1836376,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
-        },
-        {
-          "id": "pfMEat9Kxjs",
-          "window": "month",
-          "genre_hint": "superhero_scifi",
-          "title": "Avengers Doomsday full movie | Fight Scene | Marvel Studio #doomsday #drdoom #avengers",
-          "channel": "Hidden Explanation Room",
-          "views": 1764671,
-          "duration": 8918.0,
-          "url": "https://www.youtube.com/watch?v=pfMEat9Kxjs"
         },
         {
           "id": "u-KZg2Wx1jQ",
@@ -370,7 +365,7 @@
           "genre_hint": "superhero_scifi",
           "title": "MEMESDAY OF AVENGERS WAS STARTED | AVENGERS MEMESDAY | ",
           "channel": "ABHAY CINEX",
-          "views": 855371,
+          "views": 931758,
           "duration": 105.0,
           "url": "https://www.youtube.com/watch?v=u-KZg2Wx1jQ"
         },
@@ -380,7 +375,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 431293,
+          "views": 431661,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         }
@@ -389,16 +384,16 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 1329.3,
-          "top_topic": "Graham Greene",
-          "count": 73
+          "total_score": 2160.3,
+          "top_topic": "Travis Scott",
+          "count": 106
         },
         {
           "genre": "superhero_scifi",
           "label": "Superhero & Sci-Fi",
-          "total_score": 578.7,
-          "top_topic": "Doomsday",
-          "count": 21
+          "total_score": 777.6,
+          "top_topic": "Avengers",
+          "count": 31
         },
         {
           "genre": "drama_prestige",
@@ -410,62 +405,62 @@
         {
           "genre": "fantasy_mythology",
           "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 344.3,
+          "total_score": 374.3,
           "top_topic": "Ancalagon the Black",
+          "count": 7
+        },
+        {
+          "genre": "sports_underdog",
+          "label": "Sports Movies, Boxing, Racing & Comebacks",
+          "total_score": 283.0,
+          "top_topic": "Training Montage",
+          "count": 10
+        },
+        {
+          "genre": "animated_cinema",
+          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
+          "total_score": 277.0,
+          "top_topic": "Demon Slayer",
+          "count": 6
+        },
+        {
+          "genre": "comedy_sitcom",
+          "label": "Comedy, Sitcoms & Cast Memes",
+          "total_score": 273.4,
+          "top_topic": "Arrested Development",
           "count": 5
         },
         {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 330.1,
-          "top_topic": "Changing",
-          "count": 9
-        },
-        {
-          "genre": "sports_underdog",
-          "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 300.0,
-          "top_topic": "Training Montage",
-          "count": 12
+          "total_score": 267.5,
+          "top_topic": "CLOSING TIME",
+          "count": 7
         },
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 295.9,
-          "top_topic": "Shah Rukh Khan",
-          "count": 8
+          "total_score": 211.3,
+          "top_topic": "Teach You a Lesson",
+          "count": 5
         },
         {
-          "genre": "animated_cinema",
-          "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-          "total_score": 259.4,
-          "top_topic": "Kung Fu Panda",
-          "count": 7
-        },
-        {
-          "genre": "comedy_sitcom",
-          "label": "Comedy, Sitcoms & Cast Memes",
-          "total_score": 208.1,
-          "top_topic": "Arrested Development",
-          "count": 8
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 39.0,
+          "top_topic": "Corleone",
+          "count": 1
         },
         {
           "genre": "romance_teen_drama",
           "label": "Romance, Heartbreak & Teen Series",
           "total_score": 30.0,
-          "top_topic": "Vanessa Paradis",
+          "top_topic": "Up Festivals In",
           "count": 2
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
-          "total_score": 30.0,
-          "top_topic": "Transforms Sandra",
-          "count": 2
-        },
-        {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
           "total_score": 0.0,
           "top_topic": "",
           "count": 0
@@ -564,7 +559,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Doomsday",
+    "cinema_leader": "Avengers",
     "tv_series_leader": "Suits",
     "mentalist_episode": 10,
     "song_trend_leader": "N/A"
