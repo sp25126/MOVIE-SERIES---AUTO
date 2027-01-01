@@ -1,64 +1,12 @@
 {
-  "scan_time_utc": "2026-12-31T10:29:06Z",
+  "scan_time_utc": "2027-01-01T10:52:19Z",
   "categories": {
     "cinema": {
       "status": "success",
-      "lead_winner": "Doom",
-      "lead_genre": "superhero_scifi",
-      "lead_score": 88.4,
+      "lead_winner": "Demon Slayer",
+      "lead_genre": "animated_cinema",
+      "lead_score": 82.0,
       "top_candidates": [
-        {
-          "topic": "Doom",
-          "genre": "superhero_scifi",
-          "subcategory": "superhero_edit_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "edit shorts",
-          "score": 88.4,
-          "horizons": {
-            "3d": 96.0,
-            "7d": 100.0,
-            "30d": 0.0,
-            "1y": 0.0
-          },
-          "yt_views": 617288,
-          "yt_hits": 1,
-          "reddit_hits": 0,
-          "sources": [
-            "JoBlo",
-            "THR",
-            "YT-Week"
-          ],
-          "headlines": [
-            "Original Doctor Doom Actor Calls for Release and Restoration of Shelved 1994 ‘Fantastic Four’ Film",
-            "Original Doctor Doom calls for release of shelved Fantastic Four movie"
-          ]
-        },
-        {
-          "topic": "Avengers",
-          "genre": "superhero_scifi",
-          "subcategory": "superhero_edit_ranking",
-          "recommended_format": "edit_ranking",
-          "query_suffix": "edit shorts",
-          "score": 88.33,
-          "horizons": {
-            "3d": 72.0,
-            "7d": 82.0,
-            "30d": 74.6,
-            "1y": 0.0
-          },
-          "yt_views": 1062750,
-          "yt_hits": 2,
-          "reddit_hits": 0,
-          "sources": [
-            "ScreenRant",
-            "WSYR",
-            "YT-Month",
-            "YT-Week"
-          ],
-          "headlines": [
-            "From Avengers: Secret Wars To Frozen 3, These 2027 Blockbusters Could Make Box Office History"
-          ]
-        },
         {
           "topic": "Demon Slayer",
           "genre": "animated_cinema",
@@ -72,7 +20,7 @@
             "30d": 40.0,
             "1y": 0.0
           },
-          "yt_views": 4556577,
+          "yt_views": 4557177,
           "yt_hits": 1,
           "reddit_hits": 0,
           "sources": [
@@ -98,7 +46,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1296144,
+          "yt_views": 1297308,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -121,7 +69,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1296144,
+          "yt_views": 1297308,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -144,7 +92,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1296144,
+          "yt_views": 1297308,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -167,7 +115,7 @@
             "30d": 54.5,
             "1y": 0.0
           },
-          "yt_views": 1296144,
+          "yt_views": 1297308,
           "yt_hits": 3,
           "reddit_hits": 0,
           "sources": [
@@ -190,7 +138,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3563568,
+          "yt_views": 3565962,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -212,7 +160,7 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3563568,
+          "yt_views": 3565962,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -234,7 +182,51 @@
             "30d": 0.0,
             "1y": 0.0
           },
-          "yt_views": 3563568,
+          "yt_views": 3565962,
+          "yt_hits": 2,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "Cinematic",
+          "genre": "fantasy_mythology",
+          "subcategory": "mythology_epic_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "epic edit shorts",
+          "score": 70.0,
+          "horizons": {
+            "3d": 100.0,
+            "7d": 100.0,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 3610696,
+          "yt_hits": 4,
+          "reddit_hits": 0,
+          "sources": [
+            "YT-Today",
+            "YT-Week"
+          ],
+          "headlines": []
+        },
+        {
+          "topic": "True Myth",
+          "genre": "fantasy_mythology",
+          "subcategory": "mythology_epic_edits",
+          "recommended_format": "edit_ranking",
+          "query_suffix": "epic edit shorts",
+          "score": 64.28,
+          "horizons": {
+            "3d": 94.1,
+            "7d": 88.7,
+            "30d": 0.0,
+            "1y": 0.0
+          },
+          "yt_views": 44734,
           "yt_hits": 2,
           "reddit_hits": 0,
           "sources": [
@@ -246,22 +238,12 @@
       ],
       "top_yt_today": [
         {
-          "id": "B0yDySwOBWU",
-          "window": "today",
-          "genre_hint": "action_thriller",
-          "title": "WOUNDED | Full Action Thriller Movie | Mädchen Amick, Graham Greene, Adrian Pasdar",
-          "channel": "The Cinematics Movies",
-          "views": 18306823,
-          "duration": 5907.0,
-          "url": "https://www.youtube.com/watch?v=B0yDySwOBWU"
-        },
-        {
           "id": "hIbcd_Fncvw",
           "window": "today",
           "genre_hint": "comedy_sitcom",
           "title": "the office try not to laugh challenge | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 5708349,
+          "views": 5709014,
           "duration": 501.0,
           "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
         },
@@ -271,7 +253,7 @@
           "genre_hint": "comedy_sitcom",
           "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
           "channel": "Comedy Bites",
-          "views": 3459014,
+          "views": 3460397,
           "duration": 588.0,
           "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
         },
@@ -281,19 +263,29 @@
           "genre_hint": "action_thriller",
           "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
           "channel": "Rotten Tomatoes Coming Soon",
-          "views": 3229398,
+          "views": 3229940,
           "duration": 38.0,
           "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
         },
         {
-          "id": "czG9Xh5tGa0",
+          "id": "RmGd3UnxqlM",
           "window": "today",
           "genre_hint": "action_thriller",
-          "title": "Shagird Thriller Scene - The order is to finish you - Nana Patekar Action Scene - HD",
-          "channel": "Bollywood Climax",
-          "views": 2796597,
-          "duration": 1036.0,
-          "url": "https://www.youtube.com/watch?v=czG9Xh5tGa0"
+          "title": "\"Never Underestimate Me!\" | Retta Thala Action Thriller Climax Scene | Latest South Movie",
+          "channel": "South Hits",
+          "views": 2768442,
+          "duration": 1032.0,
+          "url": "https://www.youtube.com/watch?v=RmGd3UnxqlM"
+        },
+        {
+          "id": "FpD9YReYJZQ",
+          "window": "today",
+          "genre_hint": "drama_prestige",
+          "title": "The Coldest Advice ever given to MAN 👨 ",
+          "channel": "King Ben",
+          "views": 1840372,
+          "duration": 75.0,
+          "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         }
       ],
       "top_yt_week": [
@@ -303,7 +295,7 @@
           "genre_hint": "action_thriller",
           "title": "Battleship | The Final Battle in 4K HDR",
           "channel": "Universal Pictures",
-          "views": 111989969,
+          "views": 112010652,
           "duration": 620.0,
           "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
         },
@@ -313,19 +305,29 @@
           "genre_hint": "animated_cinema",
           "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
           "channel": "Ash Edits",
-          "views": 28690837,
+          "views": 28692863,
           "duration": 13.0,
           "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
         },
         {
-          "id": "HK6_l3xjPBg",
+          "id": "ju0DMF4Vhfc",
           "window": "week",
           "genre_hint": "action_thriller",
-          "title": "SONIC Vs ROBOTNIK Best Action Scenes 4K ᴴᴰ",
-          "channel": " Boxoffice ANIMATION ☆ Movie Scenes ",
-          "views": 25101881,
-          "duration": 605.0,
-          "url": "https://www.youtube.com/watch?v=HK6_l3xjPBg"
+          "title": "All the Best Scenes from The Super Mario Bros. Movie 🌀 4K",
+          "channel": "Boxoffice Movie Scenes",
+          "views": 21568969,
+          "duration": 608.0,
+          "url": "https://www.youtube.com/watch?v=ju0DMF4Vhfc"
+        },
+        {
+          "id": "_HZbkdEggHI",
+          "window": "week",
+          "genre_hint": "crime_mafia",
+          "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
+          "channel": "Insider",
+          "views": 16288430,
+          "duration": 503.0,
+          "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
         },
         {
           "id": "9YNoIdwrFWQ",
@@ -333,19 +335,9 @@
           "genre_hint": "action_thriller",
           "title": "7 Scenes that made John Wick's LORE Legendary ⚡ 4K",
           "channel": "Boxoffice ACTION",
-          "views": 12283380,
+          "views": 12292978,
           "duration": 1411.0,
           "url": "https://www.youtube.com/watch?v=9YNoIdwrFWQ"
-        },
-        {
-          "id": "_YYmfM2TfUA",
-          "window": "week",
-          "genre_hint": "sports_underdog",
-          "title": "Rocky (8/10) Movie CLIP - Training Montage (1976) HD",
-          "channel": "Movieclips",
-          "views": 8664227,
-          "duration": 194.0,
-          "url": "https://www.youtube.com/watch?v=_YYmfM2TfUA"
         }
       ],
       "top_yt_month": [
@@ -355,7 +347,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Advice ever given to MAN 👨 ",
           "channel": "King Ben",
-          "views": 1838475,
+          "views": 1840372,
           "duration": 75.0,
           "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
         },
@@ -365,9 +357,19 @@
           "genre_hint": "superhero_scifi",
           "title": "MEMESDAY OF AVENGERS WAS STARTED | AVENGERS MEMESDAY | ",
           "channel": "ABHAY CINEX",
-          "views": 1030722,
+          "views": 1144591,
           "duration": 105.0,
           "url": "https://www.youtube.com/watch?v=u-KZg2Wx1jQ"
+        },
+        {
+          "id": "tkkFeFcmTjU",
+          "window": "month",
+          "genre_hint": "horror_mystery",
+          "title": "Naughty or Nice | Short Horror Film",
+          "channel": "ACMofficial",
+          "views": 727335,
+          "duration": 240.0,
+          "url": "https://www.youtube.com/watch?v=tkkFeFcmTjU"
         },
         {
           "id": "hvIvzoSwR_Q",
@@ -375,7 +377,7 @@
           "genre_hint": "superhero_scifi",
           "title": "Avengers Endgame But It's Edited Like Doomsday",
           "channel": "Hickmeister",
-          "views": 445462,
+          "views": 473068,
           "duration": 64.0,
           "url": "https://www.youtube.com/watch?v=hvIvzoSwR_Q"
         },
@@ -385,7 +387,7 @@
           "genre_hint": "drama_prestige",
           "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
           "channel": "FX Networks",
-          "views": 432048,
+          "views": 432436,
           "duration": 239.0,
           "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
         }
@@ -394,37 +396,37 @@
         {
           "genre": "action_thriller",
           "label": "Action, Spy & Crime Thriller",
-          "total_score": 2181.1,
-          "top_topic": "Clint Eastwood",
-          "count": 121
+          "total_score": 2408.8,
+          "top_topic": "Mario",
+          "count": 114
         },
         {
-          "genre": "superhero_scifi",
-          "label": "Superhero & Sci-Fi",
-          "total_score": 495.9,
-          "top_topic": "Doom",
-          "count": 20
-        },
-        {
-          "genre": "fantasy_mythology",
-          "label": "Epic Fantasy, Historical & Mythology",
-          "total_score": 428.3,
-          "top_topic": "Ancalagon the Black",
-          "count": 8
+          "genre": "crime_mafia",
+          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+          "total_score": 570.6,
+          "top_topic": "Down",
+          "count": 14
         },
         {
           "genre": "drama_prestige",
           "label": "Prestige Drama & Biopics",
-          "total_score": 422.6,
+          "total_score": 383.6,
           "top_topic": "Lines",
-          "count": 9
+          "count": 8
         },
         {
-          "genre": "sports_underdog",
-          "label": "Sports Movies, Boxing, Racing & Comebacks",
-          "total_score": 304.0,
-          "top_topic": "Training Montage",
-          "count": 10
+          "genre": "fantasy_mythology",
+          "label": "Epic Fantasy, Historical & Mythology",
+          "total_score": 374.3,
+          "top_topic": "Ancalagon the Black",
+          "count": 7
+        },
+        {
+          "genre": "superhero_scifi",
+          "label": "Superhero & Sci-Fi",
+          "total_score": 277.2,
+          "top_topic": "Avengers",
+          "count": 16
         },
         {
           "genre": "animated_cinema",
@@ -436,9 +438,16 @@
         {
           "genre": "world_indian_cinema",
           "label": "Indian Cinema, K-Drama & Global Hits",
-          "total_score": 193.9,
+          "total_score": 273.1,
           "top_topic": "Shah Rukh Khan",
-          "count": 6
+          "count": 7
+        },
+        {
+          "genre": "sports_underdog",
+          "label": "Sports Movies, Boxing, Racing & Comebacks",
+          "total_score": 217.0,
+          "top_topic": "Creed III Training Montage",
+          "count": 9
         },
         {
           "genre": "comedy_sitcom",
@@ -448,29 +457,22 @@
           "count": 5
         },
         {
-          "genre": "crime_mafia",
-          "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-          "total_score": 78.0,
-          "top_topic": "AURA TROLL",
-          "count": 2
-        },
-        {
           "genre": "horror_mystery",
           "label": "Horror & Psychological Mystery",
-          "total_score": 15.0,
+          "total_score": 37.6,
           "top_topic": "Fan Movie Following Copyright",
-          "count": 1
-        },
-        {
-          "genre": "romance_teen_drama",
-          "label": "Romance, Heartbreak & Teen Series",
-          "total_score": 0.0,
-          "top_topic": "",
-          "count": 0
+          "count": 3
         },
         {
           "genre": "war_historical",
           "label": "War Epics, Battles & Historical Biopics",
+          "total_score": 30.0,
+          "top_topic": "Real Housewives",
+          "count": 2
+        },
+        {
+          "genre": "romance_teen_drama",
+          "label": "Romance, Heartbreak & Teen Series",
           "total_score": 0.0,
           "top_topic": "",
           "count": 0
@@ -569,7 +571,7 @@
     }
   },
   "summary": {
-    "cinema_leader": "Doom",
+    "cinema_leader": "Demon Slayer",
     "tv_series_leader": "Suits",
     "mentalist_episode": 10,
     "song_trend_leader": "N/A"

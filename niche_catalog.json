@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2026-12-31T10:29:06Z",
+  "last_3day_sync_utc": "2027-01-01T10:52:19Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,37 +28,37 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2181.1,
-      "top_topic": "Clint Eastwood",
-      "count": 121
+      "total_score": 2408.8,
+      "top_topic": "Mario",
+      "count": 114
     },
     {
-      "genre": "superhero_scifi",
-      "label": "Superhero & Sci-Fi",
-      "total_score": 495.9,
-      "top_topic": "Doom",
-      "count": 20
-    },
-    {
-      "genre": "fantasy_mythology",
-      "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 428.3,
-      "top_topic": "Ancalagon the Black",
-      "count": 8
+      "genre": "crime_mafia",
+      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
+      "total_score": 570.6,
+      "top_topic": "Down",
+      "count": 14
     },
     {
       "genre": "drama_prestige",
       "label": "Prestige Drama & Biopics",
-      "total_score": 422.6,
+      "total_score": 383.6,
       "top_topic": "Lines",
-      "count": 9
+      "count": 8
     },
     {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 304.0,
-      "top_topic": "Training Montage",
-      "count": 10
+      "genre": "fantasy_mythology",
+      "label": "Epic Fantasy, Historical & Mythology",
+      "total_score": 374.3,
+      "top_topic": "Ancalagon the Black",
+      "count": 7
+    },
+    {
+      "genre": "superhero_scifi",
+      "label": "Superhero & Sci-Fi",
+      "total_score": 277.2,
+      "top_topic": "Avengers",
+      "count": 16
     },
     {
       "genre": "animated_cinema",
@@ -70,9 +70,16 @@
     {
       "genre": "world_indian_cinema",
       "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 193.9,
+      "total_score": 273.1,
       "top_topic": "Shah Rukh Khan",
-      "count": 6
+      "count": 7
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 217.0,
+      "top_topic": "Creed III Training Montage",
+      "count": 9
     },
     {
       "genre": "comedy_sitcom",
@@ -82,18 +89,18 @@
       "count": 5
     },
     {
-      "genre": "crime_mafia",
-      "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 78.0,
-      "top_topic": "AURA TROLL",
-      "count": 2
-    },
-    {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 15.0,
+      "total_score": 37.6,
       "top_topic": "Fan Movie Following Copyright",
-      "count": 1
+      "count": 3
+    },
+    {
+      "genre": "war_historical",
+      "label": "War Epics, Battles & Historical Biopics",
+      "total_score": 30.0,
+      "top_topic": "Real Housewives",
+      "count": 2
     },
     {
       "genre": "romance_teen_drama",
@@ -101,41 +108,9 @@
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
-    },
-    {
-      "genre": "war_historical",
-      "label": "War Epics, Battles & Historical Biopics",
-      "total_score": 0.0,
-      "top_topic": "",
-      "count": 0
     }
   ],
   "live_3day_top_topics": [
-    {
-      "topic": "Doom",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 88.4,
-      "sources": [
-        "JoBlo",
-        "THR",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 88.33,
-      "sources": [
-        "ScreenRant",
-        "WSYR",
-        "YT-Month",
-        "YT-Week"
-      ]
-    },
     {
       "topic": "Demon Slayer",
       "genre": "animated_cinema",
@@ -253,19 +228,41 @@
       ]
     },
     {
-      "topic": "Clint Eastwood",
+      "topic": "Mario",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
-      "score": 54.0,
+      "score": 64.0,
       "sources": [
-        "ABC7 Bay Area",
-        "Collider",
-        "THR"
+        "Animation Magazine",
+        "YT-Week"
       ]
     },
     {
-      "topic": "Graham Greene",
+      "topic": "Down",
+      "genre": "crime_mafia",
+      "subcategory": "crime_coldest_boss_ranking",
+      "format": "edit_ranking",
+      "score": 64.0,
+      "sources": [
+        "IMDb",
+        "YT-Week"
+      ]
+    },
+    {
+      "topic": "Avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "format": "edit_ranking",
+      "score": 49.98,
+      "sources": [
+        "JoBlo",
+        "WSYR",
+        "YT-Month"
+      ]
+    },
+    {
+      "topic": "Extraction",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
@@ -275,7 +272,7 @@
       ]
     },
     {
-      "topic": "Adrian Pasdar",
+      "topic": "Guard",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
