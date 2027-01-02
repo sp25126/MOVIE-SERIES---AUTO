@@ -1,101 +1,101 @@
 {
-  "scan_time_utc": "2027-01-01T10:52:19Z",
+  "scan_time_utc": "2027-01-02T10:06:22Z",
   "winner": {
-    "topic": "Demon Slayer",
-    "genre": "animated_cinema",
-    "subcategory": "animated_peak_edit_ranking",
+    "topic": "Avengers",
+    "genre": "superhero_scifi",
+    "subcategory": "superhero_edit_ranking",
     "recommended_format": "edit_ranking",
-    "query_suffix": "edit 4k shorts",
-    "score": 82.0,
+    "query_suffix": "edit shorts",
+    "score": 110.0,
     "horizons": {
-      "3d": 72.8,
-      "7d": 83.0,
-      "30d": 40.0,
+      "3d": 100.0,
+      "7d": 100.0,
+      "30d": 100.0,
       "1y": 0.0
     },
-    "yt_views": 4557177,
-    "yt_hits": 1,
+    "yt_views": 12467002,
+    "yt_hits": 4,
     "reddit_hits": 0,
     "sources": [
-      "IMDb",
-      "The Japan Times",
-      "Variety",
-      "YT-Week"
+      "JoBlo",
+      "WSYR",
+      "YT-Month",
+      "YT-Today"
     ],
     "headlines": [
-      "Sony Takes Down Viral AI-Generated ‘Demon Slayer’ Fan Movie Following Copyright Complaint"
+      "Avengers: Doomsday Soars Past $700 Million, but Is Dune: Part Three Falling Short?"
     ]
   },
   "genre_leaderboard": [
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2408.8,
-      "top_topic": "Mario",
-      "count": 114
+      "total_score": 2101.3,
+      "top_topic": "Extraction",
+      "count": 112
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 570.6,
+      "total_score": 569.9,
       "top_topic": "Down",
       "count": 14
     },
     {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 383.6,
-      "top_topic": "Lines",
-      "count": 8
-    },
-    {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 374.3,
+      "total_score": 384.4,
       "top_topic": "Ancalagon the Black",
-      "count": 7
+      "count": 8
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 277.2,
+      "total_score": 376.4,
       "top_topic": "Avengers",
-      "count": 16
+      "count": 13
     },
     {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 277.0,
-      "top_topic": "Demon Slayer",
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 353.6,
+      "top_topic": "Lines",
       "count": 6
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 273.1,
-      "top_topic": "Shah Rukh Khan",
-      "count": 7
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 217.0,
-      "top_topic": "Creed III Training Montage",
-      "count": 9
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 163.3,
-      "top_topic": "Arrested Development",
-      "count": 5
+      "total_score": 304.1,
+      "top_topic": "Stealing My Jokes",
+      "count": 8
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 283.0,
+      "top_topic": "Training Montage",
+      "count": 10
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 139.1,
+      "top_topic": "Kdrama",
+      "count": 4
+    },
+    {
+      "genre": "romance_teen_drama",
+      "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 111.6,
+      "top_topic": "rimeer",
+      "count": 4
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 37.6,
-      "top_topic": "Fan Movie Following Copyright",
-      "count": 3
+      "total_score": 58.0,
+      "top_topic": "Demon Slayer",
+      "count": 2
     },
     {
       "genre": "war_historical",
@@ -105,8 +105,8 @@
       "count": 2
     },
     {
-      "genre": "romance_teen_drama",
-      "label": "Romance, Heartbreak & Teen Series",
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
@@ -114,29 +114,29 @@
   ],
   "top_topics": [
     {
-      "topic": "Demon Slayer",
-      "genre": "animated_cinema",
-      "subcategory": "animated_peak_edit_ranking",
+      "topic": "Avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
       "recommended_format": "edit_ranking",
-      "query_suffix": "edit 4k shorts",
-      "score": 82.0,
+      "query_suffix": "edit shorts",
+      "score": 110.0,
       "horizons": {
-        "3d": 72.8,
-        "7d": 83.0,
-        "30d": 40.0,
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 100.0,
         "1y": 0.0
       },
-      "yt_views": 4557177,
-      "yt_hits": 1,
+      "yt_views": 12467002,
+      "yt_hits": 4,
       "reddit_hits": 0,
       "sources": [
-        "IMDb",
-        "The Japan Times",
-        "Variety",
-        "YT-Week"
+        "JoBlo",
+        "WSYR",
+        "YT-Month",
+        "YT-Today"
       ],
       "headlines": [
-        "Sony Takes Down Viral AI-Generated ‘Demon Slayer’ Fan Movie Following Copyright Complaint"
+        "Avengers: Doomsday Soars Past $700 Million, but Is Dune: Part Three Falling Short?"
       ]
     },
     {
@@ -152,7 +152,7 @@
         "30d": 54.5,
         "1y": 0.0
       },
-      "yt_views": 1297308,
+      "yt_views": 1298580,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -175,7 +175,7 @@
         "30d": 54.5,
         "1y": 0.0
       },
-      "yt_views": 1297308,
+      "yt_views": 1298580,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -198,7 +198,7 @@
         "30d": 54.5,
         "1y": 0.0
       },
-      "yt_views": 1297308,
+      "yt_views": 1298580,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -221,7 +221,30 @@
         "30d": 54.5,
         "1y": 0.0
       },
-      "yt_views": 1297308,
+      "yt_views": 1298580,
+      "yt_hits": 3,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "edit shorts",
+      "score": 79.21,
+      "horizons": {
+        "3d": 100.0,
+        "7d": 100.0,
+        "30d": 46.0,
+        "1y": 0.0
+      },
+      "yt_views": 11978098,
       "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
@@ -244,7 +267,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3565962,
+      "yt_views": 3568454,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -266,7 +289,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3565962,
+      "yt_views": 3568454,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -288,7 +311,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3565962,
+      "yt_views": 3568454,
       "yt_hits": 2,
       "reddit_hits": 0,
       "sources": [
@@ -310,60 +333,14 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3610696,
-      "yt_hits": 4,
+      "yt_views": 3590821,
+      "yt_hits": 3,
       "reddit_hits": 0,
       "sources": [
         "YT-Today",
         "YT-Week"
       ],
       "headlines": []
-    },
-    {
-      "topic": "True Myth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "epic edit shorts",
-      "score": 64.28,
-      "horizons": {
-        "3d": 94.1,
-        "7d": 88.7,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 44734,
-      "yt_hits": 2,
-      "reddit_hits": 0,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ],
-      "headlines": []
-    },
-    {
-      "topic": "Mario",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "fight scene edit shorts",
-      "score": 64.0,
-      "horizons": {
-        "3d": 72.8,
-        "7d": 83.0,
-        "30d": 0.0,
-        "1y": 0.0
-      },
-      "yt_views": 21568969,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "Animation Magazine",
-        "YT-Week"
-      ],
-      "headlines": [
-        "2026 Box Office: 'Toy Story 5,' 'Super Mario Bros Galaxy Movie' and 'Minions & Monsters' Emerge as Top 3 Animated Pics of the Year"
-      ]
     },
     {
       "topic": "Down",
@@ -378,7 +355,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 1174026,
+      "yt_views": 1198950,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -387,31 +364,6 @@
       ],
       "headlines": [
         "Sony Takes Down Viral AI-Generated ‘Demon Slayer’ Fan Movie Following Copyright Complaint"
-      ]
-    },
-    {
-      "topic": "Avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "recommended_format": "edit_ranking",
-      "query_suffix": "edit shorts",
-      "score": 49.98,
-      "horizons": {
-        "3d": 24.0,
-        "7d": 18.0,
-        "30d": 74.9,
-        "1y": 0.0
-      },
-      "yt_views": 473068,
-      "yt_hits": 1,
-      "reddit_hits": 0,
-      "sources": [
-        "JoBlo",
-        "WSYR",
-        "YT-Month"
-      ],
-      "headlines": [
-        "Avengers: Doomsday Soars Past $700 Million, but Is Dune: Part Three Falling Short?"
       ]
     },
     {
@@ -427,7 +379,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3229940,
+      "yt_views": 3230515,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -448,7 +400,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3229940,
+      "yt_views": 3230515,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -469,7 +421,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3229940,
+      "yt_views": 3230515,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -490,7 +442,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 3229940,
+      "yt_views": 3230515,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -511,7 +463,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 2768442,
+      "yt_views": 2775188,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -532,7 +484,7 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 2768442,
+      "yt_views": 2775188,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -553,7 +505,49 @@
         "30d": 0.0,
         "1y": 0.0
       },
-      "yt_views": 2768442,
+      "yt_views": 2775188,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Climax",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "fight scene edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 2775188,
+      "yt_hits": 1,
+      "reddit_hits": 0,
+      "sources": [
+        "YT-Today"
+      ],
+      "headlines": []
+    },
+    {
+      "topic": "Stealing My Jokes",
+      "genre": "comedy_sitcom",
+      "subcategory": "funniest_character_ranking",
+      "recommended_format": "edit_ranking",
+      "query_suffix": "funny moments edit shorts",
+      "score": 45.75,
+      "horizons": {
+        "3d": 75.0,
+        "7d": 52.5,
+        "30d": 0.0,
+        "1y": 0.0
+      },
+      "yt_views": 1208908,
       "yt_hits": 1,
       "reddit_hits": 0,
       "sources": [
@@ -564,12 +558,22 @@
   ],
   "top_yt_today": [
     {
+      "id": "LN3FHaw7ZI8",
+      "window": "today",
+      "genre_hint": "superhero_scifi",
+      "title": "Avengers: Doomsday if it had 99% Rotten Tomatoes",
+      "channel": "TortillaDelta13",
+      "views": 5960314,
+      "duration": 39.0,
+      "url": "https://www.youtube.com/watch?v=LN3FHaw7ZI8"
+    },
+    {
       "id": "hIbcd_Fncvw",
       "window": "today",
       "genre_hint": "comedy_sitcom",
       "title": "the office try not to laugh challenge | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 5709014,
+      "views": 5709655,
       "duration": 501.0,
       "url": "https://www.youtube.com/watch?v=hIbcd_Fncvw"
     },
@@ -579,7 +583,7 @@
       "genre_hint": "comedy_sitcom",
       "title": "brooklyn nine-nine moments that have no business being this funny | Comedy Bites",
       "channel": "Comedy Bites",
-      "views": 3460397,
+      "views": 3462186,
       "duration": 588.0,
       "url": "https://www.youtube.com/watch?v=L7wCy1IOwOw"
     },
@@ -589,7 +593,7 @@
       "genre_hint": "action_thriller",
       "title": "Extraction Movie CLIP - Guard (2015) - Gina Carano Thriller HD",
       "channel": "Rotten Tomatoes Coming Soon",
-      "views": 3229940,
+      "views": 3230515,
       "duration": 38.0,
       "url": "https://www.youtube.com/watch?v=Gm7fYVXxu5o"
     },
@@ -599,7 +603,7 @@
       "genre_hint": "action_thriller",
       "title": "\"Never Underestimate Me!\" | Retta Thala Action Thriller Climax Scene | Latest South Movie",
       "channel": "South Hits",
-      "views": 2768442,
+      "views": 2775188,
       "duration": 1032.0,
       "url": "https://www.youtube.com/watch?v=RmGd3UnxqlM"
     },
@@ -609,19 +613,9 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1840372,
+      "views": 1842332,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
-    },
-    {
-      "id": "lFam4_Ip3DY",
-      "window": "today",
-      "genre_hint": "action_thriller",
-      "title": "Rogue Justice Full HD English Movie | Action Adventure Thriller Movie | Revenge Crime And Suspense",
-      "channel": "Titan Entertainment",
-      "views": 1797556,
-      "duration": 4967.0,
-      "url": "https://www.youtube.com/watch?v=lFam4_Ip3DY"
     },
     {
       "id": "sY5dFGjGkSk",
@@ -629,9 +623,19 @@
       "genre_hint": "fantasy_mythology",
       "title": "Ancalagon the Black – The Final Terror of Morgoth | Cinematic",
       "channel": "Tales Reforged",
-      "views": 1782981,
+      "views": 1784227,
       "duration": 192.0,
       "url": "https://www.youtube.com/watch?v=sY5dFGjGkSk"
+    },
+    {
+      "id": "e5cYfbjXl-8",
+      "window": "today",
+      "genre_hint": "comedy_sitcom",
+      "title": "Stealing My Jokes! | Key & Peele | Comedy Central Africa",
+      "channel": "Comedy Central Africa",
+      "views": 1208908,
+      "duration": 180.0,
+      "url": "https://www.youtube.com/watch?v=e5cYfbjXl-8"
     },
     {
       "id": "ZFdbh7oeQrU",
@@ -639,19 +643,9 @@
       "genre_hint": "comedy_sitcom",
       "title": "Arrested Development being the funniest sitcom ever (best clips compilation)",
       "channel": "edward bluth",
-      "views": 1159409,
+      "views": 1161212,
       "duration": 794.0,
       "url": "https://www.youtube.com/watch?v=ZFdbh7oeQrU"
-    },
-    {
-      "id": "ysHBpOUYwtg",
-      "window": "today",
-      "genre_hint": "superhero_scifi",
-      "title": "Jumper | Sci-Fi Action Short",
-      "channel": "Mikhail Parkhomenko",
-      "views": 513746,
-      "duration": 183.0,
-      "url": "https://www.youtube.com/watch?v=ysHBpOUYwtg"
     },
     {
       "id": "_O0FmrKHXWg",
@@ -659,41 +653,21 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
       "channel": "FX Networks",
-      "views": 432436,
+      "views": 432860,
       "duration": 239.0,
       "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
     }
   ],
   "top_yt_week": [
     {
-      "id": "nCqDdsZY7RA",
+      "id": "_2un1aU7mT0",
       "window": "week",
       "genre_hint": "action_thriller",
-      "title": "Battleship | The Final Battle in 4K HDR",
+      "title": "Nobody | The Bus Fight in 4K HDR",
       "channel": "Universal Pictures",
-      "views": 112010652,
-      "duration": 620.0,
-      "url": "https://www.youtube.com/watch?v=nCqDdsZY7RA"
-    },
-    {
-      "id": "nTbA7qrEsP0",
-      "window": "week",
-      "genre_hint": "animated_cinema",
-      "title": "THIS IS 4K ANIME | YOUR NAME 2160P 60FPS",
-      "channel": "Ash Edits",
-      "views": 28692863,
-      "duration": 13.0,
-      "url": "https://www.youtube.com/watch?v=nTbA7qrEsP0"
-    },
-    {
-      "id": "ju0DMF4Vhfc",
-      "window": "week",
-      "genre_hint": "action_thriller",
-      "title": "All the Best Scenes from The Super Mario Bros. Movie 🌀 4K",
-      "channel": "Boxoffice Movie Scenes",
-      "views": 21568969,
-      "duration": 608.0,
-      "url": "https://www.youtube.com/watch?v=ju0DMF4Vhfc"
+      "views": 62679303,
+      "duration": 460.0,
+      "url": "https://www.youtube.com/watch?v=_2un1aU7mT0"
     },
     {
       "id": "_HZbkdEggHI",
@@ -701,19 +675,29 @@
       "genre_hint": "crime_mafia",
       "title": "Ex-Mob Boss Rates 12 Mafia Movie Scenes | How Real Is It? | Insider",
       "channel": "Insider",
-      "views": 16288430,
+      "views": 16289230,
       "duration": 503.0,
       "url": "https://www.youtube.com/watch?v=_HZbkdEggHI"
     },
     {
-      "id": "9YNoIdwrFWQ",
+      "id": "sHaw-PAh-4E",
       "window": "week",
       "genre_hint": "action_thriller",
-      "title": "7 Scenes that made John Wick's LORE Legendary ⚡ 4K",
-      "channel": "Boxoffice ACTION",
-      "views": 12292978,
-      "duration": 1411.0,
-      "url": "https://www.youtube.com/watch?v=9YNoIdwrFWQ"
+      "title": "ALL the BEST Scenes from the Jason Bourne Trilogy ⚡ 4K",
+      "channel": "Boxoffice+",
+      "views": 11592426,
+      "duration": 1663.0,
+      "url": "https://www.youtube.com/watch?v=sHaw-PAh-4E"
+    },
+    {
+      "id": "_YYmfM2TfUA",
+      "window": "week",
+      "genre_hint": "sports_underdog",
+      "title": "Rocky (8/10) Movie CLIP - Training Montage (1976) HD",
+      "channel": "Movieclips",
+      "views": 8678544,
+      "duration": 194.0,
+      "url": "https://www.youtube.com/watch?v=_YYmfM2TfUA"
     },
     {
       "id": "tTAmxz0p16k",
@@ -721,29 +705,19 @@
       "genre_hint": "sports_underdog",
       "title": "Creed III Training Montage Scene",
       "channel": "The Wizard",
-      "views": 6639447,
+      "views": 6644574,
       "duration": 292.0,
       "url": "https://www.youtube.com/watch?v=tTAmxz0p16k"
     },
     {
-      "id": "7Kf2ozcdk3o",
+      "id": "LN3FHaw7ZI8",
       "window": "week",
-      "genre_hint": "sports_underdog",
-      "title": "RED",
-      "channel": "Ritzy Animation",
-      "views": 6260281,
-      "duration": 170.0,
-      "url": "https://www.youtube.com/watch?v=7Kf2ozcdk3o"
-    },
-    {
-      "id": "7fmW9faGDDI",
-      "window": "week",
-      "genre_hint": "animated_cinema",
-      "title": "[4K] Kung Fu Panda「Edit」(SDP Interlude)",
-      "channel": "Jemartob",
-      "views": 5598498,
-      "duration": 21.0,
-      "url": "https://www.youtube.com/watch?v=7fmW9faGDDI"
+      "genre_hint": "action_thriller",
+      "title": "Avengers: Doomsday if it had 99% Rotten Tomatoes",
+      "channel": "TortillaDelta13",
+      "views": 5960314,
+      "duration": 39.0,
+      "url": "https://www.youtube.com/watch?v=LN3FHaw7ZI8"
     },
     {
       "id": "zFW_w-46npE",
@@ -751,19 +725,39 @@
       "genre_hint": "action_thriller",
       "title": "All the Best FIGHTS from Gladiator 2 🌀 4K",
       "channel": "Boxoffice Movie Scenes",
-      "views": 5248053,
+      "views": 5256535,
       "duration": 602.0,
       "url": "https://www.youtube.com/watch?v=zFW_w-46npE"
     },
     {
-      "id": "k_CxMefC7mA",
+      "id": "sLzgkUT7thU",
       "window": "week",
-      "genre_hint": "animated_cinema",
-      "title": "D E M O N S - [Demon Slayer 4k edit]",
-      "channel": "eclips",
-      "views": 4557177,
-      "duration": 45.0,
-      "url": "https://www.youtube.com/watch?v=k_CxMefC7mA"
+      "genre_hint": "world_indian_cinema",
+      "title": "That's my girl | Multifemale",
+      "channel": "Sofia 소피아",
+      "views": 4499859,
+      "duration": 205.0,
+      "url": "https://www.youtube.com/watch?v=sLzgkUT7thU"
+    },
+    {
+      "id": "mb6q7GslMYo",
+      "window": "week",
+      "genre_hint": "world_indian_cinema",
+      "title": "GOD IS A WOMAN | INDIAN MULTIFEMALE EDIT",
+      "channel": "Btsly Edits",
+      "views": 3994886,
+      "duration": 165.0,
+      "url": "https://www.youtube.com/watch?v=mb6q7GslMYo"
+    },
+    {
+      "id": "mOwGBeS5QzM",
+      "window": "week",
+      "genre_hint": "action_thriller",
+      "title": "Top Gun Maverick | Goosebumps - Travis Scott | 4K 120fps",
+      "channel": "Andrew Gibson YT",
+      "views": 3316839,
+      "duration": 77.0,
+      "url": "https://www.youtube.com/watch?v=mOwGBeS5QzM"
     }
   ],
   "top_yt_month": [
@@ -773,7 +767,7 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Advice ever given to MAN 👨 ",
       "channel": "King Ben",
-      "views": 1840372,
+      "views": 1842332,
       "duration": 75.0,
       "url": "https://www.youtube.com/watch?v=FpD9YReYJZQ"
     },
@@ -783,19 +777,9 @@
       "genre_hint": "superhero_scifi",
       "title": "MEMESDAY OF AVENGERS WAS STARTED | AVENGERS MEMESDAY | ",
       "channel": "ABHAY CINEX",
-      "views": 1144591,
+      "views": 1224379,
       "duration": 105.0,
       "url": "https://www.youtube.com/watch?v=u-KZg2Wx1jQ"
-    },
-    {
-      "id": "tkkFeFcmTjU",
-      "window": "month",
-      "genre_hint": "horror_mystery",
-      "title": "Naughty or Nice | Short Horror Film",
-      "channel": "ACMofficial",
-      "views": 727335,
-      "duration": 240.0,
-      "url": "https://www.youtube.com/watch?v=tkkFeFcmTjU"
     },
     {
       "id": "hvIvzoSwR_Q",
@@ -803,7 +787,7 @@
       "genre_hint": "superhero_scifi",
       "title": "Avengers Endgame But It's Edited Like Doomsday",
       "channel": "Hickmeister",
-      "views": 473068,
+      "views": 488904,
       "duration": 64.0,
       "url": "https://www.youtube.com/watch?v=hvIvzoSwR_Q"
     },
@@ -813,9 +797,19 @@
       "genre_hint": "drama_prestige",
       "title": "The Coldest Lines and Deadliest Comebacks | Justified | FX",
       "channel": "FX Networks",
-      "views": 432436,
+      "views": 432860,
       "duration": 239.0,
       "url": "https://www.youtube.com/watch?v=_O0FmrKHXWg"
+    },
+    {
+      "id": "UUr8tLelKW4",
+      "window": "month",
+      "genre_hint": "superhero_scifi",
+      "title": "What if Loki's ending got edited like Avengers: Doomsday",
+      "channel": "Kyber_Edits",
+      "views": 57470,
+      "duration": 44.0,
+      "url": "https://www.youtube.com/watch?v=UUr8tLelKW4"
     },
     {
       "id": "XDuXyKmKtO0",
@@ -823,7 +817,7 @@
       "genre_hint": "superhero_scifi",
       "title": "MAKING AN AVENGERS: SECRET WARS MOVIE POSTER!!!",
       "channel": "Super Sonic Brian",
-      "views": 31424,
+      "views": 32695,
       "duration": 525.0,
       "url": "https://www.youtube.com/watch?v=XDuXyKmKtO0"
     }

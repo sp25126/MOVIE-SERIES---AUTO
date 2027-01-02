@@ -1,5 +1,5 @@
 {
-  "last_3day_sync_utc": "2027-01-01T10:52:19Z",
+  "last_3day_sync_utc": "2027-01-02T10:06:22Z",
   "recent_topics": [
     "Succession Finale",
     "Sherlock Holmes",
@@ -28,72 +28,72 @@
     {
       "genre": "action_thriller",
       "label": "Action, Spy & Crime Thriller",
-      "total_score": 2408.8,
-      "top_topic": "Mario",
-      "count": 114
+      "total_score": 2101.3,
+      "top_topic": "Extraction",
+      "count": 112
     },
     {
       "genre": "crime_mafia",
       "label": "Crime, Gangsters, Cartels & Legal Thrillers",
-      "total_score": 570.6,
+      "total_score": 569.9,
       "top_topic": "Down",
       "count": 14
     },
     {
-      "genre": "drama_prestige",
-      "label": "Prestige Drama & Biopics",
-      "total_score": 383.6,
-      "top_topic": "Lines",
-      "count": 8
-    },
-    {
       "genre": "fantasy_mythology",
       "label": "Epic Fantasy, Historical & Mythology",
-      "total_score": 374.3,
+      "total_score": 384.4,
       "top_topic": "Ancalagon the Black",
-      "count": 7
+      "count": 8
     },
     {
       "genre": "superhero_scifi",
       "label": "Superhero & Sci-Fi",
-      "total_score": 277.2,
+      "total_score": 376.4,
       "top_topic": "Avengers",
-      "count": 16
+      "count": 13
     },
     {
-      "genre": "animated_cinema",
-      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
-      "total_score": 277.0,
-      "top_topic": "Demon Slayer",
+      "genre": "drama_prestige",
+      "label": "Prestige Drama & Biopics",
+      "total_score": 353.6,
+      "top_topic": "Lines",
       "count": 6
-    },
-    {
-      "genre": "world_indian_cinema",
-      "label": "Indian Cinema, K-Drama & Global Hits",
-      "total_score": 273.1,
-      "top_topic": "Shah Rukh Khan",
-      "count": 7
-    },
-    {
-      "genre": "sports_underdog",
-      "label": "Sports Movies, Boxing, Racing & Comebacks",
-      "total_score": 217.0,
-      "top_topic": "Creed III Training Montage",
-      "count": 9
     },
     {
       "genre": "comedy_sitcom",
       "label": "Comedy, Sitcoms & Cast Memes",
-      "total_score": 163.3,
-      "top_topic": "Arrested Development",
-      "count": 5
+      "total_score": 304.1,
+      "top_topic": "Stealing My Jokes",
+      "count": 8
+    },
+    {
+      "genre": "sports_underdog",
+      "label": "Sports Movies, Boxing, Racing & Comebacks",
+      "total_score": 283.0,
+      "top_topic": "Training Montage",
+      "count": 10
+    },
+    {
+      "genre": "world_indian_cinema",
+      "label": "Indian Cinema, K-Drama & Global Hits",
+      "total_score": 139.1,
+      "top_topic": "Kdrama",
+      "count": 4
+    },
+    {
+      "genre": "romance_teen_drama",
+      "label": "Romance, Heartbreak & Teen Series",
+      "total_score": 111.6,
+      "top_topic": "rimeer",
+      "count": 4
     },
     {
       "genre": "horror_mystery",
       "label": "Horror & Psychological Mystery",
-      "total_score": 37.6,
-      "top_topic": "Fan Movie Following Copyright",
-      "count": 3
+      "total_score": 58.0,
+      "top_topic": "Demon Slayer",
+      "count": 2
     },
     {
       "genre": "war_historical",
@@ -103,8 +103,8 @@
       "count": 2
     },
     {
-      "genre": "romance_teen_drama",
-      "label": "Romance, Heartbreak & Teen Series",
+      "genre": "animated_cinema",
+      "label": "Animated Movies (Pixar, DreamWorks, Spider-Verse)",
       "total_score": 0.0,
       "top_topic": "",
       "count": 0
@@ -112,16 +112,16 @@
   ],
   "live_3day_top_topics": [
     {
-      "topic": "Demon Slayer",
-      "genre": "animated_cinema",
-      "subcategory": "animated_peak_edit_ranking",
+      "topic": "Avengers",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
       "format": "edit_ranking",
-      "score": 82.0,
+      "score": 110.0,
       "sources": [
-        "IMDb",
-        "The Japan Times",
-        "Variety",
-        "YT-Week"
+        "JoBlo",
+        "WSYR",
+        "YT-Month",
+        "YT-Today"
       ]
     },
     {
@@ -173,6 +173,18 @@
       ]
     },
     {
+      "topic": "Doomsday",
+      "genre": "superhero_scifi",
+      "subcategory": "superhero_edit_ranking",
+      "format": "edit_ranking",
+      "score": 79.21,
+      "sources": [
+        "YT-Month",
+        "YT-Today",
+        "YT-Week"
+      ]
+    },
+    {
       "topic": "Ancalagon the Black",
       "genre": "fantasy_mythology",
       "subcategory": "mythology_epic_edits",
@@ -217,28 +229,6 @@
       ]
     },
     {
-      "topic": "True Myth",
-      "genre": "fantasy_mythology",
-      "subcategory": "mythology_epic_edits",
-      "format": "edit_ranking",
-      "score": 64.28,
-      "sources": [
-        "YT-Today",
-        "YT-Week"
-      ]
-    },
-    {
-      "topic": "Mario",
-      "genre": "action_thriller",
-      "subcategory": "action_fight_ranking",
-      "format": "edit_ranking",
-      "score": 64.0,
-      "sources": [
-        "Animation Magazine",
-        "YT-Week"
-      ]
-    },
-    {
       "topic": "Down",
       "genre": "crime_mafia",
       "subcategory": "crime_coldest_boss_ranking",
@@ -247,18 +237,6 @@
       "sources": [
         "IMDb",
         "YT-Week"
-      ]
-    },
-    {
-      "topic": "Avengers",
-      "genre": "superhero_scifi",
-      "subcategory": "superhero_edit_ranking",
-      "format": "edit_ranking",
-      "score": 49.98,
-      "sources": [
-        "JoBlo",
-        "WSYR",
-        "YT-Month"
       ]
     },
     {
@@ -273,6 +251,26 @@
     },
     {
       "topic": "Guard",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Gina",
+      "genre": "action_thriller",
+      "subcategory": "action_fight_ranking",
+      "format": "edit_ranking",
+      "score": 45.75,
+      "sources": [
+        "YT-Today"
+      ]
+    },
+    {
+      "topic": "Carano",
       "genre": "action_thriller",
       "subcategory": "action_fight_ranking",
       "format": "edit_ranking",
